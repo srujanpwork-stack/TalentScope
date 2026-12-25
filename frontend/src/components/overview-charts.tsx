@@ -175,7 +175,7 @@ export function OverviewFunnelSnapshot({
           <CardDescription>
             {largestDropoff
               ? `Largest drop-off: ${largestDropoff.from_stage} → ${largestDropoff.to_stage} (${largestDropoff.dropoff_pct}%)`
-              : "Cohort-consistent 7-stage progression"}
+            : `Cohort-consistent ${stages.length}-stage progression`}
           </CardDescription>
         </div>
         <CardAction>

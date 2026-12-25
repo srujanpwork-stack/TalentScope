@@ -16,6 +16,9 @@ import {
   GraduationCapIcon,
 } from "lucide-react"
 
+import { api } from "@/lib/api"
+import type { DatasetsResponse } from "@/lib/types"
+import { useFilters } from "@/components/filters-context"
 import {
   Sidebar,
   SidebarContent,
@@ -46,6 +49,18 @@ const OPERATIONS_NAV = [
 
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   const pathname = usePathname()
+  const { refreshNonce } = useFilters()
+  const [dsInfo, setDsInfo] = React.useState<DatasetsResponse | null>(null)
+
+  React.useEffect(() => {
+    let active = true
+    api.getDatasets().then((res) => active && setDsInfo(res)).catch(() => { })
+    return () => {
+      active = false
+    }
+  }, [refreshNonce])
+
+  const activeDs = dsInfo?.datasets.find((d) => d.active)
 
   const isActive = (url: string) =>
     url === "/" ? pathname === "/" : pathname?.startsWith(url)
@@ -132,11 +147,13 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
               PostgreSQL Live
             </span>
             <Badge variant="outline" className="px-1.5 py-0 text-[10px] font-normal">
-              Synthetic
+              {activeDs ? activeDs.license : "Live"}
             </Badge>
           </div>
           <p className="mt-1.5 leading-relaxed text-muted-foreground">
-            Baseline dataset is synthetic for demonstration (PRD §7.3). Uploads are persisted separately from raw files.
+            {activeDs
+              ? `${activeDs.name} (${dsInfo?.active_applications.toLocaleString()} rows).`
+              : "Connected to live PostgreSQL analytics database."}
           </p>
         </div>
       </SidebarFooter>

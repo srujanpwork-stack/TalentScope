@@ -2,12 +2,13 @@
 
 import * as React from "react"
 import { Bar, BarChart, CartesianGrid, Cell, XAxis, YAxis } from "recharts"
-import { AlertTriangleIcon } from "lucide-react"
+import { AlertTriangleIcon, InfoIcon } from "lucide-react"
 
 import { api } from "@/lib/api"
 import type { FunnelResponse } from "@/lib/types"
 import { useFilters } from "@/components/filters-context"
 import { DashboardShell } from "@/components/dashboard-shell"
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert"
 import { Badge } from "@/components/ui/badge"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { ChartContainer, ChartTooltip, ChartTooltipContent, type ChartConfig } from "@/components/ui/chart"
@@ -59,11 +60,19 @@ export default function FunnelPage() {
           <CardHeader className="pb-2">
             <CardDescription>Overall Hire Conversion</CardDescription>
             <CardTitle className="text-3xl font-semibold tabular-nums">
-              {loading && !data ? <Skeleton className="h-8 w-20" /> : `${data?.overall_hire_rate_pct.toFixed(1)}%`}
+              {loading && !data ? (
+                <Skeleton className="h-8 w-20" />
+              ) : data && !data.has_hired_stage ? (
+                "N/A"
+              ) : (
+                `${data?.overall_hire_rate_pct.toFixed(1)}%`
+              )}
             </CardTitle>
           </CardHeader>
           <CardContent className="text-xs text-muted-foreground">
-            Share of initial cohort reaching Hired stage
+            {data && !data.has_hired_stage
+              ? "Hired stage is not tracked in this dataset"
+              : "Share of initial cohort reaching Hired stage"}
           </CardContent>
         </Card>
 
@@ -89,10 +98,26 @@ export default function FunnelPage() {
 
       {data && (
         <>
+          {data.skipped_stages && data.skipped_stages.length > 0 && (
+            <div className="px-4 lg:px-6">
+              <Alert className="border-border bg-muted/30">
+                <InfoIcon className="size-4" />
+                <AlertTitle>Adapted Funnel ({data.stage_count} of 7 canonical stages present)</AlertTitle>
+                <AlertDescription>
+                  This dataset does not record{" "}
+                  <strong>{data.skipped_stages.join(", ")}</strong>. Those stages are excluded from
+                  step-to-step conversion and drop-off calculations so rates reflect only real transitions.
+                </AlertDescription>
+              </Alert>
+            </div>
+          )}
+
           <div className="px-4 lg:px-6">
             <Card className="border-border/80 shadow-none">
               <CardHeader>
-                <CardTitle className="text-base font-semibold">7-Stage Cohort Funnel</CardTitle>
+                <CardTitle className="text-base font-semibold">
+                  {data.stage_count}-Stage Cohort Funnel
+                </CardTitle>
                 <CardDescription>{data.cohort_definition}</CardDescription>
               </CardHeader>
               <CardContent className="grid grid-cols-1 gap-6 @4xl/main:grid-cols-2">
@@ -166,12 +191,26 @@ export default function FunnelPage() {
                         <TableHead className="pl-6 text-xs">Job Opening</TableHead>
                         <TableHead className="text-xs">Department</TableHead>
                         <TableHead className="text-right text-xs">Applied</TableHead>
-                        <TableHead className="text-right text-xs">Screened</TableHead>
-                        <TableHead className="text-right text-xs">Assessed</TableHead>
-                        <TableHead className="text-right text-xs">Interviewed</TableHead>
-                        <TableHead className="text-right text-xs">Offered</TableHead>
-                        <TableHead className="text-right text-xs">Hired</TableHead>
-                        <TableHead className="pr-6 text-right text-xs">Hire Rate</TableHead>
+                        {data.active_stage_names?.includes("Resume Screening") && (
+                          <TableHead className="text-right text-xs">Screened</TableHead>
+                        )}
+                        {data.active_stage_names?.includes("Assessment") && (
+                          <TableHead className="text-right text-xs">Assessed</TableHead>
+                        )}
+                        {data.active_stage_names?.includes("Technical Interview") && (
+                          <TableHead className="text-right text-xs">Interviewed</TableHead>
+                        )}
+                        {data.active_stage_names?.includes("Offer Extended") && (
+                          <TableHead className="text-right text-xs">Offered</TableHead>
+                        )}
+                        {data.has_hired_stage ? (
+                          <>
+                            <TableHead className="text-right text-xs">Hired</TableHead>
+                            <TableHead className="pr-6 text-right text-xs">Hire Rate</TableHead>
+                          </>
+                        ) : (
+                          <TableHead className="pr-6 text-right text-xs">Interview Rate</TableHead>
+                        )}
                       </TableRow>
                     </TableHeader>
                     <TableBody>
@@ -183,16 +222,34 @@ export default function FunnelPage() {
                           </TableCell>
                           <TableCell className="text-xs text-muted-foreground">{j.department}</TableCell>
                           <TableCell className="text-right text-xs tabular-nums">{j.applied}</TableCell>
-                          <TableCell className="text-right text-xs tabular-nums">{j.screened}</TableCell>
-                          <TableCell className="text-right text-xs tabular-nums">{j.assessed}</TableCell>
-                          <TableCell className="text-right text-xs tabular-nums">{j.interviewed}</TableCell>
-                          <TableCell className="text-right text-xs tabular-nums">{j.offered}</TableCell>
-                          <TableCell className="text-right text-xs font-medium tabular-nums">{j.hired}</TableCell>
-                          <TableCell className="pr-6 text-right">
-                            <Badge variant="outline" className="text-xs tabular-nums">
-                              {j.hire_rate_pct}%
-                            </Badge>
-                          </TableCell>
+                          {data.active_stage_names?.includes("Resume Screening") && (
+                            <TableCell className="text-right text-xs tabular-nums">{j.screened}</TableCell>
+                          )}
+                          {data.active_stage_names?.includes("Assessment") && (
+                            <TableCell className="text-right text-xs tabular-nums">{j.assessed}</TableCell>
+                          )}
+                          {data.active_stage_names?.includes("Technical Interview") && (
+                            <TableCell className="text-right text-xs tabular-nums">{j.interviewed}</TableCell>
+                          )}
+                          {data.active_stage_names?.includes("Offer Extended") && (
+                            <TableCell className="text-right text-xs tabular-nums">{j.offered}</TableCell>
+                          )}
+                          {data.has_hired_stage ? (
+                            <>
+                              <TableCell className="text-right text-xs font-medium tabular-nums">{j.hired}</TableCell>
+                              <TableCell className="pr-6 text-right">
+                                <Badge variant="outline" className="text-xs tabular-nums">
+                                  {j.hire_rate_pct}%
+                                </Badge>
+                              </TableCell>
+                            </>
+                          ) : (
+                            <TableCell className="pr-6 text-right">
+                              <Badge variant="outline" className="text-xs tabular-nums">
+                                {j.interview_rate_pct}%
+                              </Badge>
+                            </TableCell>
+                          )}
                         </TableRow>
                       ))}
                     </TableBody>

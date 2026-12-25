@@ -332,20 +332,23 @@ def get_filter_options() -> dict[str, Any]:
             ).all()
         ]
         sources = [r[0] for r in conn.execute(text("SELECT source_name FROM recruitment_sources ORDER BY 1")).all()]
+        present_stages = {r[0] for r in conn.execute(text("SELECT DISTINCT stage_name FROM application_stage_events")).all()}
         bounds = conn.execute(text("SELECT MIN(application_date), MAX(application_date) FROM applications")).one()
+    canonical_stages = [
+        "Applied",
+        "Resume Screening",
+        "Assessment",
+        "Technical Interview",
+        "HR Interview",
+        "Offer Extended",
+        "Hired",
+    ]
+    active_stages = [s for s in canonical_stages if s in present_stages] or canonical_stages
     return {
         "departments": depts,
         "jobs": jobs,
         "sources": sources,
-        "stages": [
-            "Applied",
-            "Resume Screening",
-            "Assessment",
-            "Technical Interview",
-            "HR Interview",
-            "Offer Extended",
-            "Hired",
-        ],
+        "stages": active_stages,
         "outcomes": ["Hired", "Rejected", "Withdrawn", "Offer Declined", "In Pipeline"],
         "min_date": bounds[0].isoformat() if bounds[0] else None,
         "max_date": bounds[1].isoformat() if bounds[1] else None,

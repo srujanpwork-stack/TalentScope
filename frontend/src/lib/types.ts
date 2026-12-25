@@ -103,6 +103,10 @@ export interface FunnelStage {
 
 export interface FunnelResponse {
   cohort_definition: string
+  stage_count: number
+  active_stage_names: string[]
+  skipped_stages: string[]
+  has_hired_stage: boolean
   cohort_total: number
   overall_hire_rate_pct: number
   largest_dropoff: {

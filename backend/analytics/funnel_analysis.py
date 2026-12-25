@@ -14,6 +14,15 @@ from preprocessing.transformations import build_filter_clauses, safe_rate
 def get_funnel_analysis(filters: dict[str, Any]) -> dict[str, Any]:
     where_sql, params = build_filter_clauses(filters)
 
+    # Determine which canonical stages actually exist in the active dataset (independent of narrow UI filters)
+    # so datasets that omit stages like Assessment or HR Interview never produce bogus 100% drop-offs.
+    dataset_stages_query = text(
+        """
+        SELECT DISTINCT stage_name
+        FROM application_stage_events
+        """
+    )
+
     stage_query = text(
         f"""
         WITH cohort AS (
@@ -70,25 +79,44 @@ def get_funnel_analysis(filters: dict[str, Any]) -> dict[str, Any]:
     )
 
     with get_engine().connect() as conn:
+        present_stage_set = {r[0] for r in conn.execute(dataset_stages_query).all()}
         raw_stages = {r["stage_name"]: dict(r) for r in conn.execute(stage_query, params).mappings().all()}
         job_rows = conn.execute(by_job_query, params).mappings().all()
 
+    active_stage_names = [s for s in RECRUITMENT_STAGES if s in present_stage_set]
+    if not active_stage_names:
+        active_stage_names = list(RECRUITMENT_STAGES)
+    skipped_stages = [s for s in RECRUITMENT_STAGES if s not in active_stage_names]
+    has_hired_stage = "Hired" in active_stage_names
+
     stages: list[dict[str, Any]] = []
-    cohort_total = raw_stages.get("Applied", {}).get("reached", 0)
+    first_stage_name = active_stage_names[0]
+    cohort_total = raw_stages.get(first_stage_name, {}).get("reached", 0)
     prev_reached = cohort_total
+    prev_stage_name = first_stage_name
     largest_dropoff: dict[str, Any] | None = None
 
-    for idx, st_name in enumerate(RECRUITMENT_STAGES):
+    for idx, st_name in enumerate(active_stage_names):
         r = raw_stages.get(st_name, {})
         reached = int(r.get("reached", 0))
         dropped = int(r.get("dropped", 0))
         passed = int(r.get("passed", 0))
         active = int(r.get("active_in_stage", 0))
 
-        conversion_from_prev = 100.0 if idx == 0 else safe_rate(reached, prev_reached)
-        dropoff_from_prev = 0.0 if idx == 0 else round(max(0.0, 100.0 - conversion_from_prev), 1)
+        if idx == 0:
+            conversion_from_prev = 100.0
+            dropoff_from_prev = 0.0
+            dropped_count_step = 0
+        elif prev_reached <= 0:
+            conversion_from_prev = 0.0
+            dropoff_from_prev = 0.0
+            dropped_count_step = 0
+        else:
+            conversion_from_prev = safe_rate(reached, prev_reached)
+            dropoff_from_prev = round(max(0.0, 100.0 - conversion_from_prev), 1)
+            dropped_count_step = max(0, prev_reached - reached)
+
         conversion_from_top = safe_rate(reached, cohort_total)
-        dropped_count_step = max(0, prev_reached - reached) if idx > 0 else 0
 
         stage_item = {
             "stage_order": idx + 1,
@@ -109,12 +137,13 @@ def get_funnel_analysis(filters: dict[str, Any]) -> dict[str, Any]:
         if idx > 0 and prev_reached > 0:
             if largest_dropoff is None or dropoff_from_prev > largest_dropoff["dropoff_pct"]:
                 largest_dropoff = {
-                    "from_stage": RECRUITMENT_STAGES[idx - 1],
+                    "from_stage": prev_stage_name,
                     "to_stage": st_name,
                     "dropoff_pct": dropoff_from_prev,
                     "candidates_lost": dropped_count_step,
                 }
         prev_reached = reached
+        prev_stage_name = st_name
 
     job_comparison = [
         {
@@ -133,10 +162,25 @@ def get_funnel_analysis(filters: dict[str, Any]) -> dict[str, Any]:
         for r in job_rows
     ]
 
+    overall_hire_rate = safe_rate(raw_stages.get("Hired", {}).get("reached", 0), cohort_total) if has_hired_stage else None
+
+    skipped_note = (
+        f" Stages not tracked in this dataset were excluded from conversion math: {', '.join(skipped_stages)}."
+        if skipped_stages
+        else ""
+    )
+
     return {
-        "cohort_definition": "Applications entering 'Applied' stage within selected filter criteria and reporting window; stage counts represent distinct applications reaching each stage.",
+        "cohort_definition": (
+            f"Applications entering '{first_stage_name}' within selected filter criteria and reporting window; "
+            f"computed across {len(active_stage_names)} tracked stage(s).{skipped_note}"
+        ),
+        "stage_count": len(active_stage_names),
+        "active_stage_names": active_stage_names,
+        "skipped_stages": skipped_stages,
+        "has_hired_stage": has_hired_stage,
         "cohort_total": cohort_total,
-        "overall_hire_rate_pct": safe_rate(stages[-1]["reached"] if stages else 0, cohort_total),
+        "overall_hire_rate_pct": overall_hire_rate if overall_hire_rate is not None else 0.0,
         "largest_dropoff": largest_dropoff,
         "stages": stages,
         "by_job": job_comparison,

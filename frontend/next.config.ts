@@ -1,17 +1,17 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from "next"
+
+const backendUrl = process.env.BACKEND_INTERNAL_URL || "http://localhost:8000"
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
+        output: "standalone",
+        async rewrites() {
+          return [
+            {
+              source: "/api/:path*",
+              destination: `${backendUrl}/api/:path*`,
+            },
+    ]
   },
-};
+}
 
-export default nextConfig;
+export default nextConfig

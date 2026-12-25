@@ -1,5 +1,7 @@
 "use client"
 
+import { InfoIcon, TrendingDownIcon, TrendingUpIcon, MinusIcon } from "lucide-react"
+import type { KpiCardItem } from "@/lib/types"
 import { Badge } from "@/components/ui/badge"
 import {
   Card,
@@ -9,103 +11,113 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card"
-import { TrendingUpIcon, TrendingDownIcon } from "lucide-react"
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip"
+import { Skeleton } from "@/components/ui/skeleton"
 
-export function SectionCards() {
+function formatKpiValue(item: KpiCardItem) {
+  if (item.unit === "%") return `${item.value.toFixed(1)}%`
+  if (item.unit === "days") return `${item.value.toFixed(1)} d`
+  return Math.round(item.value).toLocaleString()
+}
+
+export function SectionCards({
+  items,
+  loading,
+}: {
+  items: KpiCardItem[]
+  loading?: boolean
+}) {
+  if (loading) {
+    return (
+      <div className="grid grid-cols-1 gap-4 px-4 lg:px-6 @xl/main:grid-cols-2 @5xl/main:grid-cols-4">
+        {Array.from({ length: 8 }).map((_, i) => (
+          <Card key={i} className="gap-3 py-4">
+            <CardHeader className="px-4">
+              <Skeleton className="h-4 w-28" />
+              <Skeleton className="mt-2 h-8 w-24" />
+            </CardHeader>
+            <CardFooter className="px-4">
+              <Skeleton className="h-3.5 w-36" />
+            </CardFooter>
+          </Card>
+        ))}
+      </div>
+    )
+  }
+
   return (
-    <div className="grid grid-cols-1 gap-4 px-4 *:data-[slot=card]:bg-linear-to-t *:data-[slot=card]:from-primary/5 *:data-[slot=card]:to-card *:data-[slot=card]:shadow-xs lg:px-6 @xl/main:grid-cols-2 @5xl/main:grid-cols-4 dark:*:data-[slot=card]:bg-card">
-      <Card className="@container/card">
-        <CardHeader>
-          <CardDescription>Total Revenue</CardDescription>
-          <CardTitle className="text-2xl font-semibold tabular-nums @[250px]/card:text-3xl">
-            $1,250.00
-          </CardTitle>
-          <CardAction>
-            <Badge variant="outline">
-              <TrendingUpIcon
-              />
-              +12.5%
-            </Badge>
-          </CardAction>
-        </CardHeader>
-        <CardFooter className="flex-col items-start gap-1.5 text-sm">
-          <div className="line-clamp-1 flex gap-2 font-medium">
-            Trending up this month{" "}
-            <TrendingUpIcon className="size-4" />
-          </div>
-          <div className="text-muted-foreground">
-            Visitors for the last 6 months
-          </div>
-        </CardFooter>
-      </Card>
-      <Card className="@container/card">
-        <CardHeader>
-          <CardDescription>New Customers</CardDescription>
-          <CardTitle className="text-2xl font-semibold tabular-nums @[250px]/card:text-3xl">
-            1,234
-          </CardTitle>
-          <CardAction>
-            <Badge variant="outline">
-              <TrendingDownIcon
-              />
-              -20%
-            </Badge>
-          </CardAction>
-        </CardHeader>
-        <CardFooter className="flex-col items-start gap-1.5 text-sm">
-          <div className="line-clamp-1 flex gap-2 font-medium">
-            Down 20% this period{" "}
-            <TrendingDownIcon className="size-4" />
-          </div>
-          <div className="text-muted-foreground">
-            Acquisition needs attention
-          </div>
-        </CardFooter>
-      </Card>
-      <Card className="@container/card">
-        <CardHeader>
-          <CardDescription>Active Accounts</CardDescription>
-          <CardTitle className="text-2xl font-semibold tabular-nums @[250px]/card:text-3xl">
-            45,678
-          </CardTitle>
-          <CardAction>
-            <Badge variant="outline">
-              <TrendingUpIcon
-              />
-              +12.5%
-            </Badge>
-          </CardAction>
-        </CardHeader>
-        <CardFooter className="flex-col items-start gap-1.5 text-sm">
-          <div className="line-clamp-1 flex gap-2 font-medium">
-            Strong user retention{" "}
-            <TrendingUpIcon className="size-4" />
-          </div>
-          <div className="text-muted-foreground">Engagement exceed targets</div>
-        </CardFooter>
-      </Card>
-      <Card className="@container/card">
-        <CardHeader>
-          <CardDescription>Growth Rate</CardDescription>
-          <CardTitle className="text-2xl font-semibold tabular-nums @[250px]/card:text-3xl">
-            4.5%
-          </CardTitle>
-          <CardAction>
-            <Badge variant="outline">
-              <TrendingUpIcon
-              />
-              +4.5%
-            </Badge>
-          </CardAction>
-        </CardHeader>
-        <CardFooter className="flex-col items-start gap-1.5 text-sm">
-          <div className="line-clamp-1 flex gap-2 font-medium">
-            Steady performance increase{" "}
-            <TrendingUpIcon className="size-4" />
-          </div>
-          <div className="text-muted-foreground">Meets growth projections</div>
-        </CardFooter>
-      </Card>
+    <div className="grid grid-cols-1 gap-3.5 px-4 lg:px-6 @xl/main:grid-cols-2 @5xl/main:grid-cols-4">
+      {items.map((item) => {
+        const hasDelta = item.delta_pct !== null && item.delta_pct !== undefined
+        const delta = item.delta_pct ?? 0
+        const isGood = item.higher_is_better ? delta > 0 : delta < 0
+        const isNeutral = delta === 0
+
+        return (
+          <Card
+            key={item.key}
+            className="@container/card gap-2.5 border-border/80 py-4 shadow-none transition-colors hover:border-border"
+          >
+            <CardHeader className="px-4">
+              <CardDescription className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
+                <span>{item.label}</span>
+                <Tooltip>
+                  <TooltipTrigger
+                    className="inline-flex text-muted-foreground/70 hover:text-foreground"
+                    aria-label={`Calculation definition for ${item.label}`}
+                  >
+                    <InfoIcon className="size-3.5" />
+                  </TooltipTrigger>
+                  <TooltipContent side="top" className="max-w-xs text-xs leading-relaxed">
+                    <p className="font-medium">{item.label}</p>
+                    <p className="mt-0.5 opacity-90">{item.definition}</p>
+                    <p className="mt-1 text-[11px] opacity-70">Period: {item.period_label}</p>
+                  </TooltipContent>
+                </Tooltip>
+              </CardDescription>
+
+              <CardTitle className="text-2xl font-semibold tracking-tight tabular-nums @[240px]/card:text-[28px]">
+                {formatKpiValue(item)}
+              </CardTitle>
+
+              {hasDelta && (
+                <CardAction>
+                  <Badge
+                    variant="outline"
+                    className={
+                      isNeutral
+                        ? "gap-1 font-normal text-muted-foreground tabular-nums"
+                        : isGood
+                          ? "gap-1 border-emerald-500/30 bg-emerald-500/8 font-medium text-emerald-700 tabular-nums dark:text-emerald-400"
+                          : "gap-1 border-rose-500/30 bg-rose-500/8 font-medium text-rose-700 tabular-nums dark:text-rose-400"
+                    }
+                  >
+                    {isNeutral ? (
+                      <MinusIcon className="size-3" />
+                    ) : delta > 0 ? (
+                      <TrendingUpIcon className="size-3" />
+                    ) : (
+                      <TrendingDownIcon className="size-3" />
+                    )}
+                    {delta > 0 ? "+" : ""}
+                    {delta.toFixed(1)}%
+                  </Badge>
+                </CardAction>
+              )}
+            </CardHeader>
+            <CardFooter className="flex-col items-start gap-0.5 px-4 text-xs">
+              <span className="text-foreground/85">{item.subtitle}</span>
+              <span className="text-[11px] text-muted-foreground">
+                {item.period_label}
+              </span>
+            </CardFooter>
+          </Card>
+        )
+      })}
     </div>
   )
 }

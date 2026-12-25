@@ -149,3 +149,4 @@ def get_time_to_hire_analysis(filters: dict[str, Any]) -> dict[str, Any]:
             for r in trend_rows
         ],
     }
+

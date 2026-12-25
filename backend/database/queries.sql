@@ -103,3 +103,4 @@ SELECT
 FROM data_quality_issues
 GROUP BY issue_category, action_taken, severity
 ORDER BY issue_count DESC;
+

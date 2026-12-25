@@ -325,3 +325,4 @@ def get_data_quality_and_anomalies() -> dict[str, Any]:
             for a in anomalies
         ],
     }
+

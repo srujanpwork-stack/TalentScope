@@ -794,3 +794,4 @@ def _populate(conn: Connection) -> dict[str, int]:
     }
     logger.info("Seed completed: %s", summary)
     return summary
+

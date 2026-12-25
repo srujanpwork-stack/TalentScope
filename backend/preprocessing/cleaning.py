@@ -596,3 +596,4 @@ def clean_applications_dataframe(df: pd.DataFrame) -> CleaningResult:
         rejected_count=rejected_count,
         row_statuses=row_statuses,
     )
+

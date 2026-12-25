@@ -207,3 +207,4 @@ def get_assessment_analysis(filters: dict[str, Any]) -> dict[str, Any]:
             for r in role_rows
         ],
     }
+

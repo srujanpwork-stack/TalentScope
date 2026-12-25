@@ -28,3 +28,4 @@ def test_build_filter_clauses():
     assert "rs.source_name = :source_name" in sql
     assert "stage" not in params
     assert params["department"] == "Engineering"
+

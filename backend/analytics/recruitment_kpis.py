@@ -350,3 +350,4 @@ def get_filter_options() -> dict[str, Any]:
         "min_date": bounds[0].isoformat() if bounds[0] else None,
         "max_date": bounds[1].isoformat() if bounds[1] else None,
     }
+

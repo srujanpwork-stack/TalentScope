@@ -262,3 +262,4 @@ CREATE TABLE IF NOT EXISTS generated_reports (
     row_count INTEGER DEFAULT 0,
     generated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+

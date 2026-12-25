@@ -117,3 +117,4 @@ def test_validation_checks():
     assert len(out) == 1
     assert len(issues) == 2
     assert compute_quality_score(100, 2, 1, 5, 10) > 85.0
+

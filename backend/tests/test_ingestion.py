@@ -35,3 +35,4 @@ def test_accepts_valid_xlsx():
     parsed = validate_and_load_file("valid.xlsx", buf.getvalue())
     assert parsed.file_type == "xlsx"
     assert len(parsed.dataframe) == 1
+

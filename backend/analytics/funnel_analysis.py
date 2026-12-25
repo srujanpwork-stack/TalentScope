@@ -141,3 +141,4 @@ def get_funnel_analysis(filters: dict[str, Any]) -> dict[str, Any]:
         "stages": stages,
         "by_job": job_comparison,
     }
+

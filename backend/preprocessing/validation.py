@@ -125,3 +125,4 @@ def serialize_value(val: Any) -> Any:
     if hasattr(val, "isoformat"):
         return val.isoformat()
     return val
+

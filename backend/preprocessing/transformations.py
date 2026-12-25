@@ -79,3 +79,4 @@ def build_filter_clauses(
         params["outcome"] = filters["outcome"]
 
     return " AND ".join(clauses), params
+

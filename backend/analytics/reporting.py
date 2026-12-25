@@ -313,3 +313,4 @@ def list_generated_reports() -> list[dict[str, Any]]:
         }
         for r in rows
     ]
+

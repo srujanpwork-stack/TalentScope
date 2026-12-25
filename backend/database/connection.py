@@ -75,3 +75,4 @@ def init_schema() -> None:
         raise
     finally:
         raw_conn.close()
+

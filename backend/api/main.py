@@ -128,6 +128,11 @@ def api_overview(
     funnel = get_funnel_analysis(filters)
     channels = get_channel_analysis(filters)
     dq = get_data_quality_and_anomalies()
+    latest_batch = dq["batches"][0] if dq.get("batches") else None
+    if latest_batch:
+        data_notice = f"Active dataset: {latest_batch['file_name']} ({latest_batch['valid_rows']:,} valid rows)."
+    else:
+        data_notice = "No dataset loaded yet. Upload a CSV/XLSX on /ingestion."
     return {
         "kpis": kpis,
         "trends": trends,
@@ -136,7 +141,7 @@ def api_overview(
         "channels_preview": channels["channels"][:6],
         "quality_summary": dq["summary"],
         "top_anomalies": dq["anomalies"][:4],
-        "data_notice": "Includes synthetic baseline dataset clearly marked for demonstration (PRD Section 7.3).",
+        "data_notice": data_notice,
     }
 
 

@@ -1,0 +1,3001 @@
+candidate_id,department,source,applied_date,stage_reached,days_to_screen,days_to_interview,days_to_offer,offer_accepted,sourcing_cost_inr
+C00001,Finance,Job portal,2025-10-03,Applied,,,,,400
+C00002,IT,Company website,2025-06-24,Applied,,,,,200
+C00003,Sales,Campus,2025-03-28,Applied,,,,,700
+C00004,Sales,Campus,2025-01-15,Applied,,,,,700
+C00005,R&D,Recruitment agency,2025-12-21,Interviewed,7.0,12.0,,,6000
+C00006,HR,Job portal,2025-04-03,Applied,,,,,400
+C00007,R&D,LinkedIn,2025-02-03,Screened,4.0,,,,900
+C00008,Finance,Job portal,2025-04-13,Applied,,,,,400
+C00009,Operations,Job portal,2025-12-23,Applied,,,,,400
+C00010,IT,Job portal,2025-10-04,Applied,,,,,400
+C00011,Operations,Recruitment agency,2025-01-21,Screened,17.0,,,,6000
+C00012,R&D,Job portal,2025-09-01,Applied,,,,,400
+C00013,Sales,Company website,2025-01-28,Applied,,,,,200
+C00014,IT,Company website,2025-08-09,Applied,,,,,200
+C00015,IT,Job portal,2025-09-29,Applied,,,,,400
+C00016,R&D,Job portal,2025-11-08,Applied,,,,,400
+C00017,IT,Campus,2025-09-27,Applied,,,,,700
+C00018,R&D,Recruitment agency,2025-05-07,Applied,,,,,6000
+C00019,IT,LinkedIn,2025-05-24,Applied,,,,,900
+C00020,Finance,LinkedIn,2025-09-14,Applied,,,,,900
+C00021,IT,LinkedIn,2025-06-12,Applied,,,,,900
+C00022,Finance,Employee referral,2025-12-12,Interviewed,5.0,13.0,,,1500
+C00023,IT,Job portal,2025-10-13,Screened,3.0,,,,400
+C00024,Finance,Campus,2025-10-05,Applied,,,,,700
+C00025,IT,Recruitment agency,2025-10-28,Screened,6.0,,,,6000
+C00026,R&D,Campus,2025-08-02,Applied,,,,,700
+C00027,Sales,Job portal,2025-08-16,Screened,4.0,,,,400
+C00028,R&D,Employee referral,2025-10-19,Applied,,,,,1500
+C00029,Sales,LinkedIn,2025-04-10,Hired,6.0,8.0,21.0,Yes,900
+C00030,Sales,Job portal,2025-04-25,Applied,,,,,400
+C00031,R&D,Company website,2025-04-05,Applied,,,,,200
+C00032,Sales,Campus,2025-09-10,Screened,8.0,,,,700
+C00033,Finance,Job portal,2025-04-29,Applied,,,,,400
+C00034,Operations,Job portal,2025-06-28,Interviewed,5.0,15.0,,,400
+C00035,Operations,Employee referral,2025-10-14,Hired,3.0,23.0,46.0,Yes,1500
+C00036,Sales,Company website,2025-03-29,Applied,,,,,200
+C00037,Sales,Campus,2025-02-18,Applied,,,,,700
+C00038,Operations,Campus,2025-07-22,Hired,2.0,7.0,23.0,Yes,700
+C00039,Operations,LinkedIn,2025-01-17,Applied,,,,,900
+C00040,IT,LinkedIn,2025-04-01,Screened,5.0,,,,900
+C00041,Sales,LinkedIn,2025-05-26,Interviewed,5.0,19.0,,,900
+C00042,Finance,Company website,2025-07-17,Applied,,,,,200
+C00043,Finance,Campus,2025-10-28,Applied,,,,,700
+C00044,R&D,Company website,2025-10-03,Applied,,,,,200
+C00045,Finance,LinkedIn,2025-09-12,Applied,,,,,900
+C00046,R&D,Company website,2025-08-15,Applied,,,,,200
+C00047,Sales,Campus,2025-02-03,Applied,,,,,700
+C00048,IT,Job portal,2025-06-12,Screened,5.0,,,,400
+C00049,Operations,Job portal,2025-01-11,Applied,,,,,400
+C00050,Operations,Job portal,2025-01-13,Applied,,,,,400
+C00051,Sales,Company website,2025-07-31,Applied,,,,,200
+C00052,IT,LinkedIn,2025-11-14,Interviewed,10.0,14.0,,,900
+C00053,Finance,Job portal,2025-05-02,Applied,,,,,400
+C00054,HR,LinkedIn,2025-09-26,Screened,1.0,,,,900
+C00055,R&D,LinkedIn,2025-01-28,Screened,6.0,,,,900
+C00056,R&D,Campus,2025-06-07,Screened,4.0,,,,700
+C00057,IT,Job portal,2025-03-08,Applied,,,,,400
+C00058,Sales,LinkedIn,2025-07-31,Applied,,,,,900
+C00059,R&D,Campus,2025-09-17,Screened,3.0,,,,700
+C00060,Sales,LinkedIn,2025-08-05,Applied,,,,,900
+C00061,Finance,Company website,2025-12-16,Applied,,,,,200
+C00062,R&D,Job portal,2025-10-05,Applied,,,,,400
+C00063,Sales,LinkedIn,2025-06-17,Applied,,,,,900
+C00064,Operations,Campus,2025-02-18,Applied,,,,,700
+C00065,Sales,LinkedIn,2025-02-04,Interviewed,9.0,29.0,,,900
+C00066,Operations,Job portal,2025-03-23,Applied,,,,,400
+C00067,R&D,LinkedIn,2025-07-06,Screened,4.0,,,,900
+C00068,IT,Recruitment agency,2025-12-16,Hired,4.0,5.0,10.0,Yes,66000
+C00069,Sales,Employee referral,2025-03-02,Screened,7.0,,,,1500
+C00070,R&D,Employee referral,2025-06-07,Screened,4.0,,,,1500
+C00071,Finance,Recruitment agency,2025-04-30,Interviewed,2.0,7.0,,,6000
+C00072,Sales,LinkedIn,2025-09-01,Applied,,,,,900
+C00073,Operations,Company website,2025-01-22,Screened,9.0,,,,200
+C00074,HR,Recruitment agency,2025-04-16,Applied,,,,,6000
+C00075,Sales,Job portal,2025-02-17,Applied,,,,,400
+C00076,Sales,Recruitment agency,2025-09-23,Applied,,,,,6000
+C00077,Finance,Job portal,2025-02-22,Applied,,,,,400
+C00078,IT,LinkedIn,2025-03-15,Screened,3.0,,,,900
+C00079,Operations,Company website,2025-01-18,Screened,5.0,,,,200
+C00080,Sales,Employee referral,2025-01-06,Interviewed,3.0,15.0,,,1500
+C00081,Sales,Campus,2025-12-13,Hired,3.0,17.0,22.0,Yes,700
+C00082,Operations,Job portal,2025-07-05,Applied,,,,,400
+C00083,Operations,Campus,2025-06-28,Applied,,,,,700
+C00084,Sales,LinkedIn,2025-10-05,Interviewed,5.0,8.0,,,900
+C00085,R&D,Job portal,2025-10-17,Screened,4.0,,,,400
+C00086,IT,Job portal,2025-03-21,Applied,,,,,400
+C00087,Operations,Campus,2025-09-04,Applied,,,,,700
+C00088,Sales,Job portal,2025-12-27,Applied,,,,,400
+C00089,Finance,Employee referral,2025-05-10,Hired,2.0,8.0,18.0,Yes,1500
+C00090,IT,Recruitment agency,2025-02-05,Offered,7.0,16.0,27.0,No,6000
+C00091,IT,Company website,2025-10-06,Applied,,,,,200
+C00092,HR,Job portal,2025-08-26,Applied,,,,,400
+C00093,R&D,Job portal,2025-07-15,Screened,7.0,,,,400
+C00094,Operations,Employee referral,2025-12-30,Applied,,,,,1500
+C00095,Sales,LinkedIn,2025-11-14,Applied,,,,,900
+C00096,Operations,Job portal,2025-07-02,Applied,,,,,400
+C00097,Sales,Job portal,2025-09-13,Screened,2.0,,,,400
+C00098,IT,Job portal,2025-03-11,Interviewed,4.0,15.0,,,400
+C00099,Sales,Employee referral,2025-02-11,Hired,3.0,7.0,14.0,Yes,1500
+C00100,R&D,Job portal,2025-09-17,Screened,13.0,,,,400
+C00101,Sales,LinkedIn,2025-11-23,Screened,5.0,,,,900
+C00102,IT,Employee referral,2025-08-12,Screened,2.0,,,,1500
+C00103,IT,Recruitment agency,2025-11-12,Applied,,,,,6000
+C00104,R&D,Job portal,2025-04-08,Applied,,,,,400
+C00105,Sales,LinkedIn,2025-04-26,Applied,,,,,900
+C00106,Operations,LinkedIn,2025-05-17,Screened,4.0,,,,900
+C00107,R&D,Campus,2025-02-12,Hired,1.0,6.0,11.0,Yes,700
+C00108,R&D,Job portal,2025-04-04,Applied,,,,,400
+C00109,HR,Job portal,2025-08-16,Applied,,,,,400
+C00110,IT,LinkedIn,2025-05-28,Interviewed,4.0,26.0,,,900
+C00111,IT,LinkedIn,2025-07-20,Hired,10.0,17.0,19.0,Yes,900
+C00112,Sales,Campus,2025-03-08,Screened,23.0,,,,700
+C00113,IT,Job portal,2025-05-10,Hired,6.0,26.0,34.0,Yes,400
+C00114,R&D,Employee referral,2025-09-02,Interviewed,15.0,34.0,,,1500
+C00115,Sales,Company website,2025-04-15,Applied,,,,,200
+C00116,IT,Job portal,2025-10-25,Applied,,,,,400
+C00117,R&D,Company website,2025-08-03,Applied,,,,,200
+C00118,HR,Company website,2025-03-02,Applied,,,,,200
+C00119,R&D,Company website,2025-03-16,Applied,,,,,200
+C00120,Sales,LinkedIn,2025-10-07,Screened,6.0,,,,900
+C00121,Sales,Company website,2025-11-08,Screened,4.0,,,,200
+C00122,IT,Job portal,2025-07-17,Screened,12.0,,,,400
+C00123,R&D,Recruitment agency,2025-08-15,Interviewed,2.0,8.0,,,6000
+C00124,Sales,LinkedIn,2025-05-30,Applied,,,,,900
+C00125,Operations,Company website,2025-09-25,Applied,,,,,200
+C00126,Operations,Job portal,2025-01-31,Screened,2.0,,,,400
+C00127,Sales,Employee referral,2025-09-10,Screened,5.0,,,,1500
+C00128,IT,Employee referral,2025-11-08,Screened,4.0,,,,1500
+C00129,Sales,Employee referral,2025-10-30,Applied,,,,,1500
+C00130,Finance,Job portal,2025-01-05,Screened,3.0,,,,400
+C00131,Sales,LinkedIn,2025-03-21,Applied,,,,,900
+C00132,Operations,LinkedIn,2025-01-18,Applied,,,,,900
+C00133,R&D,Company website,2025-04-11,Applied,,,,,200
+C00134,IT,LinkedIn,2025-07-17,Applied,,,,,900
+C00135,Operations,Campus,2025-05-04,Hired,6.0,15.0,19.0,Yes,700
+C00136,Finance,Campus,2025-05-12,Applied,,,,,700
+C00137,Sales,Recruitment agency,2025-05-28,Hired,2.0,10.0,17.0,Yes,66000
+C00138,Sales,LinkedIn,2025-08-04,Screened,2.0,,,,900
+C00139,Operations,Campus,2025-02-09,Applied,,,,,700
+C00140,R&D,Job portal,2025-12-05,Applied,,,,,400
+C00141,IT,Employee referral,2025-07-27,Applied,,,,,1500
+C00142,HR,LinkedIn,2025-02-04,Applied,,,,,900
+C00143,Sales,Job portal,2025-02-11,Applied,,,,,400
+C00144,Sales,LinkedIn,2025-09-05,Applied,,,,,900
+C00145,IT,Recruitment agency,2025-03-16,Applied,,,,,6000
+C00146,IT,Job portal,2025-02-25,Screened,3.0,,,,400
+C00147,Finance,Campus,2025-01-14,Applied,,,,,700
+C00148,Operations,Job portal,2025-02-26,Screened,10.0,,,,400
+C00149,Sales,Job portal,2025-04-09,Applied,,,,,400
+C00150,Sales,LinkedIn,2025-10-26,Applied,,,,,900
+C00151,Sales,Job portal,2025-12-27,Applied,,,,,400
+C00152,Operations,Company website,2025-10-31,Applied,,,,,200
+C00153,Sales,Company website,2025-11-05,Applied,,,,,200
+C00154,IT,Company website,2025-06-16,Applied,,,,,200
+C00155,Sales,Campus,2025-10-18,Hired,3.0,10.0,28.0,Yes,700
+C00156,Operations,Job portal,2025-08-07,Applied,,,,,400
+C00157,Operations,Recruitment agency,2025-12-03,Interviewed,4.0,21.0,,,6000
+C00158,Sales,Company website,2025-03-05,Applied,,,,,200
+C00159,Sales,Job portal,2025-01-10,Screened,5.0,,,,400
+C00160,Finance,Campus,2025-02-11,Screened,12.0,,,,700
+C00161,Operations,Campus,2025-02-04,Applied,,,,,700
+C00162,R&D,LinkedIn,2025-11-14,Hired,7.0,10.0,19.0,Yes,900
+C00163,R&D,Recruitment agency,2025-04-20,Offered,6.0,14.0,22.0,No,6000
+C00164,Sales,Job portal,2025-05-15,Applied,,,,,400
+C00165,HR,Job portal,2025-04-06,Applied,,,,,400
+C00166,Operations,Recruitment agency,2025-05-28,Screened,3.0,,,,6000
+C00167,Sales,LinkedIn,2025-10-20,Applied,,,,,900
+C00168,HR,LinkedIn,2025-06-28,Screened,7.0,,,,900
+C00169,HR,Company website,2025-12-29,Applied,,,,,200
+C00170,IT,LinkedIn,2025-10-30,Interviewed,8.0,20.0,,,900
+C00171,R&D,Campus,2025-11-28,Applied,,,,,700
+C00172,IT,Job portal,2025-12-24,Applied,,,,,400
+C00173,IT,Campus,2025-03-24,Applied,,,,,700
+C00174,Operations,Job portal,2025-02-06,Screened,5.0,,,,400
+C00175,Sales,Job portal,2025-07-20,Applied,,,,,400
+C00176,R&D,Job portal,2025-10-30,Screened,3.0,,,,400
+C00177,IT,Job portal,2025-01-15,Applied,,,,,400
+C00178,Sales,Job portal,2025-12-03,Applied,,,,,400
+C00179,Finance,Campus,2025-04-25,Screened,5.0,,,,700
+C00180,Sales,Recruitment agency,2025-09-08,Interviewed,2.0,9.0,,,6000
+C00181,R&D,Company website,2025-05-30,Interviewed,3.0,12.0,,,200
+C00182,Operations,Job portal,2025-12-08,Screened,14.0,,,,400
+C00183,Sales,Company website,2025-06-24,Screened,4.0,,,,200
+C00184,Sales,LinkedIn,2025-07-09,Applied,,,,,900
+C00185,IT,LinkedIn,2025-01-04,Screened,3.0,,,,900
+C00186,Operations,LinkedIn,2025-12-16,Interviewed,7.0,13.0,,,900
+C00187,Sales,Employee referral,2025-06-29,Applied,,,,,1500
+C00188,Finance,Campus,2025-08-22,Applied,,,,,700
+C00189,Sales,Recruitment agency,2025-12-26,Applied,,,,,6000
+C00190,Finance,Company website,2025-08-19,Applied,,,,,200
+C00191,R&D,Employee referral,2025-12-26,Applied,,,,,1500
+C00192,IT,Job portal,2025-07-19,Applied,,,,,400
+C00193,IT,Employee referral,2025-12-04,Screened,4.0,,,,1500
+C00194,Sales,Recruitment agency,2025-08-05,Interviewed,5.0,12.0,,,6000
+C00195,HR,Company website,2025-01-24,Applied,,,,,200
+C00196,Sales,LinkedIn,2025-02-27,Applied,,,,,900
+C00197,HR,LinkedIn,2025-10-24,Screened,3.0,,,,900
+C00198,R&D,Employee referral,2025-07-08,Screened,3.0,,,,1500
+C00199,Operations,Recruitment agency,2025-04-15,Screened,6.0,,,,6000
+C00200,IT,Campus,2025-11-08,Applied,,,,,700
+C00201,Finance,Job portal,2025-06-22,Screened,3.0,,,,400
+C00202,HR,Campus,2025-01-11,Applied,,,,,700
+C00203,R&D,Company website,2025-04-05,Applied,,,,,200
+C00204,Sales,Job portal,2025-01-23,Applied,,,,,400
+C00205,HR,Employee referral,2025-01-30,Applied,,,,,1500
+C00206,HR,LinkedIn,2025-03-06,Applied,,,,,900
+C00207,R&D,LinkedIn,2025-04-29,Applied,,,,,900
+C00208,Sales,LinkedIn,2025-02-02,Applied,,,,,900
+C00209,IT,Employee referral,2025-08-14,Hired,5.0,18.0,34.0,Yes,1500
+C00210,R&D,Employee referral,2025-04-03,Interviewed,3.0,16.0,,,1500
+C00211,Operations,Job portal,2025-11-08,Applied,,,,,400
+C00212,Operations,Campus,2025-01-29,Applied,,,,,700
+C00213,Sales,Campus,2025-07-14,Screened,10.0,,,,700
+C00214,Operations,Company website,2025-01-10,Applied,,,,,200
+C00215,Operations,LinkedIn,2025-03-05,Applied,,,,,900
+C00216,Finance,Campus,2025-05-29,Applied,,,,,700
+C00217,IT,Employee referral,2025-10-24,Interviewed,4.0,10.0,,,1500
+C00218,Sales,Job portal,2025-01-10,Applied,,,,,400
+C00219,IT,Campus,2025-12-14,Applied,,,,,700
+C00220,Sales,Job portal,2025-06-06,Applied,,,,,400
+C00221,Operations,Company website,2025-02-14,Applied,,,,,200
+C00222,R&D,Campus,2025-11-20,Screened,2.0,,,,700
+C00223,IT,Job portal,2025-03-06,Applied,,,,,400
+C00224,IT,Campus,2025-09-20,Applied,,,,,700
+C00225,R&D,LinkedIn,2025-08-18,Screened,10.0,,,,900
+C00226,Operations,Company website,2025-12-12,Applied,,,,,200
+C00227,Finance,Job portal,2025-12-09,Applied,,,,,400
+C00228,Sales,Job portal,2025-01-07,Applied,,,,,400
+C00229,R&D,Employee referral,2025-04-21,Interviewed,3.0,41.0,,,1500
+C00230,Operations,Job portal,2025-11-11,Applied,,,,,400
+C00231,Operations,Job portal,2025-10-31,Applied,,,,,400
+C00232,Sales,LinkedIn,2025-03-11,Applied,,,,,900
+C00233,Operations,Recruitment agency,2025-07-20,Offered,9.0,17.0,23.0,No,6000
+C00234,R&D,Employee referral,2025-05-10,Hired,9.0,11.0,17.0,Yes,1500
+C00235,Sales,Company website,2025-02-27,Applied,,,,,200
+C00236,IT,Job portal,2025-02-12,Applied,,,,,400
+C00237,R&D,Job portal,2025-04-20,Applied,,,,,400
+C00238,R&D,Job portal,2025-02-25,Screened,11.0,,,,400
+C00239,IT,LinkedIn,2025-05-17,Screened,8.0,,,,900
+C00240,Operations,Employee referral,2025-03-19,Applied,,,,,1500
+C00241,IT,Job portal,2025-02-14,Applied,,,,,400
+C00242,R&D,LinkedIn,2025-08-22,Hired,21.0,24.0,31.0,Yes,900
+C00243,Operations,Campus,2025-09-28,Hired,9.0,19.0,24.0,Yes,700
+C00244,HR,Campus,2025-07-15,Applied,,,,,700
+C00245,R&D,Job portal,2025-03-14,Applied,,,,,400
+C00246,Operations,Employee referral,2025-12-27,Offered,7.0,24.0,27.0,No,1500
+C00247,IT,Job portal,2025-10-26,Screened,4.0,,,,400
+C00248,IT,Job portal,2025-02-11,Applied,,,,,400
+C00249,IT,Employee referral,2025-03-20,Screened,6.0,,,,1500
+C00250,IT,Employee referral,2025-06-15,Hired,4.0,9.0,23.0,Yes,1500
+C00251,Operations,Job portal,2025-06-29,Screened,5.0,,,,400
+C00252,Sales,Company website,2025-01-06,Screened,4.0,,,,200
+C00253,HR,LinkedIn,2025-11-03,Applied,,,,,900
+C00254,IT,Employee referral,2025-05-03,Interviewed,2.0,15.0,,,1500
+C00255,Finance,Job portal,2025-06-16,Applied,,,,,400
+C00256,Sales,Job portal,2025-09-26,Applied,,,,,400
+C00257,HR,Job portal,2025-02-17,Screened,6.0,,,,400
+C00258,IT,Job portal,2025-07-01,Interviewed,4.0,20.0,,,400
+C00259,R&D,LinkedIn,2025-09-05,Applied,,,,,900
+C00260,Sales,Job portal,2025-07-22,Applied,,,,,400
+C00261,Operations,LinkedIn,2025-03-04,Applied,,,,,900
+C00262,IT,Employee referral,2025-12-09,Interviewed,4.0,12.0,,,1500
+C00263,R&D,Campus,2025-07-06,Applied,,,,,700
+C00264,Sales,Campus,2025-06-07,Screened,10.0,,,,700
+C00265,Finance,Company website,2025-08-24,Applied,,,,,200
+C00266,IT,Job portal,2025-02-09,Applied,,,,,400
+C00267,Sales,Employee referral,2025-02-08,Applied,,,,,1500
+C00268,IT,Campus,2025-11-12,Screened,6.0,,,,700
+C00269,Sales,LinkedIn,2025-05-18,Screened,6.0,,,,900
+C00270,IT,Campus,2025-05-22,Applied,,,,,700
+C00271,R&D,Employee referral,2025-01-25,Interviewed,2.0,10.0,,,1500
+C00272,R&D,Job portal,2025-07-21,Applied,,,,,400
+C00273,HR,Company website,2025-12-09,Hired,5.0,24.0,44.0,Yes,200
+C00274,IT,LinkedIn,2025-09-16,Screened,4.0,,,,900
+C00275,Finance,LinkedIn,2025-07-19,Screened,3.0,,,,900
+C00276,R&D,Company website,2025-10-23,Interviewed,5.0,13.0,,,200
+C00277,IT,Company website,2025-09-28,Interviewed,2.0,8.0,,,200
+C00278,IT,Employee referral,2025-10-17,Applied,,,,,1500
+C00279,IT,LinkedIn,2025-12-16,Offered,7.0,17.0,29.0,No,900
+C00280,IT,Company website,2025-08-12,Applied,,,,,200
+C00281,R&D,Company website,2025-11-15,Hired,4.0,14.0,20.0,Yes,200
+C00282,IT,LinkedIn,2025-06-17,Applied,,,,,900
+C00283,IT,LinkedIn,2025-09-21,Applied,,,,,900
+C00284,R&D,Company website,2025-11-28,Interviewed,8.0,15.0,,,200
+C00285,Operations,Job portal,2025-02-11,Applied,,,,,400
+C00286,Sales,Campus,2025-11-29,Interviewed,6.0,17.0,,,700
+C00287,Sales,Job portal,2025-02-05,Applied,,,,,400
+C00288,Finance,Recruitment agency,2025-09-02,Screened,6.0,,,,6000
+C00289,R&D,Company website,2025-07-01,Applied,,,,,200
+C00290,Finance,Recruitment agency,2025-03-12,Applied,,,,,6000
+C00291,R&D,Campus,2025-03-04,Applied,,,,,700
+C00292,Operations,Employee referral,2025-10-03,Applied,,,,,1500
+C00293,Operations,LinkedIn,2025-07-27,Applied,,,,,900
+C00294,IT,Job portal,2025-07-26,Screened,7.0,,,,400
+C00295,HR,Job portal,2025-07-03,Screened,5.0,,,,400
+C00296,IT,Job portal,2025-04-25,Screened,8.0,,,,400
+C00297,Sales,Job portal,2025-01-16,Applied,,,,,400
+C00298,Operations,Employee referral,2025-04-23,Hired,3.0,13.0,23.0,Yes,1500
+C00299,Sales,Employee referral,2025-01-19,Applied,,,,,1500
+C00300,Sales,LinkedIn,2025-01-30,Screened,9.0,,,,900
+C00301,R&D,LinkedIn,2025-09-24,Interviewed,3.0,15.0,,,900
+C00302,Operations,Employee referral,2025-03-03,Offered,3.0,11.0,24.0,No,1500
+C00303,Finance,LinkedIn,2025-02-09,Applied,,,,,900
+C00304,IT,Employee referral,2025-12-26,Applied,,,,,1500
+C00305,Sales,LinkedIn,2025-02-24,Screened,8.0,,,,900
+C00306,Sales,LinkedIn,2025-05-08,Interviewed,13.0,23.0,,,900
+C00307,R&D,Recruitment agency,2025-08-28,Applied,,,,,6000
+C00308,Sales,Campus,2025-09-23,Screened,4.0,,,,700
+C00309,IT,Job portal,2025-02-09,Applied,,,,,400
+C00310,Operations,Company website,2025-03-24,Applied,,,,,200
+C00311,Operations,Employee referral,2025-04-18,Applied,,,,,1500
+C00312,R&D,Company website,2025-06-09,Applied,,,,,200
+C00313,Operations,Campus,2025-10-02,Applied,,,,,700
+C00314,IT,Recruitment agency,2025-05-04,Applied,,,,,6000
+C00315,R&D,LinkedIn,2025-10-15,Screened,8.0,,,,900
+C00316,Operations,Campus,2025-11-19,Screened,7.0,,,,700
+C00317,Sales,LinkedIn,2025-01-18,Screened,7.0,,,,900
+C00318,Operations,Job portal,2025-10-20,Applied,,,,,400
+C00319,IT,LinkedIn,2025-04-13,Screened,3.0,,,,900
+C00320,IT,Job portal,2025-07-08,Applied,,,,,400
+C00321,R&D,Campus,2025-05-30,Applied,,,,,700
+C00322,IT,LinkedIn,2025-03-15,Screened,12.0,,,,900
+C00323,Operations,Employee referral,2025-03-20,Interviewed,3.0,11.0,,,1500
+C00324,IT,LinkedIn,2025-01-14,Applied,,,,,900
+C00325,Sales,Company website,2025-08-13,Applied,,,,,200
+C00326,IT,LinkedIn,2025-01-12,Applied,,,,,900
+C00327,IT,Job portal,2025-08-17,Applied,,,,,400
+C00328,Sales,Company website,2025-09-17,Screened,5.0,,,,200
+C00329,Operations,Job portal,2025-05-10,Applied,,,,,400
+C00330,Sales,LinkedIn,2025-01-03,Applied,,,,,900
+C00331,R&D,Campus,2025-06-13,Screened,7.0,,,,700
+C00332,Sales,LinkedIn,2025-04-04,Applied,,,,,900
+C00333,IT,Company website,2025-09-05,Screened,5.0,,,,200
+C00334,Operations,LinkedIn,2025-09-14,Applied,,,,,900
+C00335,R&D,Company website,2025-12-05,Applied,,,,,200
+C00336,R&D,Job portal,2025-11-19,Applied,,,,,400
+C00337,Operations,Employee referral,2025-05-18,Interviewed,3.0,5.0,,,1500
+C00338,Sales,Job portal,2025-04-21,Applied,,,,,400
+C00339,Sales,Job portal,2025-10-28,Screened,9.0,,,,400
+C00340,IT,LinkedIn,2025-09-12,Applied,,,,,900
+C00341,R&D,Job portal,2025-01-04,Screened,9.0,,,,400
+C00342,Sales,Recruitment agency,2025-06-22,Screened,3.0,,,,6000
+C00343,IT,Company website,2025-10-14,Screened,10.0,,,,200
+C00344,R&D,Company website,2025-12-29,Applied,,,,,200
+C00345,R&D,Campus,2025-03-19,Hired,3.0,5.0,15.0,Yes,700
+C00346,R&D,LinkedIn,2025-11-29,Screened,7.0,,,,900
+C00347,R&D,Employee referral,2025-12-25,Interviewed,3.0,8.0,,,1500
+C00348,IT,Campus,2025-03-04,Applied,,,,,700
+C00349,Sales,Campus,2025-05-20,Screened,3.0,,,,700
+C00350,IT,Campus,2025-01-30,Interviewed,8.0,16.0,,,700
+C00351,R&D,LinkedIn,2025-03-27,Screened,4.0,,,,900
+C00352,Sales,Campus,2025-06-23,Hired,2.0,4.0,9.0,Yes,700
+C00353,Sales,Recruitment agency,2025-08-06,Applied,,,,,6000
+C00354,Finance,Job portal,2025-02-25,Applied,,,,,400
+C00355,IT,LinkedIn,2025-06-28,Interviewed,2.0,5.0,,,900
+C00356,IT,Campus,2025-08-09,Applied,,,,,700
+C00357,Finance,Company website,2025-01-27,Applied,,,,,200
+C00358,Finance,Recruitment agency,2025-12-10,Applied,,,,,6000
+C00359,IT,Campus,2025-12-15,Applied,,,,,700
+C00360,IT,Company website,2025-10-17,Hired,6.0,12.0,24.0,Yes,200
+C00361,Sales,LinkedIn,2025-04-13,Screened,3.0,,,,900
+C00362,Sales,LinkedIn,2025-08-01,Applied,,,,,900
+C00363,HR,Employee referral,2025-04-12,Applied,,,,,1500
+C00364,Operations,Job portal,2025-11-28,Screened,2.0,,,,400
+C00365,Sales,LinkedIn,2025-08-22,Screened,4.0,,,,900
+C00366,HR,Job portal,2025-12-06,Applied,,,,,400
+C00367,R&D,Recruitment agency,2025-05-31,Applied,,,,,6000
+C00368,IT,Job portal,2025-01-03,Applied,,,,,400
+C00369,Sales,Job portal,2025-03-27,Applied,,,,,400
+C00370,Sales,LinkedIn,2025-05-26,Hired,10.0,33.0,48.0,Yes,900
+C00371,Operations,Job portal,2025-03-21,Screened,4.0,,,,400
+C00372,Finance,Job portal,2025-07-25,Applied,,,,,400
+C00373,Sales,Job portal,2025-10-03,Applied,,,,,400
+C00374,Sales,Job portal,2025-09-03,Applied,,,,,400
+C00375,IT,Company website,2025-01-06,Hired,3.0,25.0,31.0,Yes,200
+C00376,Sales,LinkedIn,2025-06-28,Screened,16.0,,,,900
+C00377,IT,LinkedIn,2025-11-01,Applied,,,,,900
+C00378,Sales,Job portal,2025-10-29,Applied,,,,,400
+C00379,Operations,Company website,2025-04-04,Applied,,,,,200
+C00380,IT,LinkedIn,2025-02-24,Applied,,,,,900
+C00381,Sales,Campus,2025-03-08,Applied,,,,,700
+C00382,Sales,Employee referral,2025-08-21,Screened,3.0,,,,1500
+C00383,Sales,LinkedIn,2025-09-11,Interviewed,29.0,40.0,,,900
+C00384,Finance,Job portal,2025-08-20,Applied,,,,,400
+C00385,Finance,LinkedIn,2025-09-05,Applied,,,,,900
+C00386,IT,Job portal,2025-06-27,Applied,,,,,400
+C00387,R&D,Employee referral,2025-02-15,Screened,2.0,,,,1500
+C00388,IT,Job portal,2025-11-19,Applied,,,,,400
+C00389,R&D,Recruitment agency,2025-07-04,Applied,,,,,6000
+C00390,R&D,LinkedIn,2025-10-07,Screened,5.0,,,,900
+C00391,Sales,Campus,2025-04-24,Screened,3.0,,,,700
+C00392,R&D,Job portal,2025-12-08,Screened,6.0,,,,400
+C00393,HR,LinkedIn,2025-09-08,Applied,,,,,900
+C00394,R&D,Company website,2025-09-14,Applied,,,,,200
+C00395,Operations,Job portal,2025-04-02,Applied,,,,,400
+C00396,R&D,Job portal,2025-06-28,Applied,,,,,400
+C00397,Sales,Recruitment agency,2025-10-13,Applied,,,,,6000
+C00398,Sales,Employee referral,2025-02-28,Screened,5.0,,,,1500
+C00399,Finance,LinkedIn,2025-01-29,Applied,,,,,900
+C00400,Operations,Job portal,2025-08-07,Applied,,,,,400
+C00401,Sales,Employee referral,2025-06-07,Screened,5.0,,,,1500
+C00402,Operations,Employee referral,2025-10-23,Applied,,,,,1500
+C00403,HR,Campus,2025-01-13,Applied,,,,,700
+C00404,Sales,LinkedIn,2025-01-04,Applied,,,,,900
+C00405,Sales,LinkedIn,2025-05-26,Screened,5.0,,,,900
+C00406,IT,Company website,2025-03-06,Offered,5.0,17.0,25.0,No,200
+C00407,Sales,Employee referral,2025-06-23,Interviewed,7.0,26.0,,,1500
+C00408,R&D,LinkedIn,2025-08-19,Screened,8.0,,,,900
+C00409,IT,Job portal,2025-10-14,Applied,,,,,400
+C00410,Sales,Job portal,2025-08-28,Applied,,,,,400
+C00411,Operations,Campus,2025-01-24,Screened,6.0,,,,700
+C00412,Sales,Job portal,2025-12-05,Applied,,,,,400
+C00413,Sales,LinkedIn,2025-09-27,Applied,,,,,900
+C00414,Sales,Employee referral,2025-12-12,Screened,6.0,,,,1500
+C00415,IT,Company website,2025-06-04,Interviewed,5.0,14.0,,,200
+C00416,HR,Job portal,2025-12-01,Applied,,,,,400
+C00417,IT,Job portal,2025-07-04,Applied,,,,,400
+C00418,IT,LinkedIn,2025-12-29,Applied,,,,,900
+C00419,Sales,Campus,2025-05-29,Hired,4.0,16.0,27.0,Yes,700
+C00420,Finance,Job portal,2025-03-06,Applied,,,,,400
+C00421,R&D,Employee referral,2025-03-07,Hired,5.0,12.0,24.0,Yes,1500
+C00422,Sales,LinkedIn,2025-02-19,Applied,,,,,900
+C00423,Finance,Job portal,2025-07-08,Applied,,,,,400
+C00424,Sales,Company website,2025-03-30,Interviewed,3.0,13.0,,,200
+C00425,Finance,Employee referral,2025-09-08,Interviewed,4.0,17.0,,,1500
+C00426,Sales,Job portal,2025-12-29,Applied,,,,,400
+C00427,IT,LinkedIn,2025-10-31,Applied,,,,,900
+C00428,R&D,LinkedIn,2025-11-28,Applied,,,,,900
+C00429,Operations,Employee referral,2025-09-24,Hired,6.0,15.0,21.0,Yes,1500
+C00430,Sales,LinkedIn,2025-03-29,Interviewed,3.0,11.0,,,900
+C00431,IT,Job portal,2025-10-21,Applied,,,,,400
+C00432,R&D,LinkedIn,2025-11-17,Applied,,,,,900
+C00433,IT,Recruitment agency,2025-09-04,Interviewed,2.0,8.0,,,6000
+C00434,IT,Job portal,2025-12-12,Applied,,,,,400
+C00435,Sales,Campus,2025-01-24,Screened,5.0,,,,700
+C00436,Operations,Employee referral,2025-02-23,Screened,8.0,,,,1500
+C00437,Operations,Job portal,2025-12-04,Applied,,,,,400
+C00438,R&D,LinkedIn,2025-10-16,Screened,9.0,,,,900
+C00439,IT,Job portal,2025-03-17,Screened,3.0,,,,400
+C00440,IT,Company website,2025-09-16,Screened,2.0,,,,200
+C00441,Sales,LinkedIn,2025-08-24,Applied,,,,,900
+C00442,HR,Recruitment agency,2025-06-30,Screened,12.0,,,,6000
+C00443,Operations,Recruitment agency,2025-04-09,Screened,9.0,,,,6000
+C00444,R&D,Job portal,2025-02-19,Applied,,,,,400
+C00445,IT,LinkedIn,2025-02-13,Applied,,,,,900
+C00446,Operations,LinkedIn,2025-08-30,Applied,,,,,900
+C00447,Sales,Employee referral,2025-04-16,Applied,,,,,1500
+C00448,Finance,Campus,2025-08-31,Screened,6.0,,,,700
+C00449,Sales,LinkedIn,2025-02-08,Applied,,,,,900
+C00450,Sales,LinkedIn,2025-03-08,Applied,,,,,900
+C00451,Operations,LinkedIn,2025-07-02,Applied,,,,,900
+C00452,IT,Company website,2025-08-31,Applied,,,,,200
+C00453,R&D,LinkedIn,2025-05-07,Applied,,,,,900
+C00454,IT,Recruitment agency,2025-10-02,Applied,,,,,6000
+C00455,Operations,Job portal,2025-04-20,Applied,,,,,400
+C00456,Sales,LinkedIn,2025-11-23,Applied,,,,,900
+C00457,Sales,Recruitment agency,2025-04-23,Screened,5.0,,,,6000
+C00458,R&D,LinkedIn,2025-12-14,Screened,7.0,,,,900
+C00459,HR,LinkedIn,2025-12-21,Screened,7.0,,,,900
+C00460,Finance,Recruitment agency,2025-07-01,Applied,,,,,6000
+C00461,Sales,Employee referral,2025-04-25,Screened,2.0,,,,1500
+C00462,R&D,LinkedIn,2025-11-21,Applied,,,,,900
+C00463,Operations,Campus,2025-10-07,Applied,,,,,700
+C00464,Sales,Job portal,2025-03-27,Applied,,,,,400
+C00465,Sales,Job portal,2025-06-04,Applied,,,,,400
+C00466,IT,Company website,2025-05-03,Applied,,,,,200
+C00467,Operations,Employee referral,2025-10-28,Applied,,,,,1500
+C00468,R&D,Job portal,2025-02-03,Applied,,,,,400
+C00469,Operations,Job portal,2025-07-14,Applied,,,,,400
+C00470,Sales,Employee referral,2025-01-12,Hired,8.0,17.0,33.0,Yes,1500
+C00471,R&D,Job portal,2025-07-16,Applied,,,,,400
+C00472,Sales,Campus,2025-04-12,Interviewed,4.0,7.0,,,700
+C00473,Sales,Job portal,2025-12-01,Applied,,,,,400
+C00474,IT,Job portal,2025-05-29,Applied,,,,,400
+C00475,IT,Campus,2025-04-30,Interviewed,3.0,15.0,,,700
+C00476,Finance,LinkedIn,2025-06-28,Applied,,,,,900
+C00477,Sales,LinkedIn,2025-06-26,Applied,,,,,900
+C00478,Sales,Recruitment agency,2025-11-06,Screened,9.0,,,,6000
+C00479,Sales,Job portal,2025-08-12,Applied,,,,,400
+C00480,Finance,Employee referral,2025-11-10,Applied,,,,,1500
+C00481,IT,Job portal,2025-07-02,Applied,,,,,400
+C00482,Sales,Job portal,2025-01-07,Applied,,,,,400
+C00483,Sales,Company website,2025-10-25,Applied,,,,,200
+C00484,HR,LinkedIn,2025-02-04,Screened,7.0,,,,900
+C00485,Sales,LinkedIn,2025-05-02,Applied,,,,,900
+C00486,IT,Job portal,2025-10-11,Applied,,,,,400
+C00487,Sales,Recruitment agency,2025-12-21,Applied,,,,,6000
+C00488,IT,Job portal,2025-12-08,Applied,,,,,400
+C00489,Operations,Campus,2025-07-19,Offered,3.0,12.0,28.0,No,700
+C00490,Sales,LinkedIn,2025-03-07,Applied,,,,,900
+C00491,IT,Recruitment agency,2025-09-03,Applied,,,,,6000
+C00492,R&D,Job portal,2025-01-13,Applied,,,,,400
+C00493,IT,Campus,2025-06-09,Interviewed,3.0,9.0,,,700
+C00494,Operations,Recruitment agency,2025-04-16,Applied,,,,,6000
+C00495,R&D,Job portal,2025-08-31,Interviewed,5.0,14.0,,,400
+C00496,Sales,Company website,2025-10-30,Applied,,,,,200
+C00497,Operations,Employee referral,2025-11-09,Applied,,,,,1500
+C00498,IT,Recruitment agency,2025-06-22,Hired,12.0,22.0,34.0,Yes,66000
+C00499,Finance,Job portal,2025-02-08,Screened,9.0,,,,400
+C00500,Sales,Job portal,2025-05-24,Interviewed,6.0,12.0,,,400
+C00501,Operations,Company website,2025-01-03,Hired,5.0,12.0,16.0,Yes,200
+C00502,IT,Campus,2025-07-09,Interviewed,7.0,21.0,,,700
+C00503,IT,LinkedIn,2025-05-18,Applied,,,,,900
+C00504,IT,LinkedIn,2025-07-14,Applied,,,,,900
+C00505,Sales,Job portal,2025-03-02,Applied,,,,,400
+C00506,Operations,LinkedIn,2025-12-31,Applied,,,,,900
+C00507,Operations,Company website,2025-03-24,Screened,5.0,,,,200
+C00508,Sales,Employee referral,2025-04-10,Screened,8.0,,,,1500
+C00509,Operations,LinkedIn,2025-09-23,Applied,,,,,900
+C00510,IT,LinkedIn,2025-02-14,Applied,,,,,900
+C00511,R&D,Campus,2025-02-21,Screened,7.0,,,,700
+C00512,R&D,Employee referral,2025-05-19,Offered,8.0,14.0,49.0,No,1500
+C00513,Sales,Campus,2025-02-21,Interviewed,13.0,25.0,,,700
+C00514,Sales,Job portal,2025-10-12,Applied,,,,,400
+C00515,IT,Recruitment agency,2025-11-22,Screened,4.0,,,,6000
+C00516,Finance,Employee referral,2025-05-15,Interviewed,5.0,16.0,,,1500
+C00517,Operations,Campus,2025-06-18,Applied,,,,,700
+C00518,Operations,LinkedIn,2025-04-20,Applied,,,,,900
+C00519,R&D,Company website,2025-11-08,Screened,6.0,,,,200
+C00520,Finance,LinkedIn,2025-03-18,Screened,11.0,,,,900
+C00521,IT,LinkedIn,2025-11-19,Applied,,,,,900
+C00522,IT,Job portal,2025-08-28,Applied,,,,,400
+C00523,R&D,Campus,2025-08-14,Screened,9.0,,,,700
+C00524,Operations,Recruitment agency,2025-10-14,Applied,,,,,6000
+C00525,Operations,Job portal,2025-12-06,Applied,,,,,400
+C00526,Finance,LinkedIn,2025-09-24,Applied,,,,,900
+C00527,R&D,LinkedIn,2025-01-12,Offered,4.0,15.0,23.0,No,900
+C00528,IT,Recruitment agency,2025-01-04,Interviewed,8.0,11.0,,,6000
+C00529,Sales,Job portal,2025-05-12,Applied,,,,,400
+C00530,Operations,Employee referral,2025-01-16,Applied,,,,,1500
+C00531,Operations,Campus,2025-08-29,Applied,,,,,700
+C00532,IT,Job portal,2025-09-11,Applied,,,,,400
+C00533,Operations,Campus,2025-10-07,Applied,,,,,700
+C00534,R&D,LinkedIn,2025-09-20,Offered,5.0,21.0,26.0,No,900
+C00535,IT,Job portal,2025-05-25,Screened,7.0,,,,400
+C00536,R&D,Employee referral,2025-05-24,Interviewed,7.0,9.0,,,1500
+C00537,Sales,Company website,2025-06-14,Applied,,,,,200
+C00538,HR,LinkedIn,2025-07-20,Applied,,,,,900
+C00539,IT,Company website,2025-12-19,Applied,,,,,200
+C00540,R&D,Job portal,2025-01-16,Interviewed,6.0,12.0,,,400
+C00541,Operations,Employee referral,2025-09-25,Screened,7.0,,,,1500
+C00542,Sales,Campus,2025-11-30,Screened,4.0,,,,700
+C00543,Finance,Recruitment agency,2025-03-18,Hired,3.0,11.0,44.0,Yes,66000
+C00544,Sales,Job portal,2025-05-06,Applied,,,,,400
+C00545,R&D,Company website,2025-09-15,Applied,,,,,200
+C00546,R&D,LinkedIn,2025-03-29,Applied,,,,,900
+C00547,IT,Job portal,2025-08-18,Screened,14.0,,,,400
+C00548,Operations,Recruitment agency,2025-11-07,Applied,,,,,6000
+C00549,HR,Campus,2025-02-27,Applied,,,,,700
+C00550,R&D,Company website,2025-08-29,Applied,,,,,200
+C00551,R&D,Job portal,2025-10-04,Screened,16.0,,,,400
+C00552,Operations,LinkedIn,2025-08-23,Screened,9.0,,,,900
+C00553,Operations,Campus,2025-03-21,Applied,,,,,700
+C00554,R&D,Company website,2025-07-08,Applied,,,,,200
+C00555,Operations,LinkedIn,2025-05-02,Applied,,,,,900
+C00556,HR,Employee referral,2025-05-15,Screened,3.0,,,,1500
+C00557,IT,LinkedIn,2025-11-13,Applied,,,,,900
+C00558,R&D,Company website,2025-12-27,Interviewed,10.0,12.0,,,200
+C00559,R&D,LinkedIn,2025-07-08,Hired,4.0,13.0,27.0,Yes,900
+C00560,Operations,LinkedIn,2025-08-24,Applied,,,,,900
+C00561,Sales,Job portal,2025-07-07,Applied,,,,,400
+C00562,HR,Job portal,2025-10-19,Applied,,,,,400
+C00563,Finance,Company website,2025-10-15,Screened,3.0,,,,200
+C00564,IT,LinkedIn,2025-01-26,Screened,10.0,,,,900
+C00565,Sales,Company website,2025-12-30,Interviewed,4.0,15.0,,,200
+C00566,Operations,LinkedIn,2025-02-08,Interviewed,3.0,10.0,,,900
+C00567,IT,Job portal,2025-09-07,Applied,,,,,400
+C00568,Sales,Job portal,2025-01-13,Applied,,,,,400
+C00569,IT,Company website,2025-02-03,Screened,3.0,,,,200
+C00570,IT,LinkedIn,2025-06-11,Applied,,,,,900
+C00571,Operations,Job portal,2025-05-25,Applied,,,,,400
+C00572,IT,LinkedIn,2025-06-18,Applied,,,,,900
+C00573,Sales,Company website,2025-02-16,Applied,,,,,200
+C00574,Operations,Job portal,2025-07-31,Applied,,,,,400
+C00575,Finance,Job portal,2025-11-14,Applied,,,,,400
+C00576,Operations,Job portal,2025-01-15,Interviewed,6.0,14.0,,,400
+C00577,R&D,Recruitment agency,2025-01-30,Applied,,,,,6000
+C00578,R&D,LinkedIn,2025-11-30,Interviewed,5.0,18.0,,,900
+C00579,Sales,Company website,2025-01-16,Applied,,,,,200
+C00580,IT,Job portal,2025-11-10,Applied,,,,,400
+C00581,Operations,Recruitment agency,2025-09-25,Applied,,,,,6000
+C00582,HR,Job portal,2025-08-02,Applied,,,,,400
+C00583,Sales,Employee referral,2025-05-25,Interviewed,5.0,9.0,,,1500
+C00584,IT,Company website,2025-04-05,Applied,,,,,200
+C00585,IT,Job portal,2025-08-07,Screened,5.0,,,,400
+C00586,Operations,LinkedIn,2025-12-10,Applied,,,,,900
+C00587,R&D,Job portal,2025-11-11,Applied,,,,,400
+C00588,IT,Recruitment agency,2025-03-09,Screened,5.0,,,,6000
+C00589,IT,Job portal,2025-04-15,Applied,,,,,400
+C00590,R&D,Campus,2025-06-23,Hired,6.0,8.0,27.0,Yes,700
+C00591,Finance,Job portal,2025-08-18,Screened,5.0,,,,400
+C00592,IT,LinkedIn,2025-11-20,Hired,4.0,23.0,38.0,Yes,900
+C00593,Sales,LinkedIn,2025-07-07,Interviewed,3.0,21.0,,,900
+C00594,Finance,Employee referral,2025-03-01,Hired,15.0,22.0,29.0,Yes,1500
+C00595,R&D,LinkedIn,2025-12-12,Screened,2.0,,,,900
+C00596,Operations,Recruitment agency,2025-05-24,Screened,10.0,,,,6000
+C00597,R&D,LinkedIn,2025-10-11,Applied,,,,,900
+C00598,Sales,Job portal,2025-05-06,Applied,,,,,400
+C00599,IT,LinkedIn,2025-12-12,Applied,,,,,900
+C00600,Sales,Job portal,2025-01-05,Screened,6.0,,,,400
+C00601,IT,LinkedIn,2025-10-16,Applied,,,,,900
+C00602,Finance,Employee referral,2025-12-15,Screened,12.0,,,,1500
+C00603,Sales,Company website,2025-03-24,Screened,3.0,,,,200
+C00604,IT,LinkedIn,2025-10-18,Applied,,,,,900
+C00605,IT,LinkedIn,2025-12-12,Applied,,,,,900
+C00606,Sales,Company website,2025-04-13,Interviewed,1.0,3.0,,,200
+C00607,Sales,Job portal,2025-11-21,Applied,,,,,400
+C00608,Operations,Employee referral,2025-01-14,Interviewed,5.0,19.0,,,1500
+C00609,Sales,Employee referral,2025-02-27,Applied,,,,,1500
+C00610,IT,Job portal,2025-04-23,Screened,2.0,,,,400
+C00611,Sales,Job portal,2025-05-27,Applied,,,,,400
+C00612,R&D,Job portal,2025-11-14,Applied,,,,,400
+C00613,IT,LinkedIn,2025-04-29,Applied,,,,,900
+C00614,Operations,Job portal,2025-10-11,Applied,,,,,400
+C00615,HR,Employee referral,2025-12-09,Interviewed,10.0,20.0,,,1500
+C00616,IT,LinkedIn,2025-07-18,Applied,,,,,900
+C00617,R&D,Employee referral,2025-10-27,Screened,8.0,,,,1500
+C00618,R&D,Campus,2025-11-23,Applied,,,,,700
+C00619,IT,Recruitment agency,2025-08-14,Screened,2.0,,,,6000
+C00620,Finance,Campus,2025-07-20,Screened,5.0,,,,700
+C00621,Operations,Job portal,2025-05-27,Applied,,,,,400
+C00622,IT,LinkedIn,2025-12-12,Applied,,,,,900
+C00623,Operations,Campus,2025-06-30,Applied,,,,,700
+C00624,Finance,Job portal,2025-10-16,Interviewed,7.0,12.0,,,400
+C00625,Operations,Job portal,2025-03-10,Applied,,,,,400
+C00626,Sales,Recruitment agency,2025-12-08,Hired,2.0,8.0,14.0,Yes,66000
+C00627,Sales,Job portal,2025-08-16,Applied,,,,,400
+C00628,Finance,Job portal,2025-09-18,Applied,,,,,400
+C00629,Operations,Job portal,2025-05-10,Screened,3.0,,,,400
+C00630,Operations,Campus,2025-11-29,Applied,,,,,700
+C00631,IT,Recruitment agency,2025-11-15,Interviewed,8.0,10.0,,,6000
+C00632,HR,Job portal,2025-03-12,Interviewed,4.0,16.0,,,400
+C00633,Sales,Recruitment agency,2025-12-13,Applied,,,,,6000
+C00634,R&D,LinkedIn,2025-02-01,Applied,,,,,900
+C00635,Sales,Recruitment agency,2025-04-22,Screened,5.0,,,,6000
+C00636,Sales,LinkedIn,2025-09-27,Interviewed,7.0,10.0,,,900
+C00637,Sales,Employee referral,2025-03-02,Hired,2.0,8.0,18.0,Yes,1500
+C00638,Sales,Job portal,2025-03-13,Applied,,,,,400
+C00639,R&D,Job portal,2025-07-18,Applied,,,,,400
+C00640,Finance,Campus,2025-12-26,Applied,,,,,700
+C00641,IT,Job portal,2025-11-30,Applied,,,,,400
+C00642,IT,Campus,2025-08-18,Hired,5.0,20.0,25.0,Yes,700
+C00643,HR,Employee referral,2025-12-09,Screened,11.0,,,,1500
+C00644,HR,Employee referral,2025-03-11,Hired,1.0,9.0,20.0,Yes,1500
+C00645,R&D,Job portal,2025-12-20,Applied,,,,,400
+C00646,Sales,LinkedIn,2025-03-06,Applied,,,,,900
+C00647,R&D,LinkedIn,2025-06-27,Screened,8.0,,,,900
+C00648,Operations,Job portal,2025-12-18,Screened,8.0,,,,400
+C00649,Sales,Campus,2025-03-20,Offered,2.0,10.0,26.0,No,700
+C00650,R&D,Employee referral,2025-10-15,Screened,6.0,,,,1500
+C00651,Sales,Company website,2025-08-30,Applied,,,,,200
+C00652,IT,Campus,2025-09-23,Screened,5.0,,,,700
+C00653,Operations,Company website,2025-04-10,Applied,,,,,200
+C00654,Operations,Job portal,2025-11-01,Applied,,,,,400
+C00655,R&D,Company website,2025-06-03,Applied,,,,,200
+C00656,Operations,LinkedIn,2025-12-06,Applied,,,,,900
+C00657,Finance,Employee referral,2025-08-22,Hired,9.0,13.0,19.0,Yes,1500
+C00658,Operations,Job portal,2025-01-01,Screened,2.0,,,,400
+C00659,Operations,LinkedIn,2025-04-09,Applied,,,,,900
+C00660,IT,Job portal,2025-01-31,Applied,,,,,400
+C00661,R&D,LinkedIn,2025-07-05,Applied,,,,,900
+C00662,Finance,Job portal,2025-03-20,Applied,,,,,400
+C00663,R&D,Job portal,2025-08-23,Interviewed,11.0,14.0,,,400
+C00664,Sales,Recruitment agency,2025-10-22,Hired,7.0,12.0,33.0,Yes,66000
+C00665,Operations,Recruitment agency,2025-04-08,Screened,7.0,,,,6000
+C00666,Operations,Recruitment agency,2025-07-11,Screened,4.0,,,,6000
+C00667,Sales,Recruitment agency,2025-09-24,Applied,,,,,6000
+C00668,Operations,LinkedIn,2025-05-24,Applied,,,,,900
+C00669,Sales,Company website,2025-11-14,Screened,6.0,,,,200
+C00670,Sales,Job portal,2025-03-03,Applied,,,,,400
+C00671,Operations,Recruitment agency,2025-05-09,Hired,8.0,17.0,28.0,Yes,66000
+C00672,Operations,LinkedIn,2025-05-26,Applied,,,,,900
+C00673,HR,Employee referral,2025-09-28,Screened,3.0,,,,1500
+C00674,Sales,LinkedIn,2025-12-08,Applied,,,,,900
+C00675,Sales,LinkedIn,2025-11-12,Applied,,,,,900
+C00676,Sales,Job portal,2025-12-26,Screened,5.0,,,,400
+C00677,Operations,LinkedIn,2025-11-30,Applied,,,,,900
+C00678,Finance,Employee referral,2025-07-08,Screened,5.0,,,,1500
+C00679,Operations,Campus,2025-04-06,Applied,,,,,700
+C00680,IT,Job portal,2025-01-12,Applied,,,,,400
+C00681,Operations,Employee referral,2025-01-25,Applied,,,,,1500
+C00682,Sales,Employee referral,2025-08-29,Interviewed,5.0,9.0,,,1500
+C00683,IT,Employee referral,2025-05-11,Hired,8.0,17.0,38.0,Yes,1500
+C00684,Sales,Campus,2025-06-27,Screened,9.0,,,,700
+C00685,IT,LinkedIn,2025-10-02,Interviewed,8.0,14.0,,,900
+C00686,Finance,Employee referral,2025-03-04,Interviewed,1.0,6.0,,,1500
+C00687,Sales,Campus,2025-05-22,Applied,,,,,700
+C00688,Sales,LinkedIn,2025-04-16,Applied,,,,,900
+C00689,IT,Job portal,2025-11-16,Applied,,,,,400
+C00690,IT,LinkedIn,2025-02-20,Applied,,,,,900
+C00691,Finance,Job portal,2025-01-15,Screened,2.0,,,,400
+C00692,IT,Job portal,2025-02-24,Applied,,,,,400
+C00693,Operations,Employee referral,2025-11-11,Applied,,,,,1500
+C00694,Sales,Job portal,2025-05-14,Applied,,,,,400
+C00695,Sales,Employee referral,2025-06-04,Interviewed,4.0,10.0,,,1500
+C00696,IT,Company website,2025-12-04,Applied,,,,,200
+C00697,IT,Company website,2025-05-21,Interviewed,3.0,10.0,,,200
+C00698,Operations,Campus,2025-08-15,Applied,,,,,700
+C00699,R&D,Employee referral,2025-07-12,Hired,3.0,17.0,20.0,Yes,1500
+C00700,IT,LinkedIn,2025-05-31,Applied,,,,,900
+C00701,Operations,Job portal,2025-05-03,Applied,,,,,400
+C00702,R&D,LinkedIn,2025-10-03,Applied,,,,,900
+C00703,Operations,LinkedIn,2025-11-11,Applied,,,,,900
+C00704,R&D,LinkedIn,2025-10-14,Screened,2.0,,,,900
+C00705,Operations,Campus,2025-09-03,Applied,,,,,700
+C00706,IT,Campus,2025-08-02,Applied,,,,,700
+C00707,R&D,LinkedIn,2025-03-30,Screened,5.0,,,,900
+C00708,IT,LinkedIn,2025-03-09,Screened,2.0,,,,900
+C00709,Finance,LinkedIn,2025-08-11,Applied,,,,,900
+C00710,R&D,Job portal,2025-02-21,Applied,,,,,400
+C00711,R&D,Job portal,2025-08-09,Applied,,,,,400
+C00712,HR,Campus,2025-08-09,Applied,,,,,700
+C00713,Operations,Company website,2025-02-18,Applied,,,,,200
+C00714,Operations,Job portal,2025-10-20,Applied,,,,,400
+C00715,Sales,Employee referral,2025-07-29,Applied,,,,,1500
+C00716,Sales,Campus,2025-04-15,Screened,7.0,,,,700
+C00717,Sales,Recruitment agency,2025-03-13,Screened,4.0,,,,6000
+C00718,Sales,Campus,2025-07-15,Applied,,,,,700
+C00719,Operations,LinkedIn,2025-06-10,Screened,3.0,,,,900
+C00720,R&D,Job portal,2025-08-23,Applied,,,,,400
+C00721,R&D,Employee referral,2025-09-05,Applied,,,,,1500
+C00722,Sales,Job portal,2025-06-09,Applied,,,,,400
+C00723,IT,Company website,2025-04-13,Applied,,,,,200
+C00724,Operations,Job portal,2025-09-01,Applied,,,,,400
+C00725,Finance,Company website,2025-09-19,Interviewed,12.0,29.0,,,200
+C00726,Operations,Job portal,2025-03-20,Applied,,,,,400
+C00727,Sales,Company website,2025-02-18,Screened,4.0,,,,200
+C00728,IT,Recruitment agency,2025-04-30,Interviewed,6.0,13.0,,,6000
+C00729,Sales,Campus,2025-07-16,Applied,,,,,700
+C00730,Sales,Company website,2025-08-18,Applied,,,,,200
+C00731,Sales,Job portal,2025-06-13,Applied,,,,,400
+C00732,Operations,LinkedIn,2025-10-11,Applied,,,,,900
+C00733,IT,LinkedIn,2025-08-08,Applied,,,,,900
+C00734,Sales,LinkedIn,2025-03-17,Hired,4.0,7.0,31.0,Yes,900
+C00735,Operations,Campus,2025-08-03,Interviewed,6.0,12.0,,,700
+C00736,IT,Job portal,2025-01-04,Interviewed,15.0,24.0,,,400
+C00737,Operations,Employee referral,2025-03-27,Interviewed,6.0,10.0,,,1500
+C00738,Sales,LinkedIn,2025-08-22,Screened,9.0,,,,900
+C00739,HR,Job portal,2025-01-26,Interviewed,8.0,24.0,,,400
+C00740,Operations,Recruitment agency,2025-03-12,Interviewed,3.0,9.0,,,6000
+C00741,R&D,LinkedIn,2025-11-29,Screened,5.0,,,,900
+C00742,Sales,Employee referral,2025-06-06,Applied,,,,,1500
+C00743,IT,LinkedIn,2025-03-23,Applied,,,,,900
+C00744,Sales,Recruitment agency,2025-04-23,Screened,13.0,,,,6000
+C00745,Operations,Job portal,2025-07-29,Applied,,,,,400
+C00746,Sales,Employee referral,2025-11-24,Hired,5.0,12.0,27.0,Yes,1500
+C00747,Operations,Job portal,2025-04-07,Applied,,,,,400
+C00748,HR,Campus,2025-06-03,Applied,,,,,700
+C00749,Sales,Job portal,2025-02-09,Screened,2.0,,,,400
+C00750,Operations,Campus,2025-06-19,Hired,10.0,13.0,27.0,Yes,700
+C00751,Sales,Company website,2025-12-16,Interviewed,3.0,5.0,,,200
+C00752,Sales,Job portal,2025-09-08,Screened,5.0,,,,400
+C00753,IT,LinkedIn,2025-06-16,Applied,,,,,900
+C00754,IT,LinkedIn,2025-10-12,Applied,,,,,900
+C00755,Operations,Campus,2025-11-28,Screened,2.0,,,,700
+C00756,Sales,Employee referral,2025-01-10,Interviewed,6.0,24.0,,,1500
+C00757,HR,LinkedIn,2025-07-08,Applied,,,,,900
+C00758,Sales,LinkedIn,2025-04-05,Applied,,,,,900
+C00759,Sales,Job portal,2025-12-23,Applied,,,,,400
+C00760,IT,LinkedIn,2025-01-11,Applied,,,,,900
+C00761,Operations,LinkedIn,2025-10-12,Interviewed,4.0,20.0,,,900
+C00762,HR,LinkedIn,2025-07-10,Applied,,,,,900
+C00763,IT,Job portal,2025-11-03,Applied,,,,,400
+C00764,IT,Campus,2025-10-11,Applied,,,,,700
+C00765,IT,LinkedIn,2025-05-16,Applied,,,,,900
+C00766,R&D,Company website,2025-01-08,Screened,6.0,,,,200
+C00767,IT,LinkedIn,2025-07-03,Applied,,,,,900
+C00768,Sales,Campus,2025-05-26,Applied,,,,,700
+C00769,Sales,Company website,2025-08-22,Applied,,,,,200
+C00770,Sales,Employee referral,2025-09-10,Interviewed,2.0,11.0,,,1500
+C00771,Sales,Company website,2025-06-29,Screened,5.0,,,,200
+C00772,Sales,Employee referral,2025-07-25,Interviewed,6.0,14.0,,,1500
+C00773,R&D,LinkedIn,2025-05-16,Hired,6.0,16.0,34.0,Yes,900
+C00774,Finance,Employee referral,2025-05-10,Interviewed,17.0,21.0,,,1500
+C00775,R&D,LinkedIn,2025-11-24,Applied,,,,,900
+C00776,R&D,Campus,2025-09-10,Applied,,,,,700
+C00777,Sales,Company website,2025-05-21,Applied,,,,,200
+C00778,R&D,Recruitment agency,2025-11-24,Hired,7.0,11.0,27.0,Yes,66000
+C00779,IT,Company website,2025-08-09,Applied,,,,,200
+C00780,Operations,Job portal,2025-02-06,Applied,,,,,400
+C00781,R&D,Campus,2025-04-19,Applied,,,,,700
+C00782,R&D,LinkedIn,2025-10-15,Applied,,,,,900
+C00783,IT,Job portal,2025-08-04,Applied,,,,,400
+C00784,IT,Job portal,2025-09-12,Offered,4.0,23.0,48.0,No,400
+C00785,IT,Company website,2025-03-27,Applied,,,,,200
+C00786,IT,Campus,2025-12-05,Applied,,,,,700
+C00787,Finance,Employee referral,2025-02-04,Screened,4.0,,,,1500
+C00788,IT,LinkedIn,2025-06-13,Applied,,,,,900
+C00789,IT,LinkedIn,2025-03-27,Applied,,,,,900
+C00790,IT,Company website,2025-03-06,Applied,,,,,200
+C00791,Finance,Campus,2025-12-06,Applied,,,,,700
+C00792,Finance,LinkedIn,2025-01-31,Applied,,,,,900
+C00793,Sales,LinkedIn,2025-12-28,Applied,,,,,900
+C00794,Finance,Job portal,2025-12-31,Screened,9.0,,,,400
+C00795,Sales,Job portal,2025-02-08,Applied,,,,,400
+C00796,Operations,Company website,2025-02-03,Applied,,,,,200
+C00797,HR,Campus,2025-09-30,Screened,12.0,,,,700
+C00798,R&D,Recruitment agency,2025-12-24,Applied,,,,,6000
+C00799,HR,Recruitment agency,2025-02-17,Screened,3.0,,,,6000
+C00800,Operations,Company website,2025-03-17,Screened,3.0,,,,200
+C00801,Sales,Company website,2025-10-13,Applied,,,,,200
+C00802,R&D,Job portal,2025-05-31,Applied,,,,,400
+C00803,R&D,Job portal,2025-11-07,Screened,9.0,,,,400
+C00804,Operations,Job portal,2025-06-08,Applied,,,,,400
+C00805,R&D,Company website,2025-06-04,Applied,,,,,200
+C00806,Sales,Employee referral,2025-01-21,Screened,4.0,,,,1500
+C00807,R&D,Company website,2025-05-26,Applied,,,,,200
+C00808,R&D,Job portal,2025-12-30,Screened,5.0,,,,400
+C00809,HR,Company website,2025-01-28,Interviewed,6.0,10.0,,,200
+C00810,Sales,Company website,2025-03-01,Applied,,,,,200
+C00811,Sales,Campus,2025-01-10,Applied,,,,,700
+C00812,Sales,Company website,2025-11-21,Applied,,,,,200
+C00813,Sales,Employee referral,2025-11-23,Interviewed,9.0,18.0,,,1500
+C00814,IT,Company website,2025-12-12,Applied,,,,,200
+C00815,IT,Job portal,2025-11-20,Applied,,,,,400
+C00816,Operations,Job portal,2025-04-16,Applied,,,,,400
+C00817,Sales,LinkedIn,2025-12-20,Applied,,,,,900
+C00818,HR,LinkedIn,2025-06-22,Applied,,,,,900
+C00819,HR,Company website,2025-10-19,Interviewed,1.0,6.0,,,200
+C00820,Sales,LinkedIn,2025-07-31,Applied,,,,,900
+C00821,HR,Job portal,2025-09-17,Applied,,,,,400
+C00822,R&D,Job portal,2025-11-23,Applied,,,,,400
+C00823,Sales,Job portal,2025-08-13,Applied,,,,,400
+C00824,IT,Job portal,2025-01-10,Applied,,,,,400
+C00825,R&D,Job portal,2025-04-06,Applied,,,,,400
+C00826,IT,Recruitment agency,2025-12-20,Screened,2.0,,,,6000
+C00827,IT,LinkedIn,2025-09-30,Screened,6.0,,,,900
+C00828,Sales,Job portal,2025-05-31,Applied,,,,,400
+C00829,IT,Campus,2025-10-11,Applied,,,,,700
+C00830,Operations,Campus,2025-04-08,Applied,,,,,700
+C00831,Operations,Job portal,2025-12-29,Screened,13.0,,,,400
+C00832,Operations,Job portal,2025-12-20,Applied,,,,,400
+C00833,Sales,Job portal,2025-02-27,Applied,,,,,400
+C00834,Sales,Campus,2025-03-13,Applied,,,,,700
+C00835,Operations,Campus,2025-05-17,Interviewed,2.0,8.0,,,700
+C00836,Sales,Recruitment agency,2025-08-12,Applied,,,,,6000
+C00837,Sales,LinkedIn,2025-05-29,Applied,,,,,900
+C00838,Operations,Job portal,2025-11-01,Applied,,,,,400
+C00839,R&D,Company website,2025-05-23,Interviewed,13.0,23.0,,,200
+C00840,R&D,Job portal,2025-04-29,Screened,1.0,,,,400
+C00841,IT,Recruitment agency,2025-08-08,Screened,6.0,,,,6000
+C00842,Sales,Employee referral,2025-04-16,Interviewed,6.0,14.0,,,1500
+C00843,IT,Company website,2025-02-07,Screened,3.0,,,,200
+C00844,R&D,LinkedIn,2025-05-12,Interviewed,4.0,14.0,,,900
+C00845,Sales,LinkedIn,2025-05-28,Applied,,,,,900
+C00846,Operations,Job portal,2025-03-24,Applied,,,,,400
+C00847,IT,Job portal,2025-02-08,Applied,,,,,400
+C00848,Operations,Recruitment agency,2025-03-20,Hired,4.0,8.0,44.0,Yes,66000
+C00849,Operations,Job portal,2025-12-19,Applied,,,,,400
+C00850,HR,LinkedIn,2025-06-16,Applied,,,,,900
+C00851,Sales,LinkedIn,2025-03-29,Screened,6.0,,,,900
+C00852,Sales,Job portal,2025-10-01,Screened,6.0,,,,400
+C00853,Sales,Job portal,2025-03-27,Applied,,,,,400
+C00854,HR,Recruitment agency,2025-08-27,Applied,,,,,6000
+C00855,HR,Employee referral,2025-08-09,Interviewed,6.0,25.0,,,1500
+C00856,R&D,LinkedIn,2025-04-15,Applied,,,,,900
+C00857,Operations,LinkedIn,2025-11-18,Applied,,,,,900
+C00858,Operations,Job portal,2025-06-17,Applied,,,,,400
+C00859,Sales,LinkedIn,2025-08-20,Screened,16.0,,,,900
+C00860,IT,Job portal,2025-08-20,Applied,,,,,400
+C00861,IT,Company website,2025-07-04,Applied,,,,,200
+C00862,Finance,Employee referral,2025-06-10,Screened,9.0,,,,1500
+C00863,IT,Company website,2025-03-23,Hired,9.0,18.0,42.0,Yes,200
+C00864,HR,Campus,2025-12-03,Screened,11.0,,,,700
+C00865,Operations,LinkedIn,2025-02-24,Interviewed,5.0,20.0,,,900
+C00866,Sales,Job portal,2025-11-15,Applied,,,,,400
+C00867,R&D,Job portal,2025-08-04,Hired,4.0,10.0,25.0,Yes,400
+C00868,Operations,LinkedIn,2025-10-13,Offered,5.0,16.0,18.0,No,900
+C00869,Operations,Job portal,2025-01-13,Interviewed,7.0,11.0,,,400
+C00870,IT,LinkedIn,2025-02-25,Applied,,,,,900
+C00871,IT,LinkedIn,2025-11-17,Applied,,,,,900
+C00872,HR,LinkedIn,2025-01-21,Applied,,,,,900
+C00873,Finance,Job portal,2025-12-25,Applied,,,,,400
+C00874,Operations,LinkedIn,2025-09-24,Applied,,,,,900
+C00875,Finance,Campus,2025-07-25,Hired,4.0,10.0,36.0,Yes,700
+C00876,R&D,Job portal,2025-09-12,Applied,,,,,400
+C00877,HR,Job portal,2025-05-12,Applied,,,,,400
+C00878,IT,Recruitment agency,2025-04-12,Applied,,,,,6000
+C00879,IT,Recruitment agency,2025-05-04,Interviewed,2.0,4.0,,,6000
+C00880,Sales,Job portal,2025-08-24,Screened,3.0,,,,400
+C00881,IT,Company website,2025-05-10,Applied,,,,,200
+C00882,Finance,Job portal,2025-01-25,Applied,,,,,400
+C00883,R&D,Job portal,2025-01-26,Applied,,,,,400
+C00884,Operations,Job portal,2025-05-31,Applied,,,,,400
+C00885,Operations,Company website,2025-02-12,Applied,,,,,200
+C00886,Sales,Employee referral,2025-06-09,Applied,,,,,1500
+C00887,Sales,LinkedIn,2025-03-04,Applied,,,,,900
+C00888,IT,LinkedIn,2025-05-12,Screened,10.0,,,,900
+C00889,Finance,Employee referral,2025-10-10,Screened,6.0,,,,1500
+C00890,Sales,Recruitment agency,2025-09-19,Applied,,,,,6000
+C00891,Sales,Company website,2025-01-08,Screened,5.0,,,,200
+C00892,Operations,Job portal,2025-01-31,Applied,,,,,400
+C00893,IT,Recruitment agency,2025-02-11,Screened,7.0,,,,6000
+C00894,IT,Recruitment agency,2025-08-29,Screened,7.0,,,,6000
+C00895,IT,Recruitment agency,2025-02-15,Hired,2.0,4.0,22.0,Yes,66000
+C00896,R&D,Campus,2025-01-08,Applied,,,,,700
+C00897,IT,Job portal,2025-01-02,Applied,,,,,400
+C00898,IT,Recruitment agency,2025-04-14,Applied,,,,,6000
+C00899,Operations,Job portal,2025-10-25,Applied,,,,,400
+C00900,IT,Job portal,2025-04-10,Applied,,,,,400
+C00901,Operations,Job portal,2025-10-19,Screened,5.0,,,,400
+C00902,Sales,Employee referral,2025-12-19,Screened,2.0,,,,1500
+C00903,R&D,Campus,2025-09-18,Screened,3.0,,,,700
+C00904,Sales,Job portal,2025-01-18,Applied,,,,,400
+C00905,Operations,Company website,2025-04-20,Hired,4.0,8.0,20.0,Yes,200
+C00906,IT,LinkedIn,2025-03-29,Screened,4.0,,,,900
+C00907,Sales,Employee referral,2025-04-27,Hired,3.0,12.0,19.0,Yes,1500
+C00908,IT,Recruitment agency,2025-09-18,Applied,,,,,6000
+C00909,HR,LinkedIn,2025-12-12,Applied,,,,,900
+C00910,Sales,LinkedIn,2025-05-28,Hired,6.0,17.0,21.0,Yes,900
+C00911,IT,Job portal,2025-10-22,Applied,,,,,400
+C00912,Sales,LinkedIn,2025-10-04,Applied,,,,,900
+C00913,Finance,Company website,2025-08-14,Applied,,,,,200
+C00914,Sales,Employee referral,2025-03-16,Hired,8.0,16.0,24.0,Yes,1500
+C00915,IT,Campus,2025-03-15,Applied,,,,,700
+C00916,Operations,Employee referral,2025-05-08,Hired,2.0,9.0,18.0,Yes,1500
+C00917,IT,Company website,2025-02-25,Screened,7.0,,,,200
+C00918,R&D,LinkedIn,2025-02-28,Hired,5.0,32.0,48.0,Yes,900
+C00919,IT,LinkedIn,2025-10-30,Screened,10.0,,,,900
+C00920,Sales,Campus,2025-03-17,Applied,,,,,700
+C00921,Sales,LinkedIn,2025-06-07,Applied,,,,,900
+C00922,Sales,Job portal,2025-06-28,Interviewed,3.0,6.0,,,400
+C00923,Sales,Recruitment agency,2025-06-29,Screened,4.0,,,,6000
+C00924,Operations,Campus,2025-06-15,Applied,,,,,700
+C00925,Operations,Campus,2025-02-02,Applied,,,,,700
+C00926,Operations,LinkedIn,2025-04-25,Screened,4.0,,,,900
+C00927,Operations,Recruitment agency,2025-12-28,Screened,5.0,,,,6000
+C00928,R&D,Campus,2025-09-28,Applied,,,,,700
+C00929,Finance,Job portal,2025-03-03,Applied,,,,,400
+C00930,Sales,Recruitment agency,2025-12-06,Screened,9.0,,,,6000
+C00931,R&D,Company website,2025-08-21,Applied,,,,,200
+C00932,Sales,Employee referral,2025-05-03,Interviewed,6.0,16.0,,,1500
+C00933,Sales,LinkedIn,2025-03-11,Applied,,,,,900
+C00934,Sales,Job portal,2025-04-23,Applied,,,,,400
+C00935,IT,LinkedIn,2025-01-28,Screened,10.0,,,,900
+C00936,Finance,Job portal,2025-05-10,Applied,,,,,400
+C00937,Operations,Campus,2025-12-20,Applied,,,,,700
+C00938,Sales,Job portal,2025-08-11,Applied,,,,,400
+C00939,Sales,Company website,2025-11-09,Applied,,,,,200
+C00940,R&D,Job portal,2025-06-18,Applied,,,,,400
+C00941,Sales,Employee referral,2025-09-26,Interviewed,11.0,14.0,,,1500
+C00942,Sales,Employee referral,2025-10-23,Screened,5.0,,,,1500
+C00943,Operations,Job portal,2025-06-30,Applied,,,,,400
+C00944,Sales,Job portal,2025-06-30,Applied,,,,,400
+C00945,Sales,Job portal,2025-03-23,Screened,6.0,,,,400
+C00946,Sales,Job portal,2025-10-14,Screened,9.0,,,,400
+C00947,IT,LinkedIn,2025-05-07,Applied,,,,,900
+C00948,IT,LinkedIn,2025-10-02,Applied,,,,,900
+C00949,Sales,Job portal,2025-03-03,Applied,,,,,400
+C00950,Sales,Campus,2025-06-23,Screened,6.0,,,,700
+C00951,IT,Job portal,2025-05-04,Applied,,,,,400
+C00952,IT,LinkedIn,2025-05-22,Applied,,,,,900
+C00953,Sales,Campus,2025-03-25,Screened,6.0,,,,700
+C00954,R&D,Job portal,2025-02-09,Applied,,,,,400
+C00955,R&D,Recruitment agency,2025-11-16,Applied,,,,,6000
+C00956,R&D,Job portal,2025-11-21,Interviewed,3.0,10.0,,,400
+C00957,IT,Employee referral,2025-09-07,Interviewed,2.0,10.0,,,1500
+C00958,IT,Company website,2025-03-28,Screened,4.0,,,,200
+C00959,IT,LinkedIn,2025-04-18,Applied,,,,,900
+C00960,Operations,Campus,2025-05-07,Screened,13.0,,,,700
+C00961,Sales,Company website,2025-07-16,Hired,5.0,8.0,13.0,Yes,200
+C00962,Sales,Company website,2025-05-15,Hired,11.0,14.0,29.0,Yes,200
+C00963,Sales,Company website,2025-10-05,Applied,,,,,200
+C00964,IT,Recruitment agency,2025-06-09,Screened,4.0,,,,6000
+C00965,Sales,LinkedIn,2025-01-03,Interviewed,7.0,9.0,,,900
+C00966,R&D,Job portal,2025-02-09,Screened,2.0,,,,400
+C00967,Operations,Job portal,2025-11-06,Applied,,,,,400
+C00968,Operations,Job portal,2025-04-06,Screened,3.0,,,,400
+C00969,Finance,Job portal,2025-08-26,Screened,10.0,,,,400
+C00970,IT,Job portal,2025-12-26,Applied,,,,,400
+C00971,Operations,Job portal,2025-01-31,Applied,,,,,400
+C00972,IT,LinkedIn,2025-05-10,Screened,3.0,,,,900
+C00973,IT,Recruitment agency,2025-08-27,Applied,,,,,6000
+C00974,R&D,Job portal,2025-09-01,Applied,,,,,400
+C00975,IT,LinkedIn,2025-09-01,Applied,,,,,900
+C00976,Sales,Company website,2025-07-17,Applied,,,,,200
+C00977,Sales,Company website,2025-05-19,Applied,,,,,200
+C00978,IT,Recruitment agency,2025-10-27,Screened,9.0,,,,6000
+C00979,Sales,Recruitment agency,2025-10-02,Interviewed,5.0,6.0,,,6000
+C00980,R&D,Employee referral,2025-05-10,Screened,8.0,,,,1500
+C00981,Sales,Recruitment agency,2025-05-21,Applied,,,,,6000
+C00982,Finance,LinkedIn,2025-08-23,Applied,,,,,900
+C00983,R&D,Job portal,2025-08-14,Applied,,,,,400
+C00984,Operations,LinkedIn,2025-08-15,Screened,3.0,,,,900
+C00985,IT,LinkedIn,2025-04-30,Applied,,,,,900
+C00986,Operations,Job portal,2025-11-23,Applied,,,,,400
+C00987,Sales,Employee referral,2025-08-27,Applied,,,,,1500
+C00988,IT,Company website,2025-07-10,Applied,,,,,200
+C00989,R&D,Campus,2025-01-18,Screened,2.0,,,,700
+C00990,HR,LinkedIn,2025-05-22,Applied,,,,,900
+C00991,Sales,Employee referral,2025-01-04,Screened,6.0,,,,1500
+C00992,Sales,LinkedIn,2025-11-23,Applied,,,,,900
+C00993,Operations,Employee referral,2025-02-03,Screened,6.0,,,,1500
+C00994,R&D,LinkedIn,2025-04-26,Applied,,,,,900
+C00995,Sales,Job portal,2025-10-02,Applied,,,,,400
+C00996,Operations,Job portal,2025-12-13,Applied,,,,,400
+C00997,Sales,Job portal,2025-07-27,Screened,6.0,,,,400
+C00998,Sales,LinkedIn,2025-06-04,Applied,,,,,900
+C00999,Operations,LinkedIn,2025-11-13,Applied,,,,,900
+C01000,R&D,Job portal,2025-11-30,Screened,3.0,,,,400
+C01001,R&D,LinkedIn,2025-02-16,Screened,3.0,,,,900
+C01002,IT,LinkedIn,2025-11-13,Applied,,,,,900
+C01003,Operations,Job portal,2025-12-27,Applied,,,,,400
+C01004,IT,Job portal,2025-01-27,Applied,,,,,400
+C01005,Operations,Job portal,2025-07-28,Hired,8.0,14.0,19.0,Yes,400
+C01006,Operations,Job portal,2025-01-31,Applied,,,,,400
+C01007,Operations,Job portal,2025-08-27,Screened,4.0,,,,400
+C01008,R&D,Company website,2025-07-03,Screened,3.0,,,,200
+C01009,R&D,Company website,2025-05-12,Screened,14.0,,,,200
+C01010,IT,Job portal,2025-02-21,Applied,,,,,400
+C01011,R&D,LinkedIn,2025-03-12,Offered,2.0,4.0,28.0,No,900
+C01012,Sales,Company website,2025-03-18,Applied,,,,,200
+C01013,R&D,Recruitment agency,2025-03-18,Hired,5.0,7.0,15.0,Yes,66000
+C01014,IT,Campus,2025-08-28,Applied,,,,,700
+C01015,Operations,Employee referral,2025-11-24,Interviewed,4.0,8.0,,,1500
+C01016,Sales,Job portal,2025-07-01,Applied,,,,,400
+C01017,R&D,Recruitment agency,2025-05-18,Applied,,,,,6000
+C01018,Operations,Company website,2025-02-22,Applied,,,,,200
+C01019,IT,Company website,2025-03-14,Applied,,,,,200
+C01020,Operations,Job portal,2025-05-23,Applied,,,,,400
+C01021,Operations,LinkedIn,2025-02-21,Applied,,,,,900
+C01022,Operations,Employee referral,2025-10-06,Applied,,,,,1500
+C01023,Operations,Employee referral,2025-10-01,Applied,,,,,1500
+C01024,R&D,Employee referral,2025-09-21,Interviewed,4.0,16.0,,,1500
+C01025,HR,LinkedIn,2025-08-11,Interviewed,5.0,7.0,,,900
+C01026,Operations,LinkedIn,2025-09-21,Applied,,,,,900
+C01027,Operations,Company website,2025-01-21,Applied,,,,,200
+C01028,IT,LinkedIn,2025-08-06,Screened,3.0,,,,900
+C01029,HR,Campus,2025-10-01,Screened,6.0,,,,700
+C01030,Sales,LinkedIn,2025-09-14,Applied,,,,,900
+C01031,R&D,Job portal,2025-09-05,Applied,,,,,400
+C01032,Sales,Recruitment agency,2025-02-10,Interviewed,4.0,10.0,,,6000
+C01033,IT,Recruitment agency,2025-02-20,Interviewed,5.0,11.0,,,6000
+C01034,Sales,Job portal,2025-10-15,Screened,15.0,,,,400
+C01035,R&D,Company website,2025-03-03,Screened,5.0,,,,200
+C01036,Sales,LinkedIn,2025-12-18,Screened,4.0,,,,900
+C01037,IT,LinkedIn,2025-05-24,Hired,10.0,13.0,17.0,Yes,900
+C01038,R&D,Company website,2025-12-24,Applied,,,,,200
+C01039,Operations,LinkedIn,2025-08-24,Applied,,,,,900
+C01040,Sales,Company website,2025-12-12,Applied,,,,,200
+C01041,R&D,Job portal,2025-11-08,Screened,6.0,,,,400
+C01042,Operations,Company website,2025-12-05,Interviewed,7.0,10.0,,,200
+C01043,Sales,Employee referral,2025-04-12,Interviewed,8.0,18.0,,,1500
+C01044,Sales,Employee referral,2025-05-17,Screened,2.0,,,,1500
+C01045,Operations,Job portal,2025-07-03,Applied,,,,,400
+C01046,Sales,Job portal,2025-06-29,Applied,,,,,400
+C01047,HR,LinkedIn,2025-09-23,Screened,5.0,,,,900
+C01048,IT,LinkedIn,2025-04-06,Hired,7.0,11.0,26.0,Yes,900
+C01049,R&D,Job portal,2025-06-24,Applied,,,,,400
+C01050,IT,Recruitment agency,2025-06-20,Applied,,,,,6000
+C01051,Sales,Employee referral,2025-01-10,Interviewed,2.0,6.0,,,1500
+C01052,IT,Recruitment agency,2025-08-02,Screened,6.0,,,,6000
+C01053,Sales,Job portal,2025-09-07,Offered,13.0,19.0,34.0,No,400
+C01054,Operations,Employee referral,2025-05-20,Interviewed,5.0,8.0,,,1500
+C01055,Sales,Job portal,2025-07-13,Applied,,,,,400
+C01056,Sales,Campus,2025-02-11,Applied,,,,,700
+C01057,Operations,Campus,2025-05-25,Interviewed,13.0,22.0,,,700
+C01058,R&D,Employee referral,2025-12-14,Screened,2.0,,,,1500
+C01059,Operations,Employee referral,2025-10-19,Hired,4.0,7.0,15.0,Yes,1500
+C01060,IT,Job portal,2025-07-13,Applied,,,,,400
+C01061,Sales,Job portal,2025-10-18,Screened,2.0,,,,400
+C01062,IT,Campus,2025-11-18,Hired,8.0,12.0,26.0,Yes,700
+C01063,Sales,Job portal,2025-12-20,Interviewed,7.0,13.0,,,400
+C01064,Sales,Job portal,2025-08-24,Screened,4.0,,,,400
+C01065,R&D,Campus,2025-11-25,Applied,,,,,700
+C01066,Sales,LinkedIn,2025-02-07,Applied,,,,,900
+C01067,IT,Campus,2025-11-21,Applied,,,,,700
+C01068,Sales,LinkedIn,2025-12-18,Interviewed,4.0,8.0,,,900
+C01069,R&D,Employee referral,2025-09-01,Hired,5.0,9.0,15.0,Yes,1500
+C01070,Sales,Campus,2025-10-16,Applied,,,,,700
+C01071,IT,Campus,2025-04-21,Screened,2.0,,,,700
+C01072,Operations,Job portal,2025-11-08,Interviewed,5.0,7.0,,,400
+C01073,HR,Campus,2025-10-11,Applied,,,,,700
+C01074,Finance,Job portal,2025-08-03,Screened,5.0,,,,400
+C01075,Sales,Job portal,2025-03-17,Interviewed,8.0,23.0,,,400
+C01076,R&D,Job portal,2025-06-19,Applied,,,,,400
+C01077,Operations,Campus,2025-06-02,Applied,,,,,700
+C01078,R&D,LinkedIn,2025-06-30,Screened,9.0,,,,900
+C01079,HR,Employee referral,2025-03-25,Hired,8.0,21.0,30.0,Yes,1500
+C01080,Operations,Company website,2025-06-29,Applied,,,,,200
+C01081,Sales,Job portal,2025-05-18,Applied,,,,,400
+C01082,Operations,Employee referral,2025-12-18,Interviewed,11.0,15.0,,,1500
+C01083,R&D,Company website,2025-01-20,Applied,,,,,200
+C01084,Operations,LinkedIn,2025-02-23,Applied,,,,,900
+C01085,Operations,Job portal,2025-03-30,Applied,,,,,400
+C01086,Operations,Job portal,2025-05-24,Applied,,,,,400
+C01087,HR,Company website,2025-07-21,Applied,,,,,200
+C01088,R&D,Job portal,2025-07-11,Applied,,,,,400
+C01089,HR,Job portal,2025-10-09,Applied,,,,,400
+C01090,IT,LinkedIn,2025-11-01,Applied,,,,,900
+C01091,Sales,Campus,2025-08-21,Screened,4.0,,,,700
+C01092,IT,LinkedIn,2025-08-01,Interviewed,7.0,26.0,,,900
+C01093,Sales,Recruitment agency,2025-11-29,Hired,5.0,8.0,32.0,Yes,66000
+C01094,IT,Job portal,2025-09-19,Applied,,,,,400
+C01095,IT,LinkedIn,2025-04-26,Applied,,,,,900
+C01096,Finance,Employee referral,2025-01-02,Hired,9.0,19.0,32.0,Yes,1500
+C01097,Sales,LinkedIn,2025-09-05,Applied,,,,,900
+C01098,IT,Job portal,2025-07-14,Applied,,,,,400
+C01099,Sales,Recruitment agency,2025-07-27,Applied,,,,,6000
+C01100,IT,Recruitment agency,2025-09-27,Interviewed,11.0,19.0,,,6000
+C01101,HR,Employee referral,2025-01-06,Applied,,,,,1500
+C01102,Sales,Company website,2025-08-07,Applied,,,,,200
+C01103,R&D,LinkedIn,2025-01-29,Applied,,,,,900
+C01104,IT,Recruitment agency,2025-11-15,Hired,5.0,10.0,20.0,Yes,66000
+C01105,Sales,Company website,2025-07-29,Screened,15.0,,,,200
+C01106,R&D,Job portal,2025-09-01,Applied,,,,,400
+C01107,Operations,Job portal,2025-12-02,Screened,5.0,,,,400
+C01108,IT,Company website,2025-02-22,Applied,,,,,200
+C01109,Sales,Job portal,2025-11-23,Screened,4.0,,,,400
+C01110,Sales,Job portal,2025-01-07,Applied,,,,,400
+C01111,HR,LinkedIn,2025-11-12,Applied,,,,,900
+C01112,Operations,Job portal,2025-08-01,Interviewed,13.0,18.0,,,400
+C01113,R&D,LinkedIn,2025-01-08,Applied,,,,,900
+C01114,Operations,Campus,2025-06-19,Applied,,,,,700
+C01115,R&D,Job portal,2025-04-21,Applied,,,,,400
+C01116,Sales,Campus,2025-09-06,Applied,,,,,700
+C01117,Sales,Job portal,2025-06-09,Screened,5.0,,,,400
+C01118,Operations,Job portal,2025-02-20,Applied,,,,,400
+C01119,IT,Job portal,2025-08-30,Applied,,,,,400
+C01120,Operations,Employee referral,2025-04-11,Applied,,,,,1500
+C01121,Operations,Job portal,2025-06-04,Applied,,,,,400
+C01122,R&D,LinkedIn,2025-08-04,Screened,4.0,,,,900
+C01123,R&D,Campus,2025-06-24,Interviewed,5.0,16.0,,,700
+C01124,IT,Company website,2025-11-30,Applied,,,,,200
+C01125,IT,Campus,2025-10-15,Offered,9.0,13.0,30.0,No,700
+C01126,IT,Job portal,2025-03-10,Screened,8.0,,,,400
+C01127,IT,Company website,2025-11-20,Screened,4.0,,,,200
+C01128,HR,Recruitment agency,2025-12-04,Interviewed,5.0,9.0,,,6000
+C01129,Operations,Employee referral,2025-11-18,Screened,6.0,,,,1500
+C01130,Operations,Job portal,2025-03-30,Screened,7.0,,,,400
+C01131,Sales,LinkedIn,2025-11-23,Applied,,,,,900
+C01132,Sales,Job portal,2025-05-02,Applied,,,,,400
+C01133,IT,Job portal,2025-05-14,Screened,4.0,,,,400
+C01134,Sales,LinkedIn,2025-02-10,Applied,,,,,900
+C01135,Finance,Campus,2025-07-15,Applied,,,,,700
+C01136,Operations,Company website,2025-09-12,Interviewed,8.0,18.0,,,200
+C01137,IT,Employee referral,2025-05-07,Applied,,,,,1500
+C01138,Sales,Company website,2025-03-31,Screened,7.0,,,,200
+C01139,R&D,Recruitment agency,2025-12-15,Interviewed,8.0,10.0,,,6000
+C01140,Operations,Employee referral,2025-06-08,Hired,10.0,23.0,30.0,Yes,1500
+C01141,Sales,LinkedIn,2025-12-01,Hired,4.0,11.0,20.0,Yes,900
+C01142,R&D,LinkedIn,2025-02-13,Applied,,,,,900
+C01143,IT,Employee referral,2025-04-25,Applied,,,,,1500
+C01144,Sales,LinkedIn,2025-07-11,Interviewed,7.0,15.0,,,900
+C01145,Sales,Job portal,2025-07-08,Interviewed,5.0,14.0,,,400
+C01146,Finance,Company website,2025-11-29,Applied,,,,,200
+C01147,R&D,LinkedIn,2025-06-12,Applied,,,,,900
+C01148,HR,Job portal,2025-07-22,Applied,,,,,400
+C01149,R&D,LinkedIn,2025-05-04,Applied,,,,,900
+C01150,R&D,Employee referral,2025-04-15,Hired,10.0,19.0,34.0,Yes,1500
+C01151,Sales,Recruitment agency,2025-06-14,Applied,,,,,6000
+C01152,R&D,Job portal,2025-10-07,Applied,,,,,400
+C01153,R&D,Job portal,2025-10-09,Applied,,,,,400
+C01154,R&D,Campus,2025-05-26,Applied,,,,,700
+C01155,IT,Job portal,2025-07-03,Applied,,,,,400
+C01156,Operations,Company website,2025-10-16,Applied,,,,,200
+C01157,Sales,LinkedIn,2025-04-18,Interviewed,3.0,11.0,,,900
+C01158,IT,Employee referral,2025-11-25,Applied,,,,,1500
+C01159,Sales,Company website,2025-10-18,Applied,,,,,200
+C01160,Finance,Recruitment agency,2025-02-28,Interviewed,3.0,7.0,,,6000
+C01161,Finance,Job portal,2025-10-11,Applied,,,,,400
+C01162,Sales,Recruitment agency,2025-08-15,Interviewed,7.0,12.0,,,6000
+C01163,Operations,Job portal,2025-08-09,Applied,,,,,400
+C01164,IT,Company website,2025-09-20,Applied,,,,,200
+C01165,HR,Employee referral,2025-05-20,Applied,,,,,1500
+C01166,IT,Company website,2025-02-17,Applied,,,,,200
+C01167,HR,LinkedIn,2025-03-05,Applied,,,,,900
+C01168,IT,LinkedIn,2025-12-20,Screened,3.0,,,,900
+C01169,Operations,LinkedIn,2025-06-06,Interviewed,4.0,24.0,,,900
+C01170,Sales,Job portal,2025-02-13,Applied,,,,,400
+C01171,HR,Employee referral,2025-02-01,Screened,4.0,,,,1500
+C01172,IT,Employee referral,2025-02-04,Interviewed,4.0,18.0,,,1500
+C01173,IT,Company website,2025-08-22,Applied,,,,,200
+C01174,Sales,Job portal,2025-08-25,Screened,8.0,,,,400
+C01175,Sales,Recruitment agency,2025-10-30,Applied,,,,,6000
+C01176,HR,LinkedIn,2025-03-03,Screened,6.0,,,,900
+C01177,IT,Recruitment agency,2025-07-21,Applied,,,,,6000
+C01178,Sales,Job portal,2025-01-04,Interviewed,13.0,18.0,,,400
+C01179,Finance,Company website,2025-01-21,Applied,,,,,200
+C01180,R&D,Job portal,2025-01-20,Applied,,,,,400
+C01181,IT,Job portal,2025-07-31,Applied,,,,,400
+C01182,Finance,Recruitment agency,2025-07-29,Applied,,,,,6000
+C01183,R&D,Recruitment agency,2025-08-20,Hired,9.0,13.0,28.0,Yes,66000
+C01184,IT,Company website,2025-11-27,Interviewed,5.0,9.0,,,200
+C01185,Finance,Job portal,2025-06-02,Interviewed,7.0,29.0,,,400
+C01186,Operations,Campus,2025-08-18,Interviewed,9.0,24.0,,,700
+C01187,HR,Job portal,2025-07-02,Applied,,,,,400
+C01188,Sales,Employee referral,2025-02-21,Hired,2.0,6.0,21.0,Yes,1500
+C01189,Sales,Job portal,2025-03-29,Applied,,,,,400
+C01190,R&D,LinkedIn,2025-05-25,Applied,,,,,900
+C01191,HR,LinkedIn,2025-06-10,Applied,,,,,900
+C01192,Operations,LinkedIn,2025-09-12,Applied,,,,,900
+C01193,IT,Company website,2025-03-02,Applied,,,,,200
+C01194,Operations,Company website,2025-06-17,Interviewed,9.0,12.0,,,200
+C01195,R&D,Job portal,2025-09-15,Interviewed,12.0,35.0,,,400
+C01196,HR,Job portal,2025-07-26,Applied,,,,,400
+C01197,Sales,Job portal,2025-09-22,Applied,,,,,400
+C01198,HR,Company website,2025-01-17,Hired,7.0,23.0,77.0,Yes,200
+C01199,IT,Campus,2025-06-14,Screened,4.0,,,,700
+C01200,Sales,Job portal,2025-03-11,Applied,,,,,400
+C01201,HR,Job portal,2025-05-19,Applied,,,,,400
+C01202,Sales,Employee referral,2025-01-03,Screened,3.0,,,,1500
+C01203,Operations,Employee referral,2025-12-08,Interviewed,4.0,12.0,,,1500
+C01204,R&D,Recruitment agency,2025-02-15,Interviewed,4.0,5.0,,,6000
+C01205,Sales,Recruitment agency,2025-11-22,Applied,,,,,6000
+C01206,IT,LinkedIn,2025-07-04,Interviewed,6.0,13.0,,,900
+C01207,Sales,Employee referral,2025-02-27,Screened,3.0,,,,1500
+C01208,Operations,Company website,2025-10-06,Applied,,,,,200
+C01209,Sales,Job portal,2025-04-07,Applied,,,,,400
+C01210,IT,LinkedIn,2025-10-31,Interviewed,3.0,9.0,,,900
+C01211,R&D,Job portal,2025-10-07,Applied,,,,,400
+C01212,Sales,Employee referral,2025-01-27,Screened,3.0,,,,1500
+C01213,IT,LinkedIn,2025-02-14,Screened,2.0,,,,900
+C01214,IT,LinkedIn,2025-05-07,Applied,,,,,900
+C01215,Operations,Job portal,2025-04-05,Applied,,,,,400
+C01216,R&D,LinkedIn,2025-12-20,Interviewed,3.0,10.0,,,900
+C01217,Operations,Company website,2025-03-11,Applied,,,,,200
+C01218,Sales,Recruitment agency,2025-11-01,Interviewed,4.0,14.0,,,6000
+C01219,IT,LinkedIn,2025-06-11,Screened,15.0,,,,900
+C01220,IT,LinkedIn,2025-08-04,Interviewed,4.0,9.0,,,900
+C01221,Operations,Employee referral,2025-11-04,Interviewed,2.0,7.0,,,1500
+C01222,IT,Recruitment agency,2025-11-22,Interviewed,7.0,13.0,,,6000
+C01223,R&D,Recruitment agency,2025-06-09,Applied,,,,,6000
+C01224,Sales,Job portal,2025-03-23,Applied,,,,,400
+C01225,Operations,Job portal,2025-12-19,Applied,,,,,400
+C01226,Sales,Campus,2025-07-25,Screened,3.0,,,,700
+C01227,Sales,Job portal,2025-05-02,Interviewed,3.0,28.0,,,400
+C01228,Finance,Company website,2025-10-08,Interviewed,7.0,21.0,,,200
+C01229,Finance,Employee referral,2025-09-18,Hired,7.0,29.0,58.0,Yes,1500
+C01230,IT,Job portal,2025-12-07,Applied,,,,,400
+C01231,IT,LinkedIn,2025-04-15,Screened,2.0,,,,900
+C01232,Sales,Company website,2025-03-25,Applied,,,,,200
+C01233,Sales,Job portal,2025-10-10,Screened,5.0,,,,400
+C01234,IT,Job portal,2025-11-06,Screened,6.0,,,,400
+C01235,Operations,Company website,2025-07-06,Applied,,,,,200
+C01236,Sales,Employee referral,2025-05-07,Offered,4.0,11.0,17.0,No,1500
+C01237,R&D,Company website,2025-07-13,Hired,9.0,21.0,44.0,Yes,200
+C01238,R&D,Job portal,2025-04-15,Screened,7.0,,,,400
+C01239,IT,Company website,2025-10-02,Screened,7.0,,,,200
+C01240,IT,Job portal,2025-07-22,Applied,,,,,400
+C01241,Sales,Campus,2025-05-29,Interviewed,10.0,17.0,,,700
+C01242,IT,Employee referral,2025-11-11,Screened,6.0,,,,1500
+C01243,Sales,Company website,2025-09-04,Screened,6.0,,,,200
+C01244,HR,Employee referral,2025-06-23,Applied,,,,,1500
+C01245,IT,LinkedIn,2025-08-19,Applied,,,,,900
+C01246,IT,Company website,2025-03-27,Interviewed,8.0,12.0,,,200
+C01247,Finance,Job portal,2025-03-26,Interviewed,7.0,11.0,,,400
+C01248,Operations,Job portal,2025-08-22,Screened,9.0,,,,400
+C01249,Finance,Job portal,2025-04-15,Applied,,,,,400
+C01250,IT,Company website,2025-06-22,Screened,7.0,,,,200
+C01251,Sales,Job portal,2025-06-08,Applied,,,,,400
+C01252,Sales,Job portal,2025-08-27,Applied,,,,,400
+C01253,Operations,Job portal,2025-12-28,Applied,,,,,400
+C01254,IT,Company website,2025-11-01,Applied,,,,,200
+C01255,Operations,Job portal,2025-01-20,Interviewed,3.0,20.0,,,400
+C01256,Sales,Job portal,2025-09-15,Applied,,,,,400
+C01257,Finance,Campus,2025-04-06,Applied,,,,,700
+C01258,Sales,Job portal,2025-12-26,Screened,10.0,,,,400
+C01259,Operations,Campus,2025-01-24,Screened,5.0,,,,700
+C01260,Sales,Company website,2025-04-05,Applied,,,,,200
+C01261,IT,Company website,2025-12-16,Hired,5.0,14.0,20.0,Yes,200
+C01262,Sales,Company website,2025-11-14,Applied,,,,,200
+C01263,R&D,Recruitment agency,2025-10-01,Screened,4.0,,,,6000
+C01264,IT,Campus,2025-02-08,Applied,,,,,700
+C01265,R&D,Employee referral,2025-07-29,Screened,4.0,,,,1500
+C01266,IT,LinkedIn,2025-12-26,Applied,,,,,900
+C01267,IT,Company website,2025-03-26,Applied,,,,,200
+C01268,HR,LinkedIn,2025-10-19,Applied,,,,,900
+C01269,Sales,Campus,2025-07-25,Screened,10.0,,,,700
+C01270,Sales,Company website,2025-11-06,Applied,,,,,200
+C01271,Operations,LinkedIn,2025-12-13,Screened,6.0,,,,900
+C01272,IT,LinkedIn,2025-05-28,Applied,,,,,900
+C01273,Operations,LinkedIn,2025-08-14,Applied,,,,,900
+C01274,HR,Job portal,2025-05-10,Screened,2.0,,,,400
+C01275,IT,Employee referral,2025-04-17,Screened,3.0,,,,1500
+C01276,IT,LinkedIn,2025-10-06,Interviewed,10.0,16.0,,,900
+C01277,IT,Job portal,2025-07-30,Applied,,,,,400
+C01278,R&D,Job portal,2025-01-23,Interviewed,10.0,12.0,,,400
+C01279,Finance,Job portal,2025-04-18,Applied,,,,,400
+C01280,IT,Job portal,2025-12-27,Screened,7.0,,,,400
+C01281,Sales,Campus,2025-07-12,Interviewed,6.0,9.0,,,700
+C01282,HR,Job portal,2025-09-05,Screened,7.0,,,,400
+C01283,Sales,LinkedIn,2025-04-25,Offered,4.0,14.0,19.0,No,900
+C01284,Finance,Job portal,2025-12-04,Applied,,,,,400
+C01285,Sales,LinkedIn,2025-12-11,Applied,,,,,900
+C01286,Operations,LinkedIn,2025-11-26,Applied,,,,,900
+C01287,IT,Job portal,2025-12-07,Screened,18.0,,,,400
+C01288,Sales,LinkedIn,2025-06-20,Applied,,,,,900
+C01289,R&D,Job portal,2025-05-09,Applied,,,,,400
+C01290,IT,Job portal,2025-07-11,Applied,,,,,400
+C01291,R&D,LinkedIn,2025-09-21,Screened,2.0,,,,900
+C01292,HR,Recruitment agency,2025-09-25,Applied,,,,,6000
+C01293,Finance,LinkedIn,2025-03-29,Applied,,,,,900
+C01294,IT,Campus,2025-06-10,Screened,8.0,,,,700
+C01295,R&D,Job portal,2025-10-24,Applied,,,,,400
+C01296,Operations,Job portal,2025-05-01,Interviewed,5.0,9.0,,,400
+C01297,R&D,Company website,2025-05-18,Hired,5.0,17.0,25.0,Yes,200
+C01298,Sales,Job portal,2025-07-02,Screened,5.0,,,,400
+C01299,IT,Employee referral,2025-08-30,Screened,4.0,,,,1500
+C01300,HR,Recruitment agency,2025-12-24,Applied,,,,,6000
+C01301,Operations,Campus,2025-04-18,Applied,,,,,700
+C01302,Sales,LinkedIn,2025-12-05,Applied,,,,,900
+C01303,HR,Job portal,2025-01-05,Screened,14.0,,,,400
+C01304,IT,Job portal,2025-04-27,Hired,3.0,9.0,22.0,Yes,400
+C01305,IT,Job portal,2025-11-08,Screened,5.0,,,,400
+C01306,IT,LinkedIn,2025-10-10,Applied,,,,,900
+C01307,Finance,Job portal,2025-07-08,Applied,,,,,400
+C01308,R&D,Recruitment agency,2025-08-13,Applied,,,,,6000
+C01309,Finance,Employee referral,2025-05-26,Screened,2.0,,,,1500
+C01310,Operations,Employee referral,2025-10-04,Interviewed,3.0,8.0,,,1500
+C01311,Operations,Recruitment agency,2025-02-22,Interviewed,9.0,13.0,,,6000
+C01312,Sales,Job portal,2025-05-03,Applied,,,,,400
+C01313,Operations,Job portal,2025-12-20,Applied,,,,,400
+C01314,Sales,Job portal,2025-03-21,Applied,,,,,400
+C01315,Operations,Campus,2025-08-14,Interviewed,23.0,29.0,,,700
+C01316,Operations,Job portal,2025-04-25,Applied,,,,,400
+C01317,Sales,Job portal,2025-10-15,Interviewed,16.0,23.0,,,400
+C01318,R&D,LinkedIn,2025-11-02,Offered,9.0,14.0,21.0,No,900
+C01319,IT,Company website,2025-11-06,Interviewed,4.0,9.0,,,200
+C01320,R&D,LinkedIn,2025-09-19,Interviewed,2.0,22.0,,,900
+C01321,HR,LinkedIn,2025-02-12,Screened,3.0,,,,900
+C01322,Sales,Job portal,2025-07-10,Applied,,,,,400
+C01323,Sales,Employee referral,2025-03-18,Interviewed,9.0,11.0,,,1500
+C01324,IT,Company website,2025-09-04,Interviewed,7.0,21.0,,,200
+C01325,R&D,Company website,2025-03-31,Interviewed,4.0,8.0,,,200
+C01326,IT,LinkedIn,2025-06-16,Screened,13.0,,,,900
+C01327,Sales,Job portal,2025-04-29,Interviewed,6.0,10.0,,,400
+C01328,Sales,Company website,2025-10-07,Applied,,,,,200
+C01329,Sales,LinkedIn,2025-12-27,Screened,4.0,,,,900
+C01330,IT,LinkedIn,2025-01-01,Interviewed,2.0,10.0,,,900
+C01331,IT,Campus,2025-01-12,Applied,,,,,700
+C01332,Operations,Company website,2025-07-17,Applied,,,,,200
+C01333,Finance,Recruitment agency,2025-12-21,Screened,7.0,,,,6000
+C01334,HR,Job portal,2025-10-27,Applied,,,,,400
+C01335,R&D,Employee referral,2025-06-22,Applied,,,,,1500
+C01336,Finance,Company website,2025-05-10,Hired,7.0,16.0,27.0,Yes,200
+C01337,Operations,LinkedIn,2025-08-16,Hired,3.0,13.0,23.0,Yes,900
+C01338,R&D,Company website,2025-03-03,Applied,,,,,200
+C01339,R&D,Campus,2025-05-10,Interviewed,8.0,15.0,,,700
+C01340,Sales,LinkedIn,2025-07-05,Screened,4.0,,,,900
+C01341,R&D,Company website,2025-10-12,Screened,8.0,,,,200
+C01342,IT,Job portal,2025-12-24,Applied,,,,,400
+C01343,R&D,Job portal,2025-06-10,Applied,,,,,400
+C01344,IT,LinkedIn,2025-08-31,Applied,,,,,900
+C01345,Sales,Job portal,2025-06-10,Interviewed,6.0,17.0,,,400
+C01346,Sales,Employee referral,2025-11-30,Applied,,,,,1500
+C01347,IT,Recruitment agency,2025-06-29,Screened,7.0,,,,6000
+C01348,IT,Job portal,2025-01-05,Applied,,,,,400
+C01349,Finance,Campus,2025-03-26,Screened,8.0,,,,700
+C01350,R&D,Recruitment agency,2025-06-13,Interviewed,8.0,12.0,,,6000
+C01351,HR,Job portal,2025-10-14,Applied,,,,,400
+C01352,R&D,Employee referral,2025-06-17,Interviewed,8.0,21.0,,,1500
+C01353,Finance,Job portal,2025-07-12,Applied,,,,,400
+C01354,Sales,Job portal,2025-06-23,Applied,,,,,400
+C01355,IT,Recruitment agency,2025-01-02,Screened,4.0,,,,6000
+C01356,Operations,Job portal,2025-06-09,Applied,,,,,400
+C01357,IT,Job portal,2025-10-02,Applied,,,,,400
+C01358,Operations,Job portal,2025-05-03,Interviewed,3.0,7.0,,,400
+C01359,HR,Job portal,2025-01-19,Applied,,,,,400
+C01360,Operations,LinkedIn,2025-12-17,Applied,,,,,900
+C01361,Finance,Company website,2025-07-14,Hired,13.0,18.0,29.0,Yes,200
+C01362,Sales,Job portal,2025-02-27,Applied,,,,,400
+C01363,HR,Employee referral,2025-08-31,Interviewed,3.0,14.0,,,1500
+C01364,Finance,LinkedIn,2025-09-02,Interviewed,2.0,8.0,,,900
+C01365,Sales,Job portal,2025-08-25,Interviewed,4.0,12.0,,,400
+C01366,IT,Campus,2025-04-20,Applied,,,,,700
+C01367,HR,Job portal,2025-11-23,Applied,,,,,400
+C01368,IT,Job portal,2025-08-10,Interviewed,4.0,14.0,,,400
+C01369,IT,LinkedIn,2025-10-16,Applied,,,,,900
+C01370,R&D,Job portal,2025-05-14,Applied,,,,,400
+C01371,HR,LinkedIn,2025-11-03,Applied,,,,,900
+C01372,Sales,Company website,2025-01-28,Screened,8.0,,,,200
+C01373,Operations,Company website,2025-06-01,Screened,11.0,,,,200
+C01374,R&D,LinkedIn,2025-08-22,Screened,4.0,,,,900
+C01375,R&D,Job portal,2025-06-04,Applied,,,,,400
+C01376,Operations,Job portal,2025-09-06,Applied,,,,,400
+C01377,R&D,Campus,2025-02-09,Screened,15.0,,,,700
+C01378,Operations,Company website,2025-12-03,Applied,,,,,200
+C01379,IT,Campus,2025-01-17,Applied,,,,,700
+C01380,IT,LinkedIn,2025-04-30,Applied,,,,,900
+C01381,Operations,LinkedIn,2025-08-22,Screened,4.0,,,,900
+C01382,Operations,Job portal,2025-10-01,Hired,2.0,5.0,11.0,Yes,400
+C01383,IT,LinkedIn,2025-07-17,Interviewed,7.0,45.0,,,900
+C01384,Finance,Company website,2025-05-07,Applied,,,,,200
+C01385,R&D,Job portal,2025-02-11,Applied,,,,,400
+C01386,Sales,LinkedIn,2025-12-09,Applied,,,,,900
+C01387,IT,Job portal,2025-09-10,Applied,,,,,400
+C01388,Sales,Company website,2025-11-12,Screened,3.0,,,,200
+C01389,R&D,Job portal,2025-01-24,Applied,,,,,400
+C01390,Operations,Job portal,2025-11-06,Interviewed,11.0,19.0,,,400
+C01391,HR,Company website,2025-10-05,Applied,,,,,200
+C01392,Sales,Company website,2025-02-06,Interviewed,4.0,8.0,,,200
+C01393,IT,LinkedIn,2025-10-31,Screened,6.0,,,,900
+C01394,HR,Campus,2025-03-10,Interviewed,10.0,18.0,,,700
+C01395,IT,Job portal,2025-03-24,Applied,,,,,400
+C01396,IT,Employee referral,2025-01-03,Screened,11.0,,,,1500
+C01397,Operations,LinkedIn,2025-01-21,Applied,,,,,900
+C01398,Sales,LinkedIn,2025-01-07,Screened,5.0,,,,900
+C01399,IT,Employee referral,2025-10-04,Offered,11.0,27.0,39.0,No,1500
+C01400,Operations,Campus,2025-06-07,Screened,3.0,,,,700
+C01401,Sales,LinkedIn,2025-08-18,Interviewed,2.0,5.0,,,900
+C01402,IT,Employee referral,2025-01-24,Applied,,,,,1500
+C01403,R&D,Employee referral,2025-10-29,Applied,,,,,1500
+C01404,Sales,Recruitment agency,2025-03-03,Screened,7.0,,,,6000
+C01405,Operations,LinkedIn,2025-09-17,Applied,,,,,900
+C01406,Sales,Campus,2025-05-11,Applied,,,,,700
+C01407,Sales,Job portal,2025-08-06,Applied,,,,,400
+C01408,Finance,Employee referral,2025-02-25,Hired,3.0,7.0,27.0,Yes,1500
+C01409,Sales,Job portal,2025-02-08,Interviewed,8.0,18.0,,,400
+C01410,IT,Campus,2025-11-21,Applied,,,,,700
+C01411,HR,Campus,2025-09-22,Screened,5.0,,,,700
+C01412,R&D,LinkedIn,2025-04-28,Interviewed,6.0,12.0,,,900
+C01413,HR,LinkedIn,2025-08-20,Applied,,,,,900
+C01414,Operations,LinkedIn,2025-08-16,Interviewed,13.0,19.0,,,900
+C01415,R&D,Job portal,2025-07-03,Screened,5.0,,,,400
+C01416,Sales,Company website,2025-12-08,Interviewed,13.0,15.0,,,200
+C01417,Operations,Campus,2025-05-23,Applied,,,,,700
+C01418,IT,LinkedIn,2025-01-11,Applied,,,,,900
+C01419,Sales,Campus,2025-04-14,Applied,,,,,700
+C01420,IT,Employee referral,2025-08-07,Hired,6.0,9.0,21.0,Yes,1500
+C01421,Operations,Job portal,2025-02-07,Applied,,,,,400
+C01422,R&D,Company website,2025-11-12,Applied,,,,,200
+C01423,IT,Job portal,2025-09-26,Applied,,,,,400
+C01424,Sales,LinkedIn,2025-03-20,Applied,,,,,900
+C01425,Operations,Job portal,2025-02-21,Applied,,,,,400
+C01426,Operations,Company website,2025-02-11,Applied,,,,,200
+C01427,Sales,LinkedIn,2025-07-05,Hired,7.0,17.0,36.0,Yes,900
+C01428,Operations,Employee referral,2025-02-28,Screened,5.0,,,,1500
+C01429,Sales,LinkedIn,2025-02-19,Screened,3.0,,,,900
+C01430,HR,Job portal,2025-09-16,Applied,,,,,400
+C01431,IT,Recruitment agency,2025-12-29,Screened,10.0,,,,6000
+C01432,Sales,Employee referral,2025-12-26,Screened,3.0,,,,1500
+C01433,Sales,Campus,2025-07-12,Applied,,,,,700
+C01434,IT,Job portal,2025-06-02,Applied,,,,,400
+C01435,R&D,Company website,2025-08-20,Applied,,,,,200
+C01436,Sales,Campus,2025-01-01,Screened,10.0,,,,700
+C01437,Sales,LinkedIn,2025-03-19,Applied,,,,,900
+C01438,IT,LinkedIn,2025-09-12,Applied,,,,,900
+C01439,IT,Campus,2025-07-27,Hired,2.0,9.0,14.0,Yes,700
+C01440,R&D,Job portal,2025-03-07,Applied,,,,,400
+C01441,R&D,Recruitment agency,2025-01-11,Screened,6.0,,,,6000
+C01442,Operations,Campus,2025-05-01,Screened,9.0,,,,700
+C01443,IT,LinkedIn,2025-12-27,Applied,,,,,900
+C01444,R&D,LinkedIn,2025-06-09,Applied,,,,,900
+C01445,Finance,Job portal,2025-12-22,Applied,,,,,400
+C01446,IT,Employee referral,2025-06-26,Applied,,,,,1500
+C01447,HR,LinkedIn,2025-03-03,Applied,,,,,900
+C01448,Sales,LinkedIn,2025-03-19,Applied,,,,,900
+C01449,IT,Recruitment agency,2025-06-12,Hired,8.0,9.0,15.0,Yes,66000
+C01450,R&D,Campus,2025-06-01,Applied,,,,,700
+C01451,IT,Job portal,2025-08-31,Applied,,,,,400
+C01452,R&D,Company website,2025-07-30,Applied,,,,,200
+C01453,Sales,Recruitment agency,2025-09-28,Screened,9.0,,,,6000
+C01454,IT,Job portal,2025-03-12,Applied,,,,,400
+C01455,IT,Employee referral,2025-08-05,Offered,8.0,10.0,16.0,No,1500
+C01456,Sales,Employee referral,2025-10-07,Screened,4.0,,,,1500
+C01457,R&D,Company website,2025-08-01,Applied,,,,,200
+C01458,IT,LinkedIn,2025-03-16,Interviewed,7.0,15.0,,,900
+C01459,IT,Campus,2025-03-21,Applied,,,,,700
+C01460,Sales,LinkedIn,2025-08-22,Applied,,,,,900
+C01461,IT,Employee referral,2025-10-27,Applied,,,,,1500
+C01462,Finance,Job portal,2025-09-21,Screened,10.0,,,,400
+C01463,R&D,Job portal,2025-01-02,Applied,,,,,400
+C01464,Sales,Campus,2025-10-15,Screened,2.0,,,,700
+C01465,Finance,LinkedIn,2025-03-28,Interviewed,3.0,10.0,,,900
+C01466,R&D,LinkedIn,2025-09-14,Screened,7.0,,,,900
+C01467,Sales,Campus,2025-05-12,Screened,2.0,,,,700
+C01468,R&D,Job portal,2025-09-16,Applied,,,,,400
+C01469,IT,LinkedIn,2025-10-25,Applied,,,,,900
+C01470,IT,Company website,2025-04-22,Hired,1.0,5.0,16.0,Yes,200
+C01471,Sales,LinkedIn,2025-08-09,Applied,,,,,900
+C01472,Operations,Job portal,2025-07-03,Applied,,,,,400
+C01473,IT,Employee referral,2025-11-21,Screened,2.0,,,,1500
+C01474,Sales,LinkedIn,2025-08-13,Applied,,,,,900
+C01475,IT,Employee referral,2025-11-06,Interviewed,3.0,12.0,,,1500
+C01476,Operations,Job portal,2025-12-21,Applied,,,,,400
+C01477,IT,Job portal,2025-11-07,Applied,,,,,400
+C01478,Operations,Job portal,2025-12-06,Applied,,,,,400
+C01479,Sales,Job portal,2025-04-12,Applied,,,,,400
+C01480,IT,Recruitment agency,2025-08-23,Applied,,,,,6000
+C01481,R&D,LinkedIn,2025-10-31,Applied,,,,,900
+C01482,Operations,LinkedIn,2025-06-20,Screened,4.0,,,,900
+C01483,Operations,Campus,2025-12-08,Applied,,,,,700
+C01484,R&D,Employee referral,2025-01-22,Screened,2.0,,,,1500
+C01485,Sales,LinkedIn,2025-07-26,Applied,,,,,900
+C01486,Sales,LinkedIn,2025-06-27,Applied,,,,,900
+C01487,HR,Recruitment agency,2025-04-16,Screened,7.0,,,,6000
+C01488,IT,LinkedIn,2025-06-13,Screened,4.0,,,,900
+C01489,Sales,Job portal,2025-07-30,Applied,,,,,400
+C01490,R&D,LinkedIn,2025-03-08,Screened,5.0,,,,900
+C01491,R&D,Campus,2025-12-15,Interviewed,13.0,16.0,,,700
+C01492,R&D,Campus,2025-10-03,Applied,,,,,700
+C01493,Sales,Company website,2025-01-20,Screened,2.0,,,,200
+C01494,Operations,Job portal,2025-02-12,Applied,,,,,400
+C01495,Sales,LinkedIn,2025-03-28,Applied,,,,,900
+C01496,Operations,Recruitment agency,2025-09-30,Offered,1.0,3.0,14.0,No,6000
+C01497,IT,Job portal,2025-06-18,Applied,,,,,400
+C01498,Sales,Job portal,2025-07-04,Applied,,,,,400
+C01499,Sales,Employee referral,2025-01-07,Interviewed,8.0,11.0,,,1500
+C01500,Sales,Employee referral,2025-03-20,Applied,,,,,1500
+C01501,IT,Recruitment agency,2025-04-29,Interviewed,5.0,7.0,,,6000
+C01502,Sales,Recruitment agency,2025-10-20,Applied,,,,,6000
+C01503,HR,Job portal,2025-08-10,Applied,,,,,400
+C01504,Sales,LinkedIn,2025-09-11,Applied,,,,,900
+C01505,Sales,Employee referral,2025-09-05,Applied,,,,,1500
+C01506,IT,Job portal,2025-05-08,Applied,,,,,400
+C01507,Operations,Employee referral,2025-10-31,Interviewed,4.0,8.0,,,1500
+C01508,IT,Employee referral,2025-03-25,Applied,,,,,1500
+C01509,R&D,Company website,2025-04-02,Applied,,,,,200
+C01510,IT,LinkedIn,2025-05-04,Applied,,,,,900
+C01511,Operations,Company website,2025-02-11,Interviewed,10.0,15.0,,,200
+C01512,HR,LinkedIn,2025-11-08,Applied,,,,,900
+C01513,Sales,Employee referral,2025-10-03,Interviewed,5.0,11.0,,,1500
+C01514,R&D,Company website,2025-11-07,Applied,,,,,200
+C01515,R&D,LinkedIn,2025-06-23,Applied,,,,,900
+C01516,Sales,LinkedIn,2025-09-25,Interviewed,12.0,41.0,,,900
+C01517,Operations,LinkedIn,2025-07-30,Applied,,,,,900
+C01518,HR,Job portal,2025-01-05,Screened,3.0,,,,400
+C01519,Operations,Job portal,2025-04-29,Applied,,,,,400
+C01520,Operations,Campus,2025-11-28,Screened,3.0,,,,700
+C01521,R&D,Company website,2025-06-25,Screened,5.0,,,,200
+C01522,IT,Job portal,2025-07-27,Offered,2.0,11.0,25.0,No,400
+C01523,IT,LinkedIn,2025-11-06,Interviewed,2.0,7.0,,,900
+C01524,IT,Job portal,2025-11-08,Applied,,,,,400
+C01525,Operations,Company website,2025-01-29,Applied,,,,,200
+C01526,Finance,LinkedIn,2025-08-25,Screened,6.0,,,,900
+C01527,Sales,Job portal,2025-07-12,Applied,,,,,400
+C01528,Operations,Job portal,2025-12-17,Screened,4.0,,,,400
+C01529,Operations,Campus,2025-12-22,Screened,7.0,,,,700
+C01530,R&D,Campus,2025-06-17,Applied,,,,,700
+C01531,Operations,Company website,2025-02-20,Applied,,,,,200
+C01532,IT,Recruitment agency,2025-03-05,Hired,1.0,4.0,21.0,Yes,66000
+C01533,R&D,Job portal,2025-08-20,Applied,,,,,400
+C01534,Finance,Campus,2025-12-16,Applied,,,,,700
+C01535,R&D,Job portal,2025-03-05,Applied,,,,,400
+C01536,Operations,Campus,2025-03-08,Hired,16.0,19.0,25.0,Yes,700
+C01537,Sales,LinkedIn,2025-12-30,Interviewed,2.0,12.0,,,900
+C01538,Sales,LinkedIn,2025-03-24,Screened,7.0,,,,900
+C01539,IT,LinkedIn,2025-05-30,Applied,,,,,900
+C01540,Operations,LinkedIn,2025-07-04,Applied,,,,,900
+C01541,Finance,Campus,2025-01-20,Applied,,,,,700
+C01542,Finance,Job portal,2025-12-17,Applied,,,,,400
+C01543,R&D,Company website,2025-11-09,Applied,,,,,200
+C01544,Sales,Company website,2025-12-31,Screened,4.0,,,,200
+C01545,R&D,Job portal,2025-05-26,Screened,6.0,,,,400
+C01546,R&D,Job portal,2025-05-03,Applied,,,,,400
+C01547,IT,Company website,2025-10-30,Applied,,,,,200
+C01548,Finance,Recruitment agency,2025-02-25,Interviewed,3.0,5.0,,,6000
+C01549,HR,Campus,2025-07-13,Applied,,,,,700
+C01550,HR,Job portal,2025-12-29,Applied,,,,,400
+C01551,IT,LinkedIn,2025-02-15,Interviewed,12.0,17.0,,,900
+C01552,IT,Job portal,2025-08-20,Applied,,,,,400
+C01553,Operations,Job portal,2025-06-16,Applied,,,,,400
+C01554,IT,Job portal,2025-09-01,Applied,,,,,400
+C01555,Operations,Employee referral,2025-12-01,Interviewed,5.0,9.0,,,1500
+C01556,Sales,Campus,2025-12-19,Interviewed,13.0,21.0,,,700
+C01557,Operations,Recruitment agency,2025-04-22,Applied,,,,,6000
+C01558,Sales,Recruitment agency,2025-12-07,Screened,11.0,,,,6000
+C01559,Sales,Job portal,2025-03-10,Applied,,,,,400
+C01560,Sales,Company website,2025-07-20,Interviewed,10.0,14.0,,,200
+C01561,Operations,Employee referral,2025-05-08,Interviewed,5.0,10.0,,,1500
+C01562,IT,Employee referral,2025-10-30,Hired,3.0,9.0,12.0,Yes,1500
+C01563,R&D,Company website,2025-10-20,Applied,,,,,200
+C01564,IT,LinkedIn,2025-11-24,Applied,,,,,900
+C01565,IT,Job portal,2025-07-13,Applied,,,,,400
+C01566,Sales,Recruitment agency,2025-03-13,Interviewed,3.0,10.0,,,6000
+C01567,Sales,Job portal,2025-07-11,Applied,,,,,400
+C01568,R&D,Campus,2025-12-29,Applied,,,,,700
+C01569,R&D,Employee referral,2025-07-22,Applied,,,,,1500
+C01570,IT,Recruitment agency,2025-09-24,Screened,3.0,,,,6000
+C01571,IT,Company website,2025-11-12,Applied,,,,,200
+C01572,IT,Recruitment agency,2025-04-01,Applied,,,,,6000
+C01573,IT,Employee referral,2025-02-21,Screened,6.0,,,,1500
+C01574,Sales,Employee referral,2025-02-28,Screened,7.0,,,,1500
+C01575,Operations,LinkedIn,2025-03-14,Applied,,,,,900
+C01576,Sales,Job portal,2025-12-03,Applied,,,,,400
+C01577,R&D,LinkedIn,2025-06-22,Applied,,,,,900
+C01578,Operations,Employee referral,2025-03-04,Hired,1.0,20.0,30.0,Yes,1500
+C01579,Finance,LinkedIn,2025-09-19,Applied,,,,,900
+C01580,Operations,Job portal,2025-08-22,Applied,,,,,400
+C01581,Sales,Company website,2025-05-31,Interviewed,2.0,21.0,,,200
+C01582,IT,Campus,2025-10-05,Applied,,,,,700
+C01583,IT,Job portal,2025-01-07,Interviewed,4.0,12.0,,,400
+C01584,Sales,Job portal,2025-02-22,Screened,11.0,,,,400
+C01585,HR,Recruitment agency,2025-09-25,Applied,,,,,6000
+C01586,Finance,LinkedIn,2025-07-14,Applied,,,,,900
+C01587,Operations,LinkedIn,2025-12-21,Interviewed,3.0,22.0,,,900
+C01588,Sales,Company website,2025-01-25,Applied,,,,,200
+C01589,Sales,Job portal,2025-05-25,Applied,,,,,400
+C01590,Sales,LinkedIn,2025-08-02,Applied,,,,,900
+C01591,Sales,Job portal,2025-06-19,Applied,,,,,400
+C01592,Sales,Employee referral,2025-07-24,Applied,,,,,1500
+C01593,R&D,Recruitment agency,2025-12-10,Interviewed,6.0,7.0,,,6000
+C01594,Operations,Company website,2025-07-31,Interviewed,4.0,11.0,,,200
+C01595,HR,Campus,2025-07-08,Hired,5.0,9.0,24.0,Yes,700
+C01596,R&D,Company website,2025-12-11,Applied,,,,,200
+C01597,IT,Campus,2025-04-21,Applied,,,,,700
+C01598,IT,Employee referral,2025-02-27,Screened,7.0,,,,1500
+C01599,Operations,LinkedIn,2025-11-27,Applied,,,,,900
+C01600,IT,LinkedIn,2025-04-21,Applied,,,,,900
+C01601,IT,Job portal,2025-12-09,Screened,5.0,,,,400
+C01602,IT,Employee referral,2025-11-24,Applied,,,,,1500
+C01603,Finance,Job portal,2025-07-31,Applied,,,,,400
+C01604,HR,Job portal,2025-04-21,Applied,,,,,400
+C01605,Sales,LinkedIn,2025-03-11,Interviewed,19.0,34.0,,,900
+C01606,IT,Job portal,2025-12-20,Applied,,,,,400
+C01607,Sales,Job portal,2025-02-09,Applied,,,,,400
+C01608,Operations,Job portal,2025-06-01,Applied,,,,,400
+C01609,Sales,Job portal,2025-01-20,Applied,,,,,400
+C01610,Operations,LinkedIn,2025-11-20,Applied,,,,,900
+C01611,R&D,LinkedIn,2025-04-26,Interviewed,3.0,17.0,,,900
+C01612,HR,Employee referral,2025-10-18,Applied,,,,,1500
+C01613,Finance,LinkedIn,2025-11-16,Screened,5.0,,,,900
+C01614,IT,LinkedIn,2025-02-19,Screened,10.0,,,,900
+C01615,IT,Recruitment agency,2025-01-21,Offered,4.0,9.0,18.0,No,6000
+C01616,R&D,Campus,2025-07-12,Applied,,,,,700
+C01617,IT,Company website,2025-04-23,Applied,,,,,200
+C01618,Finance,Job portal,2025-07-18,Applied,,,,,400
+C01619,HR,Job portal,2025-11-01,Applied,,,,,400
+C01620,IT,Employee referral,2025-01-24,Hired,4.0,34.0,52.0,Yes,1500
+C01621,Sales,LinkedIn,2025-03-15,Interviewed,3.0,6.0,,,900
+C01622,Sales,Employee referral,2025-09-11,Screened,6.0,,,,1500
+C01623,R&D,Job portal,2025-11-23,Applied,,,,,400
+C01624,Sales,LinkedIn,2025-11-17,Hired,4.0,13.0,34.0,Yes,900
+C01625,R&D,Job portal,2025-01-24,Applied,,,,,400
+C01626,R&D,Recruitment agency,2025-12-17,Applied,,,,,6000
+C01627,IT,Campus,2025-02-15,Screened,8.0,,,,700
+C01628,R&D,LinkedIn,2025-07-30,Applied,,,,,900
+C01629,Operations,Employee referral,2025-11-14,Applied,,,,,1500
+C01630,HR,Job portal,2025-04-30,Applied,,,,,400
+C01631,Operations,Job portal,2025-07-29,Applied,,,,,400
+C01632,IT,Job portal,2025-08-08,Screened,1.0,,,,400
+C01633,IT,Job portal,2025-06-20,Applied,,,,,400
+C01634,R&D,LinkedIn,2025-05-26,Applied,,,,,900
+C01635,R&D,LinkedIn,2025-11-12,Applied,,,,,900
+C01636,Finance,Company website,2025-02-15,Screened,5.0,,,,200
+C01637,IT,Company website,2025-09-02,Screened,7.0,,,,200
+C01638,R&D,LinkedIn,2025-01-20,Interviewed,7.0,9.0,,,900
+C01639,Operations,LinkedIn,2025-01-05,Applied,,,,,900
+C01640,Sales,Campus,2025-09-11,Applied,,,,,700
+C01641,IT,Job portal,2025-02-07,Applied,,,,,400
+C01642,HR,Recruitment agency,2025-06-05,Interviewed,9.0,13.0,,,6000
+C01643,HR,Job portal,2025-12-10,Applied,,,,,400
+C01644,R&D,LinkedIn,2025-12-31,Applied,,,,,900
+C01645,R&D,LinkedIn,2025-12-09,Screened,9.0,,,,900
+C01646,R&D,LinkedIn,2025-12-16,Interviewed,7.0,11.0,,,900
+C01647,Operations,Job portal,2025-04-25,Applied,,,,,400
+C01648,IT,Job portal,2025-01-23,Applied,,,,,400
+C01649,Finance,Company website,2025-01-16,Applied,,,,,200
+C01650,Operations,LinkedIn,2025-03-02,Applied,,,,,900
+C01651,Operations,Company website,2025-08-04,Applied,,,,,200
+C01652,R&D,Recruitment agency,2025-11-11,Applied,,,,,6000
+C01653,Sales,Employee referral,2025-08-30,Applied,,,,,1500
+C01654,Sales,Company website,2025-01-21,Screened,2.0,,,,200
+C01655,R&D,Job portal,2025-11-25,Hired,14.0,34.0,40.0,Yes,400
+C01656,Sales,Company website,2025-04-12,Screened,11.0,,,,200
+C01657,IT,Recruitment agency,2025-01-30,Interviewed,5.0,9.0,,,6000
+C01658,Sales,Company website,2025-04-18,Applied,,,,,200
+C01659,IT,Job portal,2025-07-03,Screened,3.0,,,,400
+C01660,Operations,Job portal,2025-04-05,Applied,,,,,400
+C01661,R&D,Job portal,2025-09-02,Applied,,,,,400
+C01662,IT,Employee referral,2025-03-31,Interviewed,11.0,14.0,,,1500
+C01663,Sales,Recruitment agency,2025-03-09,Hired,7.0,22.0,32.0,Yes,66000
+C01664,Operations,Job portal,2025-02-04,Interviewed,2.0,8.0,,,400
+C01665,Sales,LinkedIn,2025-03-14,Applied,,,,,900
+C01666,Sales,Employee referral,2025-08-04,Hired,8.0,31.0,34.0,Yes,1500
+C01667,Operations,LinkedIn,2025-08-24,Screened,5.0,,,,900
+C01668,R&D,LinkedIn,2025-05-07,Applied,,,,,900
+C01669,IT,Job portal,2025-11-21,Applied,,,,,400
+C01670,IT,Recruitment agency,2025-11-22,Interviewed,4.0,10.0,,,6000
+C01671,IT,Company website,2025-08-17,Applied,,,,,200
+C01672,IT,Job portal,2025-12-16,Interviewed,4.0,16.0,,,400
+C01673,Sales,LinkedIn,2025-10-30,Interviewed,6.0,13.0,,,900
+C01674,Sales,LinkedIn,2025-06-05,Screened,15.0,,,,900
+C01675,Operations,Campus,2025-06-16,Applied,,,,,700
+C01676,IT,LinkedIn,2025-11-04,Applied,,,,,900
+C01677,R&D,Job portal,2025-12-29,Applied,,,,,400
+C01678,HR,Recruitment agency,2025-01-16,Applied,,,,,6000
+C01679,Finance,Employee referral,2025-07-03,Applied,,,,,1500
+C01680,Sales,Employee referral,2025-03-28,Interviewed,16.0,22.0,,,1500
+C01681,Operations,LinkedIn,2025-12-25,Applied,,,,,900
+C01682,IT,LinkedIn,2025-04-23,Applied,,,,,900
+C01683,IT,Job portal,2025-11-29,Applied,,,,,400
+C01684,HR,LinkedIn,2025-07-13,Applied,,,,,900
+C01685,Sales,LinkedIn,2025-08-10,Applied,,,,,900
+C01686,IT,Recruitment agency,2025-03-23,Applied,,,,,6000
+C01687,Sales,LinkedIn,2025-10-20,Applied,,,,,900
+C01688,Operations,Job portal,2025-12-06,Applied,,,,,400
+C01689,IT,LinkedIn,2025-10-21,Applied,,,,,900
+C01690,Sales,Employee referral,2025-12-20,Screened,4.0,,,,1500
+C01691,IT,Job portal,2025-07-12,Screened,3.0,,,,400
+C01692,R&D,Campus,2025-09-07,Screened,3.0,,,,700
+C01693,Finance,Company website,2025-01-05,Applied,,,,,200
+C01694,Operations,Company website,2025-12-01,Applied,,,,,200
+C01695,IT,Company website,2025-01-21,Applied,,,,,200
+C01696,HR,Company website,2025-10-25,Hired,7.0,23.0,46.0,Yes,200
+C01697,R&D,Job portal,2025-08-25,Screened,3.0,,,,400
+C01698,R&D,Company website,2025-06-10,Applied,,,,,200
+C01699,R&D,Company website,2025-12-16,Applied,,,,,200
+C01700,R&D,Company website,2025-03-02,Applied,,,,,200
+C01701,Operations,Campus,2025-02-22,Applied,,,,,700
+C01702,Finance,Recruitment agency,2025-07-29,Hired,7.0,9.0,15.0,Yes,66000
+C01703,Sales,Employee referral,2025-07-16,Applied,,,,,1500
+C01704,R&D,Job portal,2025-12-28,Applied,,,,,400
+C01705,Sales,LinkedIn,2025-06-28,Interviewed,10.0,22.0,,,900
+C01706,IT,Job portal,2025-05-26,Applied,,,,,400
+C01707,IT,Recruitment agency,2025-07-02,Applied,,,,,6000
+C01708,HR,Job portal,2025-05-01,Applied,,,,,400
+C01709,Operations,Company website,2025-09-20,Screened,7.0,,,,200
+C01710,Operations,Employee referral,2025-04-20,Hired,14.0,23.0,54.0,Yes,1500
+C01711,Sales,Company website,2025-09-03,Interviewed,7.0,14.0,,,200
+C01712,Sales,LinkedIn,2025-05-03,Hired,6.0,15.0,33.0,Yes,900
+C01713,Sales,Recruitment agency,2025-04-19,Screened,3.0,,,,6000
+C01714,Sales,LinkedIn,2025-05-26,Screened,11.0,,,,900
+C01715,Finance,LinkedIn,2025-05-09,Interviewed,2.0,11.0,,,900
+C01716,Sales,LinkedIn,2025-05-28,Applied,,,,,900
+C01717,R&D,Recruitment agency,2025-08-05,Screened,10.0,,,,6000
+C01718,IT,Job portal,2025-10-29,Applied,,,,,400
+C01719,IT,LinkedIn,2025-03-12,Applied,,,,,900
+C01720,IT,LinkedIn,2025-03-14,Applied,,,,,900
+C01721,IT,Campus,2025-08-04,Applied,,,,,700
+C01722,R&D,Job portal,2025-12-04,Applied,,,,,400
+C01723,IT,Job portal,2025-06-26,Applied,,,,,400
+C01724,R&D,Company website,2025-03-23,Applied,,,,,200
+C01725,IT,LinkedIn,2025-09-02,Applied,,,,,900
+C01726,Sales,LinkedIn,2025-01-29,Applied,,,,,900
+C01727,IT,LinkedIn,2025-10-12,Interviewed,3.0,8.0,,,900
+C01728,Finance,Company website,2025-08-26,Applied,,,,,200
+C01729,Sales,Job portal,2025-02-13,Interviewed,10.0,35.0,,,400
+C01730,HR,Job portal,2025-11-01,Applied,,,,,400
+C01731,Finance,Job portal,2025-03-01,Applied,,,,,400
+C01732,R&D,Campus,2025-08-28,Hired,3.0,10.0,24.0,Yes,700
+C01733,R&D,Employee referral,2025-11-19,Hired,3.0,6.0,16.0,Yes,1500
+C01734,Sales,LinkedIn,2025-03-08,Applied,,,,,900
+C01735,HR,LinkedIn,2025-03-16,Screened,12.0,,,,900
+C01736,Operations,LinkedIn,2025-04-25,Screened,7.0,,,,900
+C01737,Sales,LinkedIn,2025-04-02,Applied,,,,,900
+C01738,Sales,Company website,2025-02-25,Applied,,,,,200
+C01739,Sales,Campus,2025-11-15,Screened,5.0,,,,700
+C01740,Sales,LinkedIn,2025-09-18,Applied,,,,,900
+C01741,Sales,Recruitment agency,2025-05-26,Applied,,,,,6000
+C01742,Sales,Job portal,2025-11-19,Applied,,,,,400
+C01743,R&D,Recruitment agency,2025-03-20,Screened,4.0,,,,6000
+C01744,Operations,Employee referral,2025-09-12,Hired,6.0,9.0,22.0,Yes,1500
+C01745,Sales,LinkedIn,2025-07-14,Screened,3.0,,,,900
+C01746,Operations,LinkedIn,2025-09-20,Applied,,,,,900
+C01747,HR,Campus,2025-11-01,Applied,,,,,700
+C01748,IT,Employee referral,2025-12-12,Offered,8.0,10.0,18.0,No,1500
+C01749,IT,Job portal,2025-11-09,Applied,,,,,400
+C01750,Operations,LinkedIn,2025-04-07,Applied,,,,,900
+C01751,HR,Job portal,2025-06-02,Applied,,,,,400
+C01752,Sales,Employee referral,2025-04-24,Hired,6.0,15.0,23.0,Yes,1500
+C01753,IT,Job portal,2025-05-12,Interviewed,10.0,12.0,,,400
+C01754,IT,LinkedIn,2025-10-01,Interviewed,9.0,12.0,,,900
+C01755,R&D,Employee referral,2025-11-26,Interviewed,5.0,15.0,,,1500
+C01756,IT,Company website,2025-03-13,Applied,,,,,200
+C01757,Sales,Job portal,2025-02-04,Applied,,,,,400
+C01758,Sales,Company website,2025-04-21,Applied,,,,,200
+C01759,Finance,Campus,2025-04-21,Applied,,,,,700
+C01760,Operations,LinkedIn,2025-10-26,Applied,,,,,900
+C01761,Sales,Job portal,2025-09-28,Interviewed,12.0,14.0,,,400
+C01762,IT,Employee referral,2025-01-14,Interviewed,3.0,8.0,,,1500
+C01763,Sales,Job portal,2025-08-29,Applied,,,,,400
+C01764,HR,Job portal,2025-03-29,Interviewed,5.0,12.0,,,400
+C01765,Sales,Employee referral,2025-08-21,Screened,3.0,,,,1500
+C01766,R&D,Job portal,2025-09-06,Interviewed,3.0,27.0,,,400
+C01767,Operations,Employee referral,2025-05-29,Offered,4.0,7.0,20.0,No,1500
+C01768,R&D,Job portal,2025-06-05,Applied,,,,,400
+C01769,IT,Campus,2025-03-28,Applied,,,,,700
+C01770,R&D,Employee referral,2025-12-29,Applied,,,,,1500
+C01771,Sales,LinkedIn,2025-01-28,Screened,2.0,,,,900
+C01772,Sales,Company website,2025-10-30,Interviewed,10.0,19.0,,,200
+C01773,Sales,Campus,2025-12-12,Screened,7.0,,,,700
+C01774,Finance,LinkedIn,2025-10-30,Applied,,,,,900
+C01775,Sales,Job portal,2025-07-19,Interviewed,5.0,13.0,,,400
+C01776,IT,Company website,2025-02-24,Applied,,,,,200
+C01777,R&D,Company website,2025-12-13,Applied,,,,,200
+C01778,Sales,Campus,2025-02-28,Interviewed,6.0,16.0,,,700
+C01779,Sales,Recruitment agency,2025-08-10,Applied,,,,,6000
+C01780,IT,Recruitment agency,2025-09-11,Screened,3.0,,,,6000
+C01781,Sales,Job portal,2025-04-08,Applied,,,,,400
+C01782,IT,Job portal,2025-05-24,Applied,,,,,400
+C01783,IT,LinkedIn,2025-09-23,Interviewed,13.0,20.0,,,900
+C01784,R&D,Job portal,2025-04-19,Applied,,,,,400
+C01785,IT,Job portal,2025-05-29,Applied,,,,,400
+C01786,IT,Job portal,2025-05-28,Applied,,,,,400
+C01787,Sales,Job portal,2025-02-10,Applied,,,,,400
+C01788,IT,Company website,2025-04-23,Applied,,,,,200
+C01789,IT,Job portal,2025-08-28,Applied,,,,,400
+C01790,Operations,Job portal,2025-08-06,Interviewed,10.0,16.0,,,400
+C01791,Operations,LinkedIn,2025-06-23,Hired,4.0,11.0,25.0,Yes,900
+C01792,Sales,LinkedIn,2025-04-03,Screened,10.0,,,,900
+C01793,R&D,Job portal,2025-05-15,Applied,,,,,400
+C01794,Sales,Job portal,2025-03-05,Applied,,,,,400
+C01795,R&D,Campus,2025-04-05,Applied,,,,,700
+C01796,Sales,LinkedIn,2025-05-23,Applied,,,,,900
+C01797,Operations,Recruitment agency,2025-06-29,Applied,,,,,6000
+C01798,R&D,Job portal,2025-07-13,Interviewed,2.0,8.0,,,400
+C01799,Operations,Company website,2025-10-08,Applied,,,,,200
+C01800,Operations,Job portal,2025-01-14,Applied,,,,,400
+C01801,Operations,Campus,2025-02-21,Applied,,,,,700
+C01802,Sales,LinkedIn,2025-08-10,Applied,,,,,900
+C01803,R&D,Campus,2025-07-09,Applied,,,,,700
+C01804,Sales,Recruitment agency,2025-07-15,Offered,3.0,9.0,19.0,No,6000
+C01805,Sales,LinkedIn,2025-08-28,Screened,8.0,,,,900
+C01806,IT,LinkedIn,2025-06-30,Applied,,,,,900
+C01807,R&D,Company website,2025-04-04,Hired,11.0,20.0,28.0,Yes,200
+C01808,IT,Campus,2025-07-24,Interviewed,5.0,16.0,,,700
+C01809,Operations,Recruitment agency,2025-08-16,Applied,,,,,6000
+C01810,Sales,Job portal,2025-02-14,Applied,,,,,400
+C01811,R&D,Employee referral,2025-03-06,Applied,,,,,1500
+C01812,IT,LinkedIn,2025-01-16,Applied,,,,,900
+C01813,Finance,Job portal,2025-05-10,Applied,,,,,400
+C01814,R&D,Employee referral,2025-09-18,Interviewed,4.0,9.0,,,1500
+C01815,R&D,Company website,2025-08-23,Applied,,,,,200
+C01816,Operations,Company website,2025-08-14,Applied,,,,,200
+C01817,Finance,Campus,2025-09-01,Screened,3.0,,,,700
+C01818,IT,Company website,2025-10-27,Applied,,,,,200
+C01819,Operations,Company website,2025-04-30,Applied,,,,,200
+C01820,Sales,Campus,2025-05-06,Screened,8.0,,,,700
+C01821,Operations,Company website,2025-11-17,Applied,,,,,200
+C01822,HR,Campus,2025-08-26,Applied,,,,,700
+C01823,Sales,Company website,2025-09-19,Applied,,,,,200
+C01824,Operations,Job portal,2025-09-27,Applied,,,,,400
+C01825,Operations,LinkedIn,2025-09-21,Applied,,,,,900
+C01826,Sales,Job portal,2025-03-18,Applied,,,,,400
+C01827,Sales,LinkedIn,2025-08-25,Applied,,,,,900
+C01828,R&D,Campus,2025-08-07,Interviewed,3.0,14.0,,,700
+C01829,R&D,Job portal,2025-10-18,Applied,,,,,400
+C01830,IT,Campus,2025-01-26,Interviewed,2.0,14.0,,,700
+C01831,Finance,Job portal,2025-03-13,Applied,,,,,400
+C01832,IT,LinkedIn,2025-03-29,Applied,,,,,900
+C01833,R&D,Job portal,2025-08-21,Screened,5.0,,,,400
+C01834,IT,Job portal,2025-08-10,Applied,,,,,400
+C01835,IT,Employee referral,2025-05-21,Applied,,,,,1500
+C01836,HR,Recruitment agency,2025-11-10,Offered,3.0,8.0,19.0,No,6000
+C01837,Sales,LinkedIn,2025-10-19,Screened,10.0,,,,900
+C01838,IT,Recruitment agency,2025-10-01,Screened,2.0,,,,6000
+C01839,IT,Company website,2025-09-24,Applied,,,,,200
+C01840,IT,LinkedIn,2025-01-13,Screened,12.0,,,,900
+C01841,Operations,Recruitment agency,2025-08-29,Applied,,,,,6000
+C01842,Sales,Company website,2025-09-29,Screened,9.0,,,,200
+C01843,Operations,Company website,2025-12-19,Applied,,,,,200
+C01844,HR,Company website,2025-04-02,Screened,6.0,,,,200
+C01845,R&D,LinkedIn,2025-02-20,Screened,7.0,,,,900
+C01846,R&D,LinkedIn,2025-03-22,Applied,,,,,900
+C01847,HR,LinkedIn,2025-09-24,Screened,2.0,,,,900
+C01848,R&D,Campus,2025-10-18,Applied,,,,,700
+C01849,R&D,Campus,2025-01-29,Screened,3.0,,,,700
+C01850,HR,Job portal,2025-05-16,Applied,,,,,400
+C01851,IT,Job portal,2025-01-11,Applied,,,,,400
+C01852,Sales,Recruitment agency,2025-09-03,Applied,,,,,6000
+C01853,IT,LinkedIn,2025-02-06,Screened,6.0,,,,900
+C01854,IT,Job portal,2025-06-29,Applied,,,,,400
+C01855,Operations,Employee referral,2025-06-26,Applied,,,,,1500
+C01856,HR,Job portal,2025-05-30,Applied,,,,,400
+C01857,Operations,Job portal,2025-01-27,Interviewed,9.0,16.0,,,400
+C01858,IT,Campus,2025-09-26,Screened,2.0,,,,700
+C01859,Finance,LinkedIn,2025-11-17,Applied,,,,,900
+C01860,R&D,Employee referral,2025-05-31,Hired,7.0,10.0,13.0,Yes,1500
+C01861,IT,Campus,2025-04-15,Applied,,,,,700
+C01862,Sales,Company website,2025-07-12,Screened,2.0,,,,200
+C01863,R&D,Employee referral,2025-10-21,Applied,,,,,1500
+C01864,HR,Job portal,2025-08-29,Applied,,,,,400
+C01865,Sales,Company website,2025-12-04,Interviewed,12.0,20.0,,,200
+C01866,HR,Campus,2025-12-29,Screened,5.0,,,,700
+C01867,Operations,Employee referral,2025-03-25,Hired,8.0,17.0,23.0,Yes,1500
+C01868,Operations,Company website,2025-08-07,Interviewed,7.0,13.0,,,200
+C01869,Operations,LinkedIn,2025-05-30,Applied,,,,,900
+C01870,Operations,Job portal,2025-11-26,Applied,,,,,400
+C01871,Sales,Recruitment agency,2025-12-19,Interviewed,7.0,9.0,,,6000
+C01872,IT,Job portal,2025-09-29,Applied,,,,,400
+C01873,Finance,Job portal,2025-07-26,Applied,,,,,400
+C01874,IT,Recruitment agency,2025-03-21,Applied,,,,,6000
+C01875,R&D,Job portal,2025-01-07,Applied,,,,,400
+C01876,Operations,Job portal,2025-02-05,Applied,,,,,400
+C01877,IT,Company website,2025-06-28,Applied,,,,,200
+C01878,IT,Campus,2025-09-26,Applied,,,,,700
+C01879,Finance,Company website,2025-09-03,Applied,,,,,200
+C01880,R&D,LinkedIn,2025-12-23,Applied,,,,,900
+C01881,Operations,LinkedIn,2025-06-21,Screened,6.0,,,,900
+C01882,Sales,Company website,2025-06-17,Interviewed,7.0,22.0,,,200
+C01883,Sales,Recruitment agency,2025-05-15,Applied,,,,,6000
+C01884,Sales,Employee referral,2025-10-17,Interviewed,4.0,5.0,,,1500
+C01885,R&D,LinkedIn,2025-12-20,Applied,,,,,900
+C01886,R&D,Job portal,2025-05-12,Applied,,,,,400
+C01887,Sales,Campus,2025-10-25,Applied,,,,,700
+C01888,Sales,Campus,2025-05-21,Interviewed,5.0,14.0,,,700
+C01889,IT,LinkedIn,2025-09-16,Interviewed,4.0,8.0,,,900
+C01890,Sales,Job portal,2025-06-08,Applied,,,,,400
+C01891,HR,Job portal,2025-08-08,Applied,,,,,400
+C01892,Finance,Recruitment agency,2025-08-29,Screened,6.0,,,,6000
+C01893,Finance,Job portal,2025-01-22,Screened,3.0,,,,400
+C01894,HR,Campus,2025-02-10,Applied,,,,,700
+C01895,IT,Job portal,2025-02-22,Applied,,,,,400
+C01896,IT,Company website,2025-06-19,Applied,,,,,200
+C01897,IT,Company website,2025-05-26,Screened,3.0,,,,200
+C01898,Finance,LinkedIn,2025-10-03,Applied,,,,,900
+C01899,R&D,Job portal,2025-04-04,Applied,,,,,400
+C01900,Sales,Recruitment agency,2025-07-29,Screened,5.0,,,,6000
+C01901,Sales,Job portal,2025-02-10,Screened,17.0,,,,400
+C01902,Finance,Job portal,2025-04-02,Applied,,,,,400
+C01903,IT,Campus,2025-06-22,Applied,,,,,700
+C01904,Operations,Campus,2025-02-19,Screened,7.0,,,,700
+C01905,IT,LinkedIn,2025-04-15,Applied,,,,,900
+C01906,IT,Company website,2025-12-15,Screened,8.0,,,,200
+C01907,Operations,Job portal,2025-02-04,Screened,8.0,,,,400
+C01908,Finance,Job portal,2025-06-04,Interviewed,3.0,12.0,,,400
+C01909,Operations,Job portal,2025-05-19,Offered,10.0,17.0,30.0,No,400
+C01910,R&D,LinkedIn,2025-02-08,Screened,5.0,,,,900
+C01911,Operations,Campus,2025-07-09,Screened,4.0,,,,700
+C01912,IT,Company website,2025-08-14,Screened,4.0,,,,200
+C01913,HR,Job portal,2025-06-19,Applied,,,,,400
+C01914,HR,Employee referral,2025-05-02,Applied,,,,,1500
+C01915,IT,LinkedIn,2025-11-29,Interviewed,2.0,7.0,,,900
+C01916,R&D,Campus,2025-07-09,Screened,4.0,,,,700
+C01917,R&D,Employee referral,2025-07-11,Hired,3.0,8.0,17.0,Yes,1500
+C01918,Sales,Employee referral,2025-11-10,Screened,4.0,,,,1500
+C01919,IT,Job portal,2025-03-22,Applied,,,,,400
+C01920,Finance,Company website,2025-09-17,Screened,8.0,,,,200
+C01921,R&D,Company website,2025-09-06,Applied,,,,,200
+C01922,Operations,Job portal,2025-10-05,Applied,,,,,400
+C01923,Sales,Job portal,2025-11-11,Applied,,,,,400
+C01924,HR,Job portal,2025-03-01,Applied,,,,,400
+C01925,IT,Company website,2025-05-05,Applied,,,,,200
+C01926,Sales,Company website,2025-05-27,Applied,,,,,200
+C01927,HR,LinkedIn,2025-02-06,Applied,,,,,900
+C01928,R&D,LinkedIn,2025-08-10,Applied,,,,,900
+C01929,Sales,Campus,2025-07-10,Applied,,,,,700
+C01930,R&D,Company website,2025-09-28,Interviewed,4.0,13.0,,,200
+C01931,Sales,Job portal,2025-09-11,Screened,12.0,,,,400
+C01932,Operations,LinkedIn,2025-12-18,Applied,,,,,900
+C01933,Sales,LinkedIn,2025-02-04,Screened,10.0,,,,900
+C01934,Sales,Campus,2025-12-29,Applied,,,,,700
+C01935,Operations,Employee referral,2025-12-23,Screened,15.0,,,,1500
+C01936,Sales,Job portal,2025-05-18,Screened,12.0,,,,400
+C01937,Operations,LinkedIn,2025-06-04,Applied,,,,,900
+C01938,R&D,Job portal,2025-06-16,Applied,,,,,400
+C01939,Finance,Campus,2025-09-26,Screened,7.0,,,,700
+C01940,HR,Employee referral,2025-10-16,Hired,3.0,6.0,19.0,Yes,1500
+C01941,IT,Campus,2025-10-10,Applied,,,,,700
+C01942,Sales,Employee referral,2025-12-13,Interviewed,1.0,6.0,,,1500
+C01943,Operations,Campus,2025-04-25,Interviewed,3.0,20.0,,,700
+C01944,IT,Job portal,2025-11-15,Screened,5.0,,,,400
+C01945,Operations,Employee referral,2025-06-22,Screened,7.0,,,,1500
+C01946,IT,Company website,2025-06-19,Screened,5.0,,,,200
+C01947,R&D,LinkedIn,2025-03-24,Applied,,,,,900
+C01948,Finance,Recruitment agency,2025-10-23,Applied,,,,,6000
+C01949,Operations,Job portal,2025-11-13,Applied,,,,,400
+C01950,R&D,Recruitment agency,2025-05-08,Screened,4.0,,,,6000
+C01951,Finance,LinkedIn,2025-08-21,Hired,8.0,17.0,34.0,Yes,900
+C01952,Sales,Recruitment agency,2025-08-26,Screened,9.0,,,,6000
+C01953,Sales,Job portal,2025-05-04,Applied,,,,,400
+C01954,Finance,Campus,2025-06-20,Applied,,,,,700
+C01955,IT,LinkedIn,2025-10-17,Screened,2.0,,,,900
+C01956,Sales,Employee referral,2025-04-14,Applied,,,,,1500
+C01957,Sales,Employee referral,2025-12-17,Screened,7.0,,,,1500
+C01958,IT,Company website,2025-09-09,Applied,,,,,200
+C01959,Operations,Job portal,2025-09-27,Hired,2.0,5.0,31.0,Yes,400
+C01960,Finance,Company website,2025-11-23,Screened,3.0,,,,200
+C01961,IT,Recruitment agency,2025-01-11,Screened,11.0,,,,6000
+C01962,Operations,LinkedIn,2025-06-06,Screened,3.0,,,,900
+C01963,Sales,LinkedIn,2025-03-13,Hired,6.0,9.0,25.0,Yes,900
+C01964,Sales,Employee referral,2025-12-21,Screened,10.0,,,,1500
+C01965,Operations,Job portal,2025-08-07,Interviewed,14.0,18.0,,,400
+C01966,Sales,Company website,2025-10-14,Applied,,,,,200
+C01967,IT,LinkedIn,2025-12-12,Applied,,,,,900
+C01968,IT,Campus,2025-01-09,Screened,9.0,,,,700
+C01969,Sales,LinkedIn,2025-03-19,Applied,,,,,900
+C01970,R&D,LinkedIn,2025-07-08,Offered,19.0,32.0,37.0,No,900
+C01971,R&D,Job portal,2025-08-13,Applied,,,,,400
+C01972,IT,Campus,2025-05-19,Screened,3.0,,,,700
+C01973,Sales,Company website,2025-01-16,Applied,,,,,200
+C01974,IT,Company website,2025-05-07,Applied,,,,,200
+C01975,R&D,LinkedIn,2025-11-01,Screened,9.0,,,,900
+C01976,Sales,Company website,2025-02-08,Applied,,,,,200
+C01977,R&D,LinkedIn,2025-03-15,Applied,,,,,900
+C01978,HR,LinkedIn,2025-07-12,Hired,6.0,11.0,17.0,Yes,900
+C01979,R&D,Job portal,2025-11-21,Screened,9.0,,,,400
+C01980,HR,Job portal,2025-10-27,Screened,6.0,,,,400
+C01981,Sales,Job portal,2025-07-24,Screened,3.0,,,,400
+C01982,HR,Job portal,2025-03-08,Applied,,,,,400
+C01983,Operations,Campus,2025-05-27,Screened,3.0,,,,700
+C01984,Sales,Company website,2025-03-29,Applied,,,,,200
+C01985,IT,LinkedIn,2025-05-28,Applied,,,,,900
+C01986,R&D,LinkedIn,2025-06-30,Applied,,,,,900
+C01987,Sales,Job portal,2025-04-22,Applied,,,,,400
+C01988,Operations,Job portal,2025-03-10,Applied,,,,,400
+C01989,Sales,Company website,2025-11-26,Hired,3.0,5.0,20.0,Yes,200
+C01990,Operations,Recruitment agency,2025-12-13,Screened,13.0,,,,6000
+C01991,Operations,LinkedIn,2025-08-13,Interviewed,7.0,25.0,,,900
+C01992,Operations,Company website,2025-02-12,Applied,,,,,200
+C01993,IT,Recruitment agency,2025-04-25,Applied,,,,,6000
+C01994,IT,LinkedIn,2025-12-29,Applied,,,,,900
+C01995,IT,Recruitment agency,2025-07-06,Applied,,,,,6000
+C01996,Sales,LinkedIn,2025-03-03,Screened,3.0,,,,900
+C01997,R&D,LinkedIn,2025-09-03,Applied,,,,,900
+C01998,R&D,Campus,2025-06-01,Screened,3.0,,,,700
+C01999,Operations,Employee referral,2025-06-13,Applied,,,,,1500
+C02000,R&D,Job portal,2025-07-03,Applied,,,,,400
+C02001,IT,LinkedIn,2025-07-17,Applied,,,,,900
+C02002,IT,Campus,2025-11-04,Applied,,,,,700
+C02003,Operations,LinkedIn,2025-05-25,Applied,,,,,900
+C02004,R&D,Job portal,2025-05-22,Screened,4.0,,,,400
+C02005,Sales,LinkedIn,2025-07-31,Applied,,,,,900
+C02006,Sales,Job portal,2025-10-15,Screened,2.0,,,,400
+C02007,Operations,Company website,2025-09-24,Applied,,,,,200
+C02008,Finance,Employee referral,2025-08-26,Offered,11.0,15.0,29.0,No,1500
+C02009,R&D,Campus,2025-09-21,Applied,,,,,700
+C02010,R&D,LinkedIn,2025-09-27,Interviewed,7.0,12.0,,,900
+C02011,R&D,Campus,2025-08-05,Interviewed,9.0,34.0,,,700
+C02012,Sales,Job portal,2025-11-04,Applied,,,,,400
+C02013,Operations,Company website,2025-10-09,Applied,,,,,200
+C02014,R&D,Job portal,2025-10-24,Applied,,,,,400
+C02015,Finance,LinkedIn,2025-06-16,Applied,,,,,900
+C02016,HR,Campus,2025-04-28,Screened,9.0,,,,700
+C02017,Operations,LinkedIn,2025-01-31,Applied,,,,,900
+C02018,HR,Recruitment agency,2025-01-21,Applied,,,,,6000
+C02019,Operations,Employee referral,2025-11-19,Screened,2.0,,,,1500
+C02020,Sales,Employee referral,2025-04-09,Applied,,,,,1500
+C02021,R&D,LinkedIn,2025-11-04,Applied,,,,,900
+C02022,Operations,Job portal,2025-03-27,Applied,,,,,400
+C02023,IT,Job portal,2025-02-08,Screened,1.0,,,,400
+C02024,Sales,Job portal,2025-02-25,Applied,,,,,400
+C02025,R&D,Company website,2025-05-20,Applied,,,,,200
+C02026,Sales,Employee referral,2025-01-30,Screened,4.0,,,,1500
+C02027,IT,LinkedIn,2025-11-13,Screened,2.0,,,,900
+C02028,R&D,Campus,2025-05-28,Screened,4.0,,,,700
+C02029,Sales,LinkedIn,2025-03-27,Hired,6.0,12.0,21.0,Yes,900
+C02030,R&D,Company website,2025-08-19,Screened,7.0,,,,200
+C02031,Sales,Job portal,2025-09-04,Applied,,,,,400
+C02032,Operations,Employee referral,2025-09-14,Applied,,,,,1500
+C02033,R&D,Recruitment agency,2025-09-03,Applied,,,,,6000
+C02034,Sales,Job portal,2025-08-12,Applied,,,,,400
+C02035,Operations,Job portal,2025-07-07,Applied,,,,,400
+C02036,Finance,LinkedIn,2025-02-26,Screened,10.0,,,,900
+C02037,IT,Recruitment agency,2025-04-22,Screened,2.0,,,,6000
+C02038,Sales,Job portal,2025-09-14,Applied,,,,,400
+C02039,R&D,Employee referral,2025-08-15,Hired,9.0,14.0,44.0,Yes,1500
+C02040,Sales,Job portal,2025-09-21,Applied,,,,,400
+C02041,Finance,LinkedIn,2025-03-16,Applied,,,,,900
+C02042,Sales,LinkedIn,2025-08-24,Screened,6.0,,,,900
+C02043,Sales,LinkedIn,2025-02-26,Applied,,,,,900
+C02044,R&D,LinkedIn,2025-06-09,Applied,,,,,900
+C02045,IT,Employee referral,2025-03-05,Applied,,,,,1500
+C02046,Sales,Employee referral,2025-11-07,Applied,,,,,1500
+C02047,HR,LinkedIn,2025-01-18,Screened,4.0,,,,900
+C02048,Finance,LinkedIn,2025-09-26,Screened,5.0,,,,900
+C02049,Operations,Job portal,2025-07-23,Applied,,,,,400
+C02050,Operations,LinkedIn,2025-07-24,Applied,,,,,900
+C02051,IT,Employee referral,2025-02-01,Hired,6.0,23.0,28.0,Yes,1500
+C02052,Operations,Employee referral,2025-11-15,Applied,,,,,1500
+C02053,Operations,LinkedIn,2025-05-04,Applied,,,,,900
+C02054,R&D,Job portal,2025-09-14,Applied,,,,,400
+C02055,HR,Campus,2025-07-14,Interviewed,9.0,14.0,,,700
+C02056,IT,LinkedIn,2025-09-10,Hired,6.0,23.0,48.0,Yes,900
+C02057,Operations,LinkedIn,2025-03-09,Applied,,,,,900
+C02058,R&D,Company website,2025-08-07,Interviewed,4.0,9.0,,,200
+C02059,Sales,LinkedIn,2025-12-15,Applied,,,,,900
+C02060,Sales,Job portal,2025-06-14,Applied,,,,,400
+C02061,Sales,Company website,2025-04-13,Applied,,,,,200
+C02062,Operations,LinkedIn,2025-03-22,Applied,,,,,900
+C02063,Sales,Job portal,2025-10-20,Applied,,,,,400
+C02064,Sales,Campus,2025-01-26,Hired,3.0,33.0,43.0,Yes,700
+C02065,IT,LinkedIn,2025-08-30,Applied,,,,,900
+C02066,IT,LinkedIn,2025-05-25,Hired,10.0,35.0,46.0,Yes,900
+C02067,Operations,Employee referral,2025-12-11,Hired,10.0,15.0,30.0,Yes,1500
+C02068,Sales,Job portal,2025-07-24,Applied,,,,,400
+C02069,Finance,Job portal,2025-03-29,Applied,,,,,400
+C02070,IT,Job portal,2025-08-24,Applied,,,,,400
+C02071,IT,LinkedIn,2025-01-25,Applied,,,,,900
+C02072,R&D,Job portal,2025-09-16,Applied,,,,,400
+C02073,Operations,LinkedIn,2025-08-18,Interviewed,4.0,27.0,,,900
+C02074,IT,Job portal,2025-06-14,Applied,,,,,400
+C02075,Sales,Company website,2025-04-11,Applied,,,,,200
+C02076,Operations,Employee referral,2025-06-02,Hired,4.0,13.0,32.0,Yes,1500
+C02077,Sales,Campus,2025-05-03,Screened,6.0,,,,700
+C02078,Sales,Recruitment agency,2025-04-15,Hired,7.0,13.0,21.0,Yes,66000
+C02079,R&D,Job portal,2025-04-01,Applied,,,,,400
+C02080,Operations,Job portal,2025-04-10,Applied,,,,,400
+C02081,IT,Company website,2025-09-30,Applied,,,,,200
+C02082,Sales,Campus,2025-10-29,Applied,,,,,700
+C02083,Sales,Job portal,2025-04-10,Screened,3.0,,,,400
+C02084,Sales,Recruitment agency,2025-05-30,Hired,9.0,12.0,30.0,Yes,66000
+C02085,IT,Recruitment agency,2025-03-14,Applied,,,,,6000
+C02086,IT,Employee referral,2025-02-21,Screened,4.0,,,,1500
+C02087,IT,Job portal,2025-08-01,Interviewed,10.0,22.0,,,400
+C02088,HR,Employee referral,2025-02-21,Applied,,,,,1500
+C02089,Finance,LinkedIn,2025-06-07,Applied,,,,,900
+C02090,Operations,LinkedIn,2025-09-25,Applied,,,,,900
+C02091,IT,Campus,2025-02-05,Applied,,,,,700
+C02092,Sales,LinkedIn,2025-09-13,Applied,,,,,900
+C02093,IT,LinkedIn,2025-02-22,Applied,,,,,900
+C02094,IT,Campus,2025-07-31,Applied,,,,,700
+C02095,Finance,Company website,2025-10-20,Applied,,,,,200
+C02096,Sales,LinkedIn,2025-01-25,Screened,7.0,,,,900
+C02097,IT,Job portal,2025-06-17,Interviewed,5.0,18.0,,,400
+C02098,Sales,Job portal,2025-07-05,Applied,,,,,400
+C02099,IT,Recruitment agency,2025-04-10,Applied,,,,,6000
+C02100,Sales,Recruitment agency,2025-06-25,Screened,5.0,,,,6000
+C02101,IT,Employee referral,2025-06-01,Screened,9.0,,,,1500
+C02102,IT,Recruitment agency,2025-06-06,Applied,,,,,6000
+C02103,Operations,Company website,2025-01-15,Interviewed,1.0,10.0,,,200
+C02104,R&D,Campus,2025-04-12,Applied,,,,,700
+C02105,HR,Company website,2025-01-19,Applied,,,,,200
+C02106,Operations,Employee referral,2025-12-16,Hired,2.0,10.0,27.0,Yes,1500
+C02107,R&D,Job portal,2025-07-20,Applied,,,,,400
+C02108,Sales,Company website,2025-02-21,Screened,6.0,,,,200
+C02109,Sales,LinkedIn,2025-12-04,Screened,4.0,,,,900
+C02110,R&D,Employee referral,2025-09-17,Applied,,,,,1500
+C02111,R&D,Recruitment agency,2025-08-06,Hired,4.0,12.0,31.0,Yes,66000
+C02112,Finance,Job portal,2025-03-07,Applied,,,,,400
+C02113,IT,LinkedIn,2025-03-20,Applied,,,,,900
+C02114,IT,LinkedIn,2025-04-15,Applied,,,,,900
+C02115,Sales,LinkedIn,2025-12-24,Screened,2.0,,,,900
+C02116,Sales,LinkedIn,2025-04-27,Applied,,,,,900
+C02117,Sales,LinkedIn,2025-06-29,Applied,,,,,900
+C02118,Finance,Campus,2025-03-08,Applied,,,,,700
+C02119,Sales,Job portal,2025-02-13,Applied,,,,,400
+C02120,IT,Company website,2025-12-29,Applied,,,,,200
+C02121,Sales,Company website,2025-07-14,Applied,,,,,200
+C02122,Operations,Campus,2025-06-15,Applied,,,,,700
+C02123,Sales,Job portal,2025-02-25,Applied,,,,,400
+C02124,IT,Company website,2025-09-23,Applied,,,,,200
+C02125,IT,LinkedIn,2025-09-21,Hired,3.0,9.0,21.0,Yes,900
+C02126,Sales,Job portal,2025-08-28,Offered,12.0,25.0,32.0,No,400
+C02127,IT,Job portal,2025-08-13,Screened,3.0,,,,400
+C02128,Operations,Company website,2025-04-29,Applied,,,,,200
+C02129,Operations,Recruitment agency,2025-01-22,Applied,,,,,6000
+C02130,IT,Employee referral,2025-12-04,Applied,,,,,1500
+C02131,R&D,LinkedIn,2025-10-06,Applied,,,,,900
+C02132,IT,Campus,2025-10-15,Hired,5.0,16.0,37.0,Yes,700
+C02133,R&D,LinkedIn,2025-12-30,Applied,,,,,900
+C02134,Finance,Campus,2025-02-02,Interviewed,2.0,5.0,,,700
+C02135,IT,Campus,2025-08-04,Screened,6.0,,,,700
+C02136,Sales,Company website,2025-10-11,Applied,,,,,200
+C02137,Finance,Campus,2025-07-13,Hired,2.0,10.0,29.0,Yes,700
+C02138,Operations,Job portal,2025-11-11,Applied,,,,,400
+C02139,IT,Campus,2025-06-21,Applied,,,,,700
+C02140,R&D,Employee referral,2025-12-07,Screened,3.0,,,,1500
+C02141,R&D,Job portal,2025-12-24,Applied,,,,,400
+C02142,Finance,Company website,2025-07-25,Applied,,,,,200
+C02143,Sales,LinkedIn,2025-11-09,Applied,,,,,900
+C02144,IT,Job portal,2025-03-06,Screened,9.0,,,,400
+C02145,R&D,Job portal,2025-10-20,Applied,,,,,400
+C02146,HR,Job portal,2025-04-10,Applied,,,,,400
+C02147,IT,Job portal,2025-01-18,Applied,,,,,400
+C02148,Sales,Recruitment agency,2025-08-21,Applied,,,,,6000
+C02149,IT,Job portal,2025-03-04,Applied,,,,,400
+C02150,Sales,Job portal,2025-09-06,Applied,,,,,400
+C02151,Operations,Employee referral,2025-12-26,Screened,6.0,,,,1500
+C02152,Sales,Company website,2025-11-04,Screened,5.0,,,,200
+C02153,IT,Recruitment agency,2025-06-25,Screened,4.0,,,,6000
+C02154,IT,Job portal,2025-08-24,Applied,,,,,400
+C02155,IT,LinkedIn,2025-08-31,Applied,,,,,900
+C02156,Operations,LinkedIn,2025-06-20,Screened,8.0,,,,900
+C02157,Sales,Job portal,2025-03-31,Applied,,,,,400
+C02158,Sales,Company website,2025-04-02,Applied,,,,,200
+C02159,IT,Company website,2025-12-30,Applied,,,,,200
+C02160,IT,Job portal,2025-07-15,Applied,,,,,400
+C02161,Operations,LinkedIn,2025-08-24,Applied,,,,,900
+C02162,Sales,Employee referral,2025-10-10,Applied,,,,,1500
+C02163,Sales,Job portal,2025-11-06,Applied,,,,,400
+C02164,Operations,LinkedIn,2025-10-03,Hired,3.0,7.0,10.0,Yes,900
+C02165,IT,Job portal,2025-01-24,Applied,,,,,400
+C02166,Finance,Job portal,2025-11-06,Screened,6.0,,,,400
+C02167,Operations,Job portal,2025-05-13,Applied,,,,,400
+C02168,R&D,LinkedIn,2025-04-05,Applied,,,,,900
+C02169,R&D,Job portal,2025-03-27,Applied,,,,,400
+C02170,HR,Campus,2025-10-20,Screened,5.0,,,,700
+C02171,Sales,Recruitment agency,2025-11-08,Screened,7.0,,,,6000
+C02172,Sales,LinkedIn,2025-10-05,Screened,2.0,,,,900
+C02173,R&D,LinkedIn,2025-05-22,Applied,,,,,900
+C02174,IT,LinkedIn,2025-11-11,Applied,,,,,900
+C02175,Sales,Company website,2025-07-31,Applied,,,,,200
+C02176,Sales,Employee referral,2025-07-19,Hired,8.0,15.0,53.0,Yes,1500
+C02177,HR,Job portal,2025-08-27,Applied,,,,,400
+C02178,IT,LinkedIn,2025-05-21,Applied,,,,,900
+C02179,Sales,Campus,2025-02-08,Screened,7.0,,,,700
+C02180,Sales,Job portal,2025-11-06,Applied,,,,,400
+C02181,Sales,LinkedIn,2025-03-05,Screened,3.0,,,,900
+C02182,IT,Campus,2025-12-03,Screened,7.0,,,,700
+C02183,Operations,LinkedIn,2025-03-10,Applied,,,,,900
+C02184,Operations,Campus,2025-04-28,Screened,8.0,,,,700
+C02185,Sales,LinkedIn,2025-05-20,Screened,2.0,,,,900
+C02186,Operations,Employee referral,2025-12-15,Screened,3.0,,,,1500
+C02187,IT,Employee referral,2025-05-22,Interviewed,7.0,16.0,,,1500
+C02188,HR,Job portal,2025-04-26,Applied,,,,,400
+C02189,Sales,Job portal,2025-12-13,Applied,,,,,400
+C02190,Sales,Campus,2025-10-31,Applied,,,,,700
+C02191,R&D,Job portal,2025-12-19,Applied,,,,,400
+C02192,Sales,Company website,2025-12-03,Screened,5.0,,,,200
+C02193,Operations,Campus,2025-12-12,Applied,,,,,700
+C02194,Sales,Campus,2025-06-16,Hired,7.0,16.0,24.0,Yes,700
+C02195,Sales,Company website,2025-06-29,Applied,,,,,200
+C02196,Sales,Company website,2025-09-27,Applied,,,,,200
+C02197,Sales,Campus,2025-10-18,Applied,,,,,700
+C02198,Finance,Job portal,2025-12-04,Interviewed,4.0,9.0,,,400
+C02199,R&D,LinkedIn,2025-03-09,Interviewed,6.0,15.0,,,900
+C02200,Finance,Recruitment agency,2025-07-31,Screened,2.0,,,,6000
+C02201,Sales,Recruitment agency,2025-07-09,Applied,,,,,6000
+C02202,Sales,Campus,2025-01-15,Hired,6.0,10.0,17.0,Yes,700
+C02203,IT,LinkedIn,2025-11-20,Screened,2.0,,,,900
+C02204,Sales,LinkedIn,2025-06-29,Applied,,,,,900
+C02205,Operations,LinkedIn,2025-07-21,Applied,,,,,900
+C02206,Finance,Job portal,2025-11-28,Applied,,,,,400
+C02207,IT,Job portal,2025-10-14,Interviewed,13.0,17.0,,,400
+C02208,Operations,LinkedIn,2025-09-18,Screened,2.0,,,,900
+C02209,R&D,Campus,2025-06-29,Applied,,,,,700
+C02210,Operations,Employee referral,2025-06-28,Interviewed,7.0,16.0,,,1500
+C02211,Operations,Company website,2025-12-31,Applied,,,,,200
+C02212,Sales,LinkedIn,2025-11-27,Applied,,,,,900
+C02213,IT,Job portal,2025-09-29,Applied,,,,,400
+C02214,Sales,Campus,2025-10-12,Hired,7.0,10.0,32.0,Yes,700
+C02215,HR,LinkedIn,2025-03-02,Interviewed,4.0,12.0,,,900
+C02216,IT,LinkedIn,2025-09-11,Hired,3.0,9.0,17.0,Yes,900
+C02217,IT,Campus,2025-06-01,Applied,,,,,700
+C02218,Finance,Job portal,2025-08-04,Applied,,,,,400
+C02219,HR,Job portal,2025-02-28,Screened,4.0,,,,400
+C02220,Operations,LinkedIn,2025-08-26,Applied,,,,,900
+C02221,Operations,LinkedIn,2025-12-11,Applied,,,,,900
+C02222,Finance,Job portal,2025-11-11,Screened,6.0,,,,400
+C02223,Operations,Company website,2025-02-10,Applied,,,,,200
+C02224,IT,LinkedIn,2025-04-16,Screened,4.0,,,,900
+C02225,Operations,Company website,2025-07-12,Screened,2.0,,,,200
+C02226,Sales,LinkedIn,2025-10-30,Applied,,,,,900
+C02227,Sales,LinkedIn,2025-06-16,Screened,11.0,,,,900
+C02228,HR,Recruitment agency,2025-09-29,Applied,,,,,6000
+C02229,R&D,Job portal,2025-07-07,Applied,,,,,400
+C02230,R&D,Employee referral,2025-07-20,Screened,2.0,,,,1500
+C02231,R&D,LinkedIn,2025-10-30,Screened,4.0,,,,900
+C02232,Sales,LinkedIn,2025-08-09,Applied,,,,,900
+C02233,Operations,Job portal,2025-08-14,Applied,,,,,400
+C02234,HR,Campus,2025-03-11,Applied,,,,,700
+C02235,Sales,Job portal,2025-09-25,Applied,,,,,400
+C02236,Operations,Recruitment agency,2025-12-24,Applied,,,,,6000
+C02237,Finance,Company website,2025-09-06,Applied,,,,,200
+C02238,IT,LinkedIn,2025-07-23,Screened,4.0,,,,900
+C02239,Sales,Job portal,2025-02-22,Screened,2.0,,,,400
+C02240,Sales,Job portal,2025-12-07,Screened,5.0,,,,400
+C02241,Sales,Company website,2025-09-16,Applied,,,,,200
+C02242,Sales,LinkedIn,2025-09-23,Applied,,,,,900
+C02243,Sales,Job portal,2025-09-23,Applied,,,,,400
+C02244,Operations,LinkedIn,2025-05-03,Applied,,,,,900
+C02245,Operations,Job portal,2025-05-08,Applied,,,,,400
+C02246,Operations,Company website,2025-03-16,Screened,3.0,,,,200
+C02247,Finance,LinkedIn,2025-07-31,Interviewed,15.0,21.0,,,900
+C02248,Sales,Job portal,2025-03-11,Applied,,,,,400
+C02249,Sales,Recruitment agency,2025-05-10,Interviewed,7.0,13.0,,,6000
+C02250,IT,LinkedIn,2025-06-15,Applied,,,,,900
+C02251,Sales,Job portal,2025-10-19,Screened,4.0,,,,400
+C02252,Sales,Campus,2025-07-21,Screened,6.0,,,,700
+C02253,Operations,Campus,2025-04-06,Applied,,,,,700
+C02254,Sales,LinkedIn,2025-03-26,Hired,8.0,16.0,23.0,Yes,900
+C02255,IT,Employee referral,2025-01-10,Applied,,,,,1500
+C02256,Finance,Job portal,2025-03-20,Applied,,,,,400
+C02257,Sales,LinkedIn,2025-10-12,Screened,2.0,,,,900
+C02258,IT,Job portal,2025-12-25,Applied,,,,,400
+C02259,HR,Job portal,2025-11-12,Applied,,,,,400
+C02260,Sales,Company website,2025-06-01,Applied,,,,,200
+C02261,Finance,Employee referral,2025-08-03,Interviewed,9.0,24.0,,,1500
+C02262,Sales,LinkedIn,2025-06-26,Applied,,,,,900
+C02263,Finance,Job portal,2025-08-12,Hired,1.0,24.0,32.0,Yes,400
+C02264,IT,Company website,2025-11-05,Screened,5.0,,,,200
+C02265,Operations,Employee referral,2025-10-19,Applied,,,,,1500
+C02266,Sales,LinkedIn,2025-09-16,Applied,,,,,900
+C02267,Sales,Job portal,2025-02-08,Applied,,,,,400
+C02268,Sales,Job portal,2025-02-12,Applied,,,,,400
+C02269,Sales,Job portal,2025-10-28,Applied,,,,,400
+C02270,IT,Employee referral,2025-07-14,Interviewed,2.0,9.0,,,1500
+C02271,Sales,Campus,2025-06-01,Applied,,,,,700
+C02272,IT,LinkedIn,2025-03-05,Screened,4.0,,,,900
+C02273,Operations,LinkedIn,2025-04-28,Screened,9.0,,,,900
+C02274,IT,Job portal,2025-08-04,Interviewed,11.0,16.0,,,400
+C02275,Finance,Company website,2025-09-05,Applied,,,,,200
+C02276,IT,LinkedIn,2025-06-24,Applied,,,,,900
+C02277,R&D,LinkedIn,2025-03-19,Screened,2.0,,,,900
+C02278,R&D,LinkedIn,2025-07-16,Hired,5.0,12.0,16.0,Yes,900
+C02279,Sales,Company website,2025-11-15,Screened,16.0,,,,200
+C02280,Sales,Campus,2025-05-14,Applied,,,,,700
+C02281,R&D,Campus,2025-09-19,Interviewed,2.0,12.0,,,700
+C02282,Sales,Employee referral,2025-02-03,Screened,3.0,,,,1500
+C02283,Operations,LinkedIn,2025-07-29,Screened,5.0,,,,900
+C02284,Sales,Employee referral,2025-03-02,Offered,2.0,12.0,19.0,No,1500
+C02285,Operations,LinkedIn,2025-04-02,Screened,3.0,,,,900
+C02286,HR,Company website,2025-04-06,Interviewed,3.0,8.0,,,200
+C02287,R&D,Job portal,2025-10-25,Applied,,,,,400
+C02288,Sales,Recruitment agency,2025-04-17,Interviewed,6.0,19.0,,,6000
+C02289,IT,LinkedIn,2025-05-11,Screened,1.0,,,,900
+C02290,HR,Job portal,2025-09-28,Applied,,,,,400
+C02291,Sales,Company website,2025-09-21,Applied,,,,,200
+C02292,R&D,Recruitment agency,2025-11-04,Applied,,,,,6000
+C02293,IT,Job portal,2025-08-14,Applied,,,,,400
+C02294,Sales,Company website,2025-11-03,Applied,,,,,200
+C02295,Finance,Job portal,2025-12-05,Screened,5.0,,,,400
+C02296,Operations,LinkedIn,2025-08-09,Applied,,,,,900
+C02297,IT,LinkedIn,2025-07-31,Applied,,,,,900
+C02298,IT,LinkedIn,2025-06-04,Applied,,,,,900
+C02299,R&D,LinkedIn,2025-08-21,Screened,3.0,,,,900
+C02300,HR,LinkedIn,2025-09-14,Applied,,,,,900
+C02301,Sales,Job portal,2025-12-09,Applied,,,,,400
+C02302,IT,Company website,2025-06-30,Screened,3.0,,,,200
+C02303,IT,Campus,2025-01-05,Applied,,,,,700
+C02304,IT,Job portal,2025-07-08,Applied,,,,,400
+C02305,HR,Job portal,2025-02-19,Screened,8.0,,,,400
+C02306,IT,Employee referral,2025-09-09,Screened,10.0,,,,1500
+C02307,HR,LinkedIn,2025-02-12,Screened,1.0,,,,900
+C02308,Operations,Employee referral,2025-05-09,Screened,8.0,,,,1500
+C02309,HR,Recruitment agency,2025-04-01,Screened,6.0,,,,6000
+C02310,Operations,Job portal,2025-04-01,Screened,7.0,,,,400
+C02311,Operations,LinkedIn,2025-07-09,Applied,,,,,900
+C02312,HR,Company website,2025-06-16,Screened,5.0,,,,200
+C02313,HR,LinkedIn,2025-06-21,Hired,7.0,22.0,30.0,Yes,900
+C02314,HR,Employee referral,2025-07-31,Applied,,,,,1500
+C02315,IT,Recruitment agency,2025-08-01,Screened,2.0,,,,6000
+C02316,IT,LinkedIn,2025-07-20,Applied,,,,,900
+C02317,Operations,Job portal,2025-12-21,Screened,10.0,,,,400
+C02318,Sales,Company website,2025-05-11,Screened,5.0,,,,200
+C02319,Sales,Company website,2025-10-02,Applied,,,,,200
+C02320,R&D,Campus,2025-01-17,Screened,3.0,,,,700
+C02321,Sales,Job portal,2025-08-14,Applied,,,,,400
+C02322,Operations,Company website,2025-10-04,Applied,,,,,200
+C02323,Sales,LinkedIn,2025-09-15,Screened,3.0,,,,900
+C02324,Operations,Job portal,2025-05-17,Applied,,,,,400
+C02325,IT,Job portal,2025-12-16,Screened,6.0,,,,400
+C02326,R&D,Job portal,2025-10-17,Applied,,,,,400
+C02327,IT,Company website,2025-05-31,Applied,,,,,200
+C02328,Sales,Recruitment agency,2025-07-27,Screened,3.0,,,,6000
+C02329,R&D,Recruitment agency,2025-01-29,Interviewed,5.0,8.0,,,6000
+C02330,R&D,Recruitment agency,2025-06-08,Applied,,,,,6000
+C02331,Operations,Employee referral,2025-10-08,Interviewed,8.0,14.0,,,1500
+C02332,R&D,Job portal,2025-08-12,Applied,,,,,400
+C02333,HR,Campus,2025-06-25,Applied,,,,,700
+C02334,HR,Campus,2025-02-24,Screened,2.0,,,,700
+C02335,IT,Job portal,2025-06-21,Applied,,,,,400
+C02336,Operations,Job portal,2025-07-11,Screened,5.0,,,,400
+C02337,R&D,Campus,2025-03-05,Applied,,,,,700
+C02338,Sales,Job portal,2025-07-24,Screened,5.0,,,,400
+C02339,Operations,LinkedIn,2025-06-29,Screened,7.0,,,,900
+C02340,R&D,Campus,2025-06-11,Applied,,,,,700
+C02341,Sales,LinkedIn,2025-08-12,Screened,5.0,,,,900
+C02342,Sales,Job portal,2025-11-23,Applied,,,,,400
+C02343,Finance,Campus,2025-03-01,Applied,,,,,700
+C02344,IT,Employee referral,2025-08-31,Screened,2.0,,,,1500
+C02345,R&D,Job portal,2025-08-15,Applied,,,,,400
+C02346,Operations,Company website,2025-02-12,Applied,,,,,200
+C02347,Finance,LinkedIn,2025-05-29,Hired,10.0,23.0,30.0,Yes,900
+C02348,R&D,Job portal,2025-10-30,Applied,,,,,400
+C02349,R&D,Campus,2025-06-28,Applied,,,,,700
+C02350,IT,Company website,2025-04-04,Applied,,,,,200
+C02351,IT,Job portal,2025-07-10,Applied,,,,,400
+C02352,IT,Job portal,2025-02-08,Applied,,,,,400
+C02353,R&D,Company website,2025-10-29,Applied,,,,,200
+C02354,IT,Company website,2025-09-09,Screened,3.0,,,,200
+C02355,Sales,Job portal,2025-03-04,Applied,,,,,400
+C02356,Operations,Job portal,2025-02-21,Screened,7.0,,,,400
+C02357,R&D,Job portal,2025-08-30,Applied,,,,,400
+C02358,HR,LinkedIn,2025-05-02,Screened,8.0,,,,900
+C02359,R&D,Company website,2025-05-16,Applied,,,,,200
+C02360,Finance,Job portal,2025-11-01,Screened,10.0,,,,400
+C02361,Finance,Company website,2025-02-19,Screened,15.0,,,,200
+C02362,Finance,LinkedIn,2025-09-13,Screened,5.0,,,,900
+C02363,IT,LinkedIn,2025-09-19,Applied,,,,,900
+C02364,Sales,Job portal,2025-11-09,Applied,,,,,400
+C02365,IT,Recruitment agency,2025-03-28,Applied,,,,,6000
+C02366,IT,Employee referral,2025-11-27,Applied,,,,,1500
+C02367,Operations,Recruitment agency,2025-02-12,Applied,,,,,6000
+C02368,IT,Job portal,2025-10-07,Offered,2.0,8.0,22.0,No,400
+C02369,R&D,Job portal,2025-02-24,Applied,,,,,400
+C02370,Operations,LinkedIn,2025-10-25,Interviewed,10.0,18.0,,,900
+C02371,R&D,Campus,2025-02-25,Hired,6.0,12.0,23.0,Yes,700
+C02372,Sales,Campus,2025-12-09,Interviewed,2.0,9.0,,,700
+C02373,Sales,LinkedIn,2025-07-27,Screened,4.0,,,,900
+C02374,Sales,Job portal,2025-09-12,Applied,,,,,400
+C02375,Sales,Campus,2025-10-10,Hired,4.0,13.0,27.0,Yes,700
+C02376,Sales,Employee referral,2025-08-26,Screened,8.0,,,,1500
+C02377,Finance,Recruitment agency,2025-03-01,Screened,9.0,,,,6000
+C02378,IT,LinkedIn,2025-01-21,Offered,2.0,36.0,60.0,No,900
+C02379,IT,LinkedIn,2025-02-24,Applied,,,,,900
+C02380,IT,Company website,2025-09-01,Interviewed,4.0,23.0,,,200
+C02381,Sales,Job portal,2025-03-01,Screened,2.0,,,,400
+C02382,HR,LinkedIn,2025-03-29,Applied,,,,,900
+C02383,Operations,Company website,2025-03-30,Screened,6.0,,,,200
+C02384,Operations,Company website,2025-06-02,Interviewed,9.0,20.0,,,200
+C02385,Sales,Job portal,2025-05-30,Applied,,,,,400
+C02386,Operations,Company website,2025-02-14,Applied,,,,,200
+C02387,Operations,Job portal,2025-06-25,Applied,,,,,400
+C02388,Sales,Company website,2025-09-19,Applied,,,,,200
+C02389,Sales,Campus,2025-07-17,Screened,6.0,,,,700
+C02390,IT,LinkedIn,2025-09-08,Applied,,,,,900
+C02391,R&D,Recruitment agency,2025-04-13,Applied,,,,,6000
+C02392,IT,Recruitment agency,2025-04-03,Applied,,,,,6000
+C02393,IT,Employee referral,2025-11-23,Screened,5.0,,,,1500
+C02394,R&D,Employee referral,2025-03-24,Interviewed,4.0,13.0,,,1500
+C02395,Operations,LinkedIn,2025-03-07,Interviewed,18.0,19.0,,,900
+C02396,IT,Job portal,2025-11-28,Applied,,,,,400
+C02397,R&D,Job portal,2025-07-13,Screened,5.0,,,,400
+C02398,IT,Company website,2025-08-07,Applied,,,,,200
+C02399,R&D,LinkedIn,2025-05-12,Applied,,,,,900
+C02400,IT,Job portal,2025-09-30,Applied,,,,,400
+C02401,Operations,Job portal,2025-04-07,Screened,7.0,,,,400
+C02402,Operations,LinkedIn,2025-12-13,Screened,4.0,,,,900
+C02403,Finance,LinkedIn,2025-01-03,Applied,,,,,900
+C02404,Sales,Recruitment agency,2025-07-01,Applied,,,,,6000
+C02405,Sales,Job portal,2025-03-06,Applied,,,,,400
+C02406,Sales,Recruitment agency,2025-06-07,Interviewed,5.0,10.0,,,6000
+C02407,Sales,LinkedIn,2025-12-20,Applied,,,,,900
+C02408,Sales,Job portal,2025-06-03,Applied,,,,,400
+C02409,Sales,LinkedIn,2025-01-15,Applied,,,,,900
+C02410,Sales,Employee referral,2025-03-22,Applied,,,,,1500
+C02411,Operations,Company website,2025-04-05,Hired,3.0,11.0,26.0,Yes,200
+C02412,Sales,Employee referral,2025-01-03,Interviewed,5.0,12.0,,,1500
+C02413,R&D,Company website,2025-12-18,Applied,,,,,200
+C02414,IT,LinkedIn,2025-01-01,Screened,8.0,,,,900
+C02415,IT,Employee referral,2025-11-18,Hired,9.0,14.0,32.0,Yes,1500
+C02416,Sales,Job portal,2025-06-16,Screened,12.0,,,,400
+C02417,Finance,LinkedIn,2025-11-09,Applied,,,,,900
+C02418,Sales,LinkedIn,2025-12-22,Applied,,,,,900
+C02419,Operations,Company website,2025-12-30,Applied,,,,,200
+C02420,Sales,Campus,2025-05-18,Applied,,,,,700
+C02421,HR,Job portal,2025-03-30,Applied,,,,,400
+C02422,Sales,Job portal,2025-04-13,Applied,,,,,400
+C02423,Finance,LinkedIn,2025-04-23,Applied,,,,,900
+C02424,Sales,Job portal,2025-06-25,Screened,5.0,,,,400
+C02425,IT,Job portal,2025-07-25,Applied,,,,,400
+C02426,R&D,Job portal,2025-05-21,Applied,,,,,400
+C02427,Sales,Job portal,2025-03-09,Applied,,,,,400
+C02428,Sales,Job portal,2025-11-23,Offered,14.0,27.0,37.0,No,400
+C02429,Operations,Recruitment agency,2025-07-30,Interviewed,2.0,11.0,,,6000
+C02430,Operations,Employee referral,2025-06-02,Interviewed,1.0,7.0,,,1500
+C02431,IT,Campus,2025-11-15,Screened,5.0,,,,700
+C02432,IT,Campus,2025-07-08,Applied,,,,,700
+C02433,Operations,Job portal,2025-11-07,Applied,,,,,400
+C02434,R&D,Campus,2025-09-19,Screened,5.0,,,,700
+C02435,R&D,LinkedIn,2025-01-19,Applied,,,,,900
+C02436,R&D,LinkedIn,2025-04-13,Applied,,,,,900
+C02437,R&D,Employee referral,2025-09-30,Screened,3.0,,,,1500
+C02438,Sales,Job portal,2025-12-12,Applied,,,,,400
+C02439,Sales,Job portal,2025-02-11,Applied,,,,,400
+C02440,HR,LinkedIn,2025-12-04,Applied,,,,,900
+C02441,Operations,Job portal,2025-06-22,Interviewed,7.0,11.0,,,400
+C02442,IT,Recruitment agency,2025-12-12,Screened,4.0,,,,6000
+C02443,Finance,Employee referral,2025-08-19,Applied,,,,,1500
+C02444,Operations,LinkedIn,2025-04-02,Applied,,,,,900
+C02445,R&D,Campus,2025-01-13,Applied,,,,,700
+C02446,HR,LinkedIn,2025-01-03,Applied,,,,,900
+C02447,R&D,LinkedIn,2025-07-24,Applied,,,,,900
+C02448,Sales,Recruitment agency,2025-09-13,Interviewed,5.0,9.0,,,6000
+C02449,Sales,LinkedIn,2025-03-19,Screened,2.0,,,,900
+C02450,Sales,LinkedIn,2025-01-21,Screened,2.0,,,,900
+C02451,IT,LinkedIn,2025-06-16,Applied,,,,,900
+C02452,R&D,Job portal,2025-01-21,Applied,,,,,400
+C02453,IT,Job portal,2025-01-06,Screened,6.0,,,,400
+C02454,IT,Job portal,2025-09-04,Applied,,,,,400
+C02455,Sales,Company website,2025-07-18,Applied,,,,,200
+C02456,Sales,Job portal,2025-07-27,Interviewed,11.0,16.0,,,400
+C02457,IT,Company website,2025-07-31,Applied,,,,,200
+C02458,Sales,Job portal,2025-08-25,Screened,10.0,,,,400
+C02459,R&D,Company website,2025-10-15,Screened,3.0,,,,200
+C02460,R&D,Job portal,2025-06-02,Applied,,,,,400
+C02461,IT,Campus,2025-06-27,Hired,15.0,33.0,39.0,Yes,700
+C02462,Sales,Employee referral,2025-11-09,Hired,4.0,13.0,16.0,Yes,1500
+C02463,Sales,Job portal,2025-03-28,Applied,,,,,400
+C02464,Sales,Company website,2025-09-16,Applied,,,,,200
+C02465,R&D,Company website,2025-07-20,Applied,,,,,200
+C02466,R&D,Job portal,2025-02-06,Applied,,,,,400
+C02467,R&D,Employee referral,2025-12-11,Applied,,,,,1500
+C02468,Sales,LinkedIn,2025-09-23,Interviewed,6.0,11.0,,,900
+C02469,IT,LinkedIn,2025-01-18,Applied,,,,,900
+C02470,IT,Campus,2025-09-19,Screened,2.0,,,,700
+C02471,Sales,LinkedIn,2025-09-26,Applied,,,,,900
+C02472,Sales,Campus,2025-04-24,Offered,8.0,16.0,36.0,No,700
+C02473,IT,LinkedIn,2025-06-08,Screened,3.0,,,,900
+C02474,R&D,Recruitment agency,2025-03-03,Hired,1.0,4.0,18.0,Yes,66000
+C02475,IT,Recruitment agency,2025-04-14,Screened,6.0,,,,6000
+C02476,Operations,Job portal,2025-04-25,Applied,,,,,400
+C02477,Sales,Employee referral,2025-05-10,Screened,4.0,,,,1500
+C02478,Operations,LinkedIn,2025-12-20,Applied,,,,,900
+C02479,Sales,LinkedIn,2025-12-22,Interviewed,4.0,11.0,,,900
+C02480,IT,LinkedIn,2025-10-22,Interviewed,2.0,6.0,,,900
+C02481,Operations,LinkedIn,2025-05-29,Applied,,,,,900
+C02482,R&D,LinkedIn,2025-11-08,Screened,2.0,,,,900
+C02483,Sales,Job portal,2025-09-25,Screened,3.0,,,,400
+C02484,IT,LinkedIn,2025-11-22,Applied,,,,,900
+C02485,IT,LinkedIn,2025-02-06,Applied,,,,,900
+C02486,IT,Job portal,2025-04-21,Applied,,,,,400
+C02487,Sales,Job portal,2025-05-20,Applied,,,,,400
+C02488,Sales,Employee referral,2025-10-10,Applied,,,,,1500
+C02489,HR,Job portal,2025-01-24,Applied,,,,,400
+C02490,Sales,LinkedIn,2025-10-15,Screened,2.0,,,,900
+C02491,R&D,LinkedIn,2025-08-08,Interviewed,8.0,13.0,,,900
+C02492,HR,LinkedIn,2025-10-17,Applied,,,,,900
+C02493,Sales,Campus,2025-07-09,Hired,8.0,11.0,24.0,Yes,700
+C02494,R&D,Job portal,2025-06-15,Screened,4.0,,,,400
+C02495,IT,Job portal,2025-09-26,Applied,,,,,400
+C02496,Sales,LinkedIn,2025-02-21,Screened,3.0,,,,900
+C02497,Operations,Job portal,2025-08-31,Interviewed,8.0,13.0,,,400
+C02498,IT,LinkedIn,2025-04-28,Applied,,,,,900
+C02499,R&D,LinkedIn,2025-11-08,Applied,,,,,900
+C02500,HR,Job portal,2025-10-06,Applied,,,,,400
+C02501,IT,Campus,2025-10-15,Applied,,,,,700
+C02502,Sales,Employee referral,2025-11-08,Applied,,,,,1500
+C02503,Operations,Job portal,2025-08-19,Screened,5.0,,,,400
+C02504,R&D,Recruitment agency,2025-04-19,Screened,13.0,,,,6000
+C02505,IT,LinkedIn,2025-03-15,Applied,,,,,900
+C02506,IT,LinkedIn,2025-06-09,Screened,7.0,,,,900
+C02507,Sales,LinkedIn,2025-06-25,Screened,4.0,,,,900
+C02508,R&D,Employee referral,2025-04-04,Applied,,,,,1500
+C02509,R&D,Recruitment agency,2025-07-02,Interviewed,7.0,15.0,,,6000
+C02510,Sales,Campus,2025-01-08,Applied,,,,,700
+C02511,R&D,Company website,2025-01-27,Interviewed,5.0,27.0,,,200
+C02512,IT,Recruitment agency,2025-03-15,Hired,13.0,18.0,25.0,Yes,66000
+C02513,R&D,LinkedIn,2025-07-01,Applied,,,,,900
+C02514,Operations,LinkedIn,2025-09-12,Applied,,,,,900
+C02515,IT,LinkedIn,2025-08-25,Applied,,,,,900
+C02516,Finance,LinkedIn,2025-11-12,Applied,,,,,900
+C02517,IT,LinkedIn,2025-10-03,Hired,17.0,33.0,36.0,Yes,900
+C02518,Finance,Job portal,2025-01-21,Applied,,,,,400
+C02519,IT,Company website,2025-11-07,Applied,,,,,200
+C02520,HR,Job portal,2025-07-08,Applied,,,,,400
+C02521,R&D,Job portal,2025-06-02,Applied,,,,,400
+C02522,IT,Campus,2025-09-15,Applied,,,,,700
+C02523,Operations,Recruitment agency,2025-05-30,Applied,,,,,6000
+C02524,Sales,Job portal,2025-01-10,Screened,4.0,,,,400
+C02525,Operations,Employee referral,2025-08-24,Hired,6.0,12.0,56.0,Yes,1500
+C02526,Operations,Job portal,2025-02-09,Applied,,,,,400
+C02527,Operations,LinkedIn,2025-09-21,Screened,3.0,,,,900
+C02528,Sales,Recruitment agency,2025-02-09,Applied,,,,,6000
+C02529,IT,Company website,2025-04-18,Applied,,,,,200
+C02530,Sales,LinkedIn,2025-06-06,Applied,,,,,900
+C02531,Operations,LinkedIn,2025-09-02,Applied,,,,,900
+C02532,Sales,LinkedIn,2025-04-13,Interviewed,5.0,15.0,,,900
+C02533,Sales,Recruitment agency,2025-08-15,Screened,3.0,,,,6000
+C02534,HR,Campus,2025-06-19,Hired,4.0,8.0,38.0,Yes,700
+C02535,Operations,Job portal,2025-11-02,Interviewed,6.0,18.0,,,400
+C02536,Operations,Campus,2025-06-09,Hired,7.0,19.0,32.0,Yes,700
+C02537,IT,Company website,2025-05-05,Screened,5.0,,,,200
+C02538,Sales,Recruitment agency,2025-02-23,Applied,,,,,6000
+C02539,Operations,Employee referral,2025-08-22,Screened,3.0,,,,1500
+C02540,HR,LinkedIn,2025-09-06,Screened,2.0,,,,900
+C02541,Sales,Company website,2025-06-25,Interviewed,6.0,15.0,,,200
+C02542,IT,Company website,2025-10-13,Applied,,,,,200
+C02543,IT,Job portal,2025-12-16,Screened,4.0,,,,400
+C02544,Sales,Employee referral,2025-04-30,Screened,3.0,,,,1500
+C02545,Sales,Job portal,2025-12-30,Applied,,,,,400
+C02546,Operations,Job portal,2025-02-19,Interviewed,3.0,13.0,,,400
+C02547,Sales,Job portal,2025-04-05,Applied,,,,,400
+C02548,Operations,Job portal,2025-07-06,Applied,,,,,400
+C02549,Sales,LinkedIn,2025-08-03,Screened,6.0,,,,900
+C02550,IT,LinkedIn,2025-07-28,Interviewed,4.0,8.0,,,900
+C02551,Finance,Company website,2025-09-30,Applied,,,,,200
+C02552,IT,Campus,2025-07-22,Applied,,,,,700
+C02553,IT,Employee referral,2025-09-20,Applied,,,,,1500
+C02554,Sales,Employee referral,2025-12-30,Screened,7.0,,,,1500
+C02555,Operations,Campus,2025-07-02,Interviewed,4.0,11.0,,,700
+C02556,IT,LinkedIn,2025-07-28,Applied,,,,,900
+C02557,IT,Job portal,2025-08-18,Hired,6.0,9.0,13.0,Yes,400
+C02558,Finance,Campus,2025-10-28,Screened,3.0,,,,700
+C02559,Operations,Company website,2025-12-26,Applied,,,,,200
+C02560,R&D,Campus,2025-11-20,Applied,,,,,700
+C02561,R&D,LinkedIn,2025-05-02,Applied,,,,,900
+C02562,R&D,Company website,2025-11-17,Applied,,,,,200
+C02563,Finance,Job portal,2025-07-26,Applied,,,,,400
+C02564,R&D,LinkedIn,2025-08-12,Applied,,,,,900
+C02565,IT,Job portal,2025-01-12,Applied,,,,,400
+C02566,Finance,Company website,2025-10-01,Screened,2.0,,,,200
+C02567,R&D,Employee referral,2025-05-03,Hired,6.0,10.0,17.0,Yes,1500
+C02568,Sales,Company website,2025-09-03,Hired,7.0,16.0,20.0,Yes,200
+C02569,R&D,LinkedIn,2025-12-20,Interviewed,6.0,14.0,,,900
+C02570,IT,Job portal,2025-02-21,Applied,,,,,400
+C02571,IT,Campus,2025-02-06,Applied,,,,,700
+C02572,R&D,Company website,2025-09-07,Applied,,,,,200
+C02573,Operations,LinkedIn,2025-03-30,Applied,,,,,900
+C02574,Sales,Company website,2025-03-29,Offered,11.0,22.0,29.0,No,200
+C02575,IT,Employee referral,2025-11-12,Screened,6.0,,,,1500
+C02576,IT,LinkedIn,2025-01-13,Applied,,,,,900
+C02577,Sales,Job portal,2025-03-02,Screened,11.0,,,,400
+C02578,Sales,Job portal,2025-01-27,Applied,,,,,400
+C02579,HR,Job portal,2025-04-01,Screened,4.0,,,,400
+C02580,HR,Job portal,2025-01-10,Applied,,,,,400
+C02581,R&D,Job portal,2025-08-07,Screened,7.0,,,,400
+C02582,IT,Employee referral,2025-06-13,Interviewed,7.0,11.0,,,1500
+C02583,Operations,Recruitment agency,2025-02-17,Hired,2.0,6.0,10.0,Yes,66000
+C02584,R&D,Employee referral,2025-02-26,Hired,11.0,28.0,40.0,Yes,1500
+C02585,Operations,LinkedIn,2025-11-25,Screened,5.0,,,,900
+C02586,IT,Recruitment agency,2025-02-15,Hired,7.0,19.0,50.0,Yes,66000
+C02587,R&D,Company website,2025-11-27,Screened,1.0,,,,200
+C02588,Finance,Employee referral,2025-04-15,Screened,12.0,,,,1500
+C02589,Operations,Employee referral,2025-12-09,Hired,12.0,18.0,24.0,Yes,1500
+C02590,IT,Job portal,2025-11-25,Applied,,,,,400
+C02591,Sales,Campus,2025-06-26,Screened,7.0,,,,700
+C02592,Sales,Company website,2025-09-27,Screened,9.0,,,,200
+C02593,R&D,Job portal,2025-02-11,Applied,,,,,400
+C02594,Sales,Recruitment agency,2025-05-31,Applied,,,,,6000
+C02595,Operations,Company website,2025-03-29,Applied,,,,,200
+C02596,Finance,LinkedIn,2025-12-21,Screened,7.0,,,,900
+C02597,IT,LinkedIn,2025-07-25,Offered,12.0,14.0,28.0,No,900
+C02598,R&D,Job portal,2025-05-15,Applied,,,,,400
+C02599,Sales,LinkedIn,2025-12-20,Offered,7.0,15.0,23.0,No,900
+C02600,Sales,Employee referral,2025-09-29,Interviewed,4.0,11.0,,,1500
+C02601,Finance,Job portal,2025-05-19,Screened,10.0,,,,400
+C02602,R&D,Campus,2025-05-04,Applied,,,,,700
+C02603,IT,Employee referral,2025-02-20,Screened,3.0,,,,1500
+C02604,Operations,LinkedIn,2025-07-15,Interviewed,4.0,12.0,,,900
+C02605,HR,Company website,2025-05-25,Hired,5.0,11.0,38.0,Yes,200
+C02606,Sales,LinkedIn,2025-06-11,Screened,2.0,,,,900
+C02607,Operations,Company website,2025-03-21,Screened,2.0,,,,200
+C02608,IT,Campus,2025-01-09,Applied,,,,,700
+C02609,IT,Job portal,2025-10-15,Applied,,,,,400
+C02610,Finance,Campus,2025-11-21,Applied,,,,,700
+C02611,Sales,Company website,2025-01-20,Applied,,,,,200
+C02612,Sales,Employee referral,2025-03-03,Applied,,,,,1500
+C02613,R&D,Job portal,2025-03-11,Interviewed,8.0,13.0,,,400
+C02614,Operations,Job portal,2025-11-08,Applied,,,,,400
+C02615,IT,LinkedIn,2025-05-26,Interviewed,5.0,17.0,,,900
+C02616,HR,Job portal,2025-08-17,Applied,,,,,400
+C02617,IT,Recruitment agency,2025-06-06,Applied,,,,,6000
+C02618,Finance,LinkedIn,2025-03-07,Applied,,,,,900
+C02619,Operations,LinkedIn,2025-10-11,Applied,,,,,900
+C02620,Sales,Campus,2025-01-22,Applied,,,,,700
+C02621,Operations,Company website,2025-09-13,Interviewed,11.0,16.0,,,200
+C02622,Finance,LinkedIn,2025-11-02,Applied,,,,,900
+C02623,R&D,Job portal,2025-06-30,Screened,2.0,,,,400
+C02624,Sales,LinkedIn,2025-05-25,Screened,5.0,,,,900
+C02625,R&D,LinkedIn,2025-09-21,Interviewed,5.0,11.0,,,900
+C02626,Operations,Recruitment agency,2025-01-12,Applied,,,,,6000
+C02627,Sales,Employee referral,2025-10-09,Interviewed,6.0,10.0,,,1500
+C02628,Sales,Company website,2025-02-19,Applied,,,,,200
+C02629,IT,Recruitment agency,2025-07-13,Interviewed,5.0,6.0,,,6000
+C02630,Finance,Company website,2025-09-06,Applied,,,,,200
+C02631,Operations,Job portal,2025-03-22,Hired,2.0,12.0,18.0,Yes,400
+C02632,IT,Campus,2025-02-11,Hired,6.0,12.0,17.0,Yes,700
+C02633,IT,Job portal,2025-03-30,Applied,,,,,400
+C02634,Sales,Recruitment agency,2025-04-21,Screened,8.0,,,,6000
+C02635,Sales,Job portal,2025-04-05,Applied,,,,,400
+C02636,Sales,Company website,2025-04-01,Applied,,,,,200
+C02637,R&D,Campus,2025-10-07,Applied,,,,,700
+C02638,Operations,Recruitment agency,2025-07-12,Applied,,,,,6000
+C02639,Sales,Employee referral,2025-09-12,Screened,4.0,,,,1500
+C02640,R&D,Campus,2025-03-01,Hired,6.0,16.0,40.0,Yes,700
+C02641,Sales,LinkedIn,2025-02-26,Applied,,,,,900
+C02642,Sales,Campus,2025-06-23,Interviewed,4.0,8.0,,,700
+C02643,IT,LinkedIn,2025-05-16,Applied,,,,,900
+C02644,R&D,Campus,2025-03-17,Interviewed,3.0,13.0,,,700
+C02645,IT,Company website,2025-06-01,Screened,7.0,,,,200
+C02646,R&D,Job portal,2025-09-17,Screened,7.0,,,,400
+C02647,Operations,LinkedIn,2025-03-29,Offered,6.0,18.0,37.0,No,900
+C02648,R&D,Job portal,2025-01-16,Applied,,,,,400
+C02649,IT,Company website,2025-10-07,Applied,,,,,200
+C02650,R&D,LinkedIn,2025-09-06,Applied,,,,,900
+C02651,IT,LinkedIn,2025-11-25,Screened,5.0,,,,900
+C02652,R&D,Job portal,2025-02-14,Applied,,,,,400
+C02653,Operations,Employee referral,2025-07-14,Interviewed,5.0,27.0,,,1500
+C02654,R&D,LinkedIn,2025-01-29,Applied,,,,,900
+C02655,R&D,LinkedIn,2025-03-29,Interviewed,2.0,11.0,,,900
+C02656,Finance,Company website,2025-05-04,Interviewed,4.0,9.0,,,200
+C02657,R&D,Job portal,2025-02-20,Screened,9.0,,,,400
+C02658,Sales,Company website,2025-04-29,Applied,,,,,200
+C02659,Finance,Job portal,2025-11-20,Applied,,,,,400
+C02660,Operations,Job portal,2025-11-01,Applied,,,,,400
+C02661,R&D,Job portal,2025-01-10,Applied,,,,,400
+C02662,Operations,Job portal,2025-12-07,Applied,,,,,400
+C02663,Operations,Job portal,2025-02-06,Screened,6.0,,,,400
+C02664,IT,Employee referral,2025-03-08,Interviewed,16.0,19.0,,,1500
+C02665,Sales,LinkedIn,2025-11-05,Applied,,,,,900
+C02666,R&D,Job portal,2025-10-08,Applied,,,,,400
+C02667,IT,Employee referral,2025-04-09,Applied,,,,,1500
+C02668,Sales,Job portal,2025-11-19,Applied,,,,,400
+C02669,R&D,Job portal,2025-10-27,Applied,,,,,400
+C02670,Sales,Employee referral,2025-08-21,Interviewed,3.0,8.0,,,1500
+C02671,IT,Campus,2025-08-17,Screened,6.0,,,,700
+C02672,Sales,Job portal,2025-08-20,Applied,,,,,400
+C02673,Sales,Company website,2025-10-20,Hired,5.0,17.0,32.0,Yes,200
+C02674,R&D,Job portal,2025-06-22,Applied,,,,,400
+C02675,HR,Job portal,2025-05-26,Applied,,,,,400
+C02676,Sales,Campus,2025-10-26,Applied,,,,,700
+C02677,Sales,LinkedIn,2025-05-02,Applied,,,,,900
+C02678,IT,Employee referral,2025-07-07,Applied,,,,,1500
+C02679,Finance,Company website,2025-06-20,Applied,,,,,200
+C02680,Sales,LinkedIn,2025-02-05,Screened,8.0,,,,900
+C02681,IT,Company website,2025-11-19,Applied,,,,,200
+C02682,Sales,Job portal,2025-07-03,Applied,,,,,400
+C02683,R&D,Employee referral,2025-08-28,Interviewed,6.0,13.0,,,1500
+C02684,Sales,Job portal,2025-08-28,Applied,,,,,400
+C02685,Finance,Job portal,2025-10-19,Applied,,,,,400
+C02686,R&D,LinkedIn,2025-10-17,Applied,,,,,900
+C02687,Sales,Employee referral,2025-08-22,Applied,,,,,1500
+C02688,Finance,LinkedIn,2025-01-08,Offered,13.0,15.0,32.0,No,900
+C02689,Sales,LinkedIn,2025-11-23,Applied,,,,,900
+C02690,Operations,Job portal,2025-09-09,Applied,,,,,400
+C02691,Finance,LinkedIn,2025-11-28,Screened,4.0,,,,900
+C02692,Sales,Employee referral,2025-11-08,Hired,10.0,16.0,20.0,Yes,1500
+C02693,Operations,Job portal,2025-06-12,Hired,4.0,7.0,18.0,Yes,400
+C02694,Sales,LinkedIn,2025-07-16,Applied,,,,,900
+C02695,HR,LinkedIn,2025-08-18,Applied,,,,,900
+C02696,HR,Job portal,2025-03-23,Applied,,,,,400
+C02697,Sales,Job portal,2025-10-03,Screened,4.0,,,,400
+C02698,Sales,Job portal,2025-11-29,Applied,,,,,400
+C02699,Sales,Job portal,2025-12-19,Screened,12.0,,,,400
+C02700,Sales,Recruitment agency,2025-10-25,Applied,,,,,6000
+C02701,Sales,Company website,2025-03-02,Applied,,,,,200
+C02702,HR,LinkedIn,2025-12-17,Interviewed,2.0,11.0,,,900
+C02703,Finance,LinkedIn,2025-10-09,Applied,,,,,900
+C02704,HR,Job portal,2025-10-27,Applied,,,,,400
+C02705,R&D,Employee referral,2025-04-09,Screened,3.0,,,,1500
+C02706,Sales,LinkedIn,2025-12-02,Applied,,,,,900
+C02707,IT,Company website,2025-12-03,Screened,9.0,,,,200
+C02708,Operations,Job portal,2025-11-14,Applied,,,,,400
+C02709,IT,LinkedIn,2025-08-14,Applied,,,,,900
+C02710,R&D,Job portal,2025-02-24,Applied,,,,,400
+C02711,Operations,LinkedIn,2025-08-31,Applied,,,,,900
+C02712,Finance,Job portal,2025-12-02,Applied,,,,,400
+C02713,Sales,Campus,2025-02-24,Applied,,,,,700
+C02714,HR,LinkedIn,2025-02-24,Applied,,,,,900
+C02715,R&D,Job portal,2025-04-28,Screened,9.0,,,,400
+C02716,R&D,Recruitment agency,2025-10-28,Applied,,,,,6000
+C02717,IT,Job portal,2025-01-28,Applied,,,,,400
+C02718,Finance,Employee referral,2025-08-08,Screened,9.0,,,,1500
+C02719,Finance,Recruitment agency,2025-08-09,Applied,,,,,6000
+C02720,Operations,Recruitment agency,2025-06-08,Applied,,,,,6000
+C02721,Operations,LinkedIn,2025-03-18,Applied,,,,,900
+C02722,IT,Company website,2025-12-01,Hired,3.0,16.0,43.0,Yes,200
+C02723,R&D,Recruitment agency,2025-05-03,Screened,13.0,,,,6000
+C02724,Sales,Employee referral,2025-01-07,Interviewed,7.0,17.0,,,1500
+C02725,Operations,Campus,2025-05-12,Applied,,,,,700
+C02726,Sales,Job portal,2025-02-06,Interviewed,8.0,18.0,,,400
+C02727,Sales,Recruitment agency,2025-09-26,Interviewed,2.0,6.0,,,6000
+C02728,Operations,LinkedIn,2025-12-30,Screened,6.0,,,,900
+C02729,Operations,LinkedIn,2025-10-29,Interviewed,11.0,28.0,,,900
+C02730,IT,Job portal,2025-06-11,Applied,,,,,400
+C02731,IT,Recruitment agency,2025-02-04,Interviewed,5.0,9.0,,,6000
+C02732,Finance,Job portal,2025-07-07,Applied,,,,,400
+C02733,Sales,Job portal,2025-07-22,Applied,,,,,400
+C02734,HR,LinkedIn,2025-11-23,Applied,,,,,900
+C02735,IT,Campus,2025-06-24,Applied,,,,,700
+C02736,R&D,Company website,2025-03-13,Applied,,,,,200
+C02737,Sales,Employee referral,2025-08-09,Interviewed,8.0,14.0,,,1500
+C02738,Finance,LinkedIn,2025-10-16,Offered,2.0,8.0,17.0,No,900
+C02739,R&D,Company website,2025-06-15,Screened,2.0,,,,200
+C02740,Operations,Company website,2025-02-07,Applied,,,,,200
+C02741,IT,Company website,2025-02-10,Applied,,,,,200
+C02742,Operations,Job portal,2025-06-10,Applied,,,,,400
+C02743,Sales,Job portal,2025-11-13,Screened,11.0,,,,400
+C02744,Finance,LinkedIn,2025-02-12,Applied,,,,,900
+C02745,Finance,Campus,2025-04-23,Applied,,,,,700
+C02746,Sales,Job portal,2025-08-25,Applied,,,,,400
+C02747,Finance,Job portal,2025-05-09,Screened,4.0,,,,400
+C02748,Operations,LinkedIn,2025-01-18,Applied,,,,,900
+C02749,IT,Job portal,2025-03-30,Screened,11.0,,,,400
+C02750,R&D,LinkedIn,2025-11-05,Applied,,,,,900
+C02751,Operations,LinkedIn,2025-10-22,Screened,8.0,,,,900
+C02752,Sales,Company website,2025-12-03,Screened,3.0,,,,200
+C02753,R&D,Job portal,2025-08-17,Screened,3.0,,,,400
+C02754,Sales,Recruitment agency,2025-01-03,Applied,,,,,6000
+C02755,R&D,Employee referral,2025-03-24,Applied,,,,,1500
+C02756,Operations,LinkedIn,2025-04-22,Interviewed,3.0,12.0,,,900
+C02757,Sales,Employee referral,2025-03-03,Applied,,,,,1500
+C02758,Operations,Job portal,2025-11-29,Applied,,,,,400
+C02759,Sales,Company website,2025-01-27,Applied,,,,,200
+C02760,HR,LinkedIn,2025-02-11,Screened,2.0,,,,900
+C02761,Operations,Company website,2025-03-01,Applied,,,,,200
+C02762,Sales,Company website,2025-09-21,Interviewed,3.0,6.0,,,200
+C02763,Operations,Company website,2025-02-02,Screened,3.0,,,,200
+C02764,IT,LinkedIn,2025-03-22,Applied,,,,,900
+C02765,HR,LinkedIn,2025-04-12,Applied,,,,,900
+C02766,IT,Employee referral,2025-02-10,Interviewed,8.0,12.0,,,1500
+C02767,R&D,Campus,2025-12-30,Applied,,,,,700
+C02768,HR,LinkedIn,2025-10-03,Screened,7.0,,,,900
+C02769,Sales,Employee referral,2025-03-29,Hired,5.0,10.0,21.0,Yes,1500
+C02770,R&D,LinkedIn,2025-09-07,Applied,,,,,900
+C02771,Finance,Company website,2025-07-08,Applied,,,,,200
+C02772,Sales,Employee referral,2025-04-20,Screened,8.0,,,,1500
+C02773,Finance,Job portal,2025-06-27,Applied,,,,,400
+C02774,HR,Job portal,2025-02-18,Applied,,,,,400
+C02775,HR,LinkedIn,2025-03-27,Screened,3.0,,,,900
+C02776,Sales,LinkedIn,2025-12-08,Applied,,,,,900
+C02777,Sales,Campus,2025-08-02,Applied,,,,,700
+C02778,Sales,LinkedIn,2025-04-09,Applied,,,,,900
+C02779,Sales,Job portal,2025-02-13,Applied,,,,,400
+C02780,IT,LinkedIn,2025-11-26,Screened,4.0,,,,900
+C02781,IT,Recruitment agency,2025-03-12,Hired,8.0,12.0,24.0,Yes,66000
+C02782,Sales,Job portal,2025-10-08,Applied,,,,,400
+C02783,Sales,LinkedIn,2025-12-20,Applied,,,,,900
+C02784,IT,LinkedIn,2025-01-24,Screened,1.0,,,,900
+C02785,Sales,Company website,2025-07-10,Screened,5.0,,,,200
+C02786,Operations,Campus,2025-11-08,Interviewed,6.0,13.0,,,700
+C02787,Operations,Job portal,2025-11-20,Interviewed,3.0,9.0,,,400
+C02788,IT,Job portal,2025-09-09,Applied,,,,,400
+C02789,IT,Job portal,2025-10-28,Applied,,,,,400
+C02790,IT,Campus,2025-08-18,Applied,,,,,700
+C02791,Operations,Job portal,2025-05-02,Applied,,,,,400
+C02792,IT,Job portal,2025-05-25,Applied,,,,,400
+C02793,R&D,Company website,2025-08-20,Applied,,,,,200
+C02794,Operations,LinkedIn,2025-05-16,Applied,,,,,900
+C02795,IT,Campus,2025-03-27,Applied,,,,,700
+C02796,Sales,LinkedIn,2025-04-17,Screened,6.0,,,,900
+C02797,Sales,Employee referral,2025-08-23,Applied,,,,,1500
+C02798,IT,Job portal,2025-05-24,Applied,,,,,400
+C02799,R&D,LinkedIn,2025-12-17,Applied,,,,,900
+C02800,Sales,LinkedIn,2025-10-31,Screened,10.0,,,,900
+C02801,IT,Job portal,2025-10-26,Applied,,,,,400
+C02802,Finance,LinkedIn,2025-09-07,Applied,,,,,900
+C02803,R&D,Employee referral,2025-12-05,Hired,9.0,12.0,23.0,Yes,1500
+C02804,R&D,Employee referral,2025-07-23,Offered,11.0,27.0,50.0,No,1500
+C02805,Operations,Employee referral,2025-09-30,Screened,6.0,,,,1500
+C02806,IT,Employee referral,2025-06-29,Screened,4.0,,,,1500
+C02807,Operations,Campus,2025-07-23,Screened,7.0,,,,700
+C02808,IT,LinkedIn,2025-07-21,Applied,,,,,900
+C02809,Operations,Recruitment agency,2025-04-12,Applied,,,,,6000
+C02810,Operations,Campus,2025-07-31,Applied,,,,,700
+C02811,R&D,Campus,2025-04-16,Interviewed,3.0,13.0,,,700
+C02812,R&D,Job portal,2025-06-08,Applied,,,,,400
+C02813,Operations,Job portal,2025-03-07,Applied,,,,,400
+C02814,R&D,LinkedIn,2025-05-07,Screened,10.0,,,,900
+C02815,IT,Company website,2025-07-02,Applied,,,,,200
+C02816,Finance,Employee referral,2025-10-16,Interviewed,3.0,10.0,,,1500
+C02817,Sales,LinkedIn,2025-02-26,Applied,,,,,900
+C02818,IT,Job portal,2025-07-15,Applied,,,,,400
+C02819,R&D,Job portal,2025-06-15,Applied,,,,,400
+C02820,Operations,Employee referral,2025-09-19,Interviewed,2.0,8.0,,,1500
+C02821,Sales,Employee referral,2025-12-21,Applied,,,,,1500
+C02822,R&D,Company website,2025-07-06,Applied,,,,,200
+C02823,Operations,Recruitment agency,2025-02-16,Screened,7.0,,,,6000
+C02824,Operations,Company website,2025-03-29,Screened,4.0,,,,200
+C02825,R&D,Job portal,2025-08-17,Screened,16.0,,,,400
+C02826,Operations,Job portal,2025-09-11,Interviewed,3.0,12.0,,,400
+C02827,IT,Company website,2025-02-11,Screened,6.0,,,,200
+C02828,R&D,Company website,2025-10-25,Applied,,,,,200
+C02829,Sales,Campus,2025-10-11,Applied,,,,,700
+C02830,Sales,Recruitment agency,2025-01-30,Applied,,,,,6000
+C02831,Sales,Job portal,2025-08-16,Applied,,,,,400
+C02832,IT,LinkedIn,2025-04-12,Offered,11.0,20.0,29.0,No,900
+C02833,IT,Company website,2025-01-08,Applied,,,,,200
+C02834,Sales,Company website,2025-08-06,Interviewed,5.0,13.0,,,200
+C02835,IT,Job portal,2025-03-31,Interviewed,5.0,14.0,,,400
+C02836,Sales,Company website,2025-09-13,Applied,,,,,200
+C02837,IT,Campus,2025-10-01,Applied,,,,,700
+C02838,Sales,Employee referral,2025-04-21,Applied,,,,,1500
+C02839,R&D,LinkedIn,2025-01-08,Screened,2.0,,,,900
+C02840,R&D,Job portal,2025-06-06,Applied,,,,,400
+C02841,R&D,Campus,2025-05-26,Interviewed,3.0,15.0,,,700
+C02842,Operations,Job portal,2025-10-27,Applied,,,,,400
+C02843,Finance,LinkedIn,2025-04-27,Interviewed,4.0,9.0,,,900
+C02844,Sales,Job portal,2025-09-24,Applied,,,,,400
+C02845,Sales,Job portal,2025-10-11,Applied,,,,,400
+C02846,R&D,LinkedIn,2025-09-26,Screened,6.0,,,,900
+C02847,IT,Campus,2025-04-01,Interviewed,15.0,24.0,,,700
+C02848,Finance,LinkedIn,2025-12-28,Applied,,,,,900
+C02849,Operations,Job portal,2025-03-19,Applied,,,,,400
+C02850,Sales,Job portal,2025-07-02,Applied,,,,,400
+C02851,Sales,Job portal,2025-10-15,Interviewed,3.0,10.0,,,400
+C02852,Sales,LinkedIn,2025-08-19,Applied,,,,,900
+C02853,IT,Campus,2025-02-19,Interviewed,9.0,17.0,,,700
+C02854,R&D,Company website,2025-05-06,Applied,,,,,200
+C02855,R&D,LinkedIn,2025-04-13,Interviewed,6.0,22.0,,,900
+C02856,IT,LinkedIn,2025-06-01,Applied,,,,,900
+C02857,Sales,LinkedIn,2025-04-10,Interviewed,15.0,24.0,,,900
+C02858,IT,LinkedIn,2025-07-21,Screened,4.0,,,,900
+C02859,R&D,Recruitment agency,2025-07-15,Hired,4.0,8.0,17.0,Yes,66000
+C02860,Finance,LinkedIn,2025-04-09,Screened,9.0,,,,900
+C02861,Sales,Campus,2025-10-20,Interviewed,5.0,17.0,,,700
+C02862,Sales,LinkedIn,2025-08-04,Applied,,,,,900
+C02863,Sales,Job portal,2025-10-29,Applied,,,,,400
+C02864,IT,Employee referral,2025-02-24,Hired,3.0,6.0,11.0,Yes,1500
+C02865,R&D,Employee referral,2025-06-03,Screened,6.0,,,,1500
+C02866,R&D,LinkedIn,2025-01-13,Applied,,,,,900
+C02867,IT,Recruitment agency,2025-04-23,Applied,,,,,6000
+C02868,R&D,Job portal,2025-06-01,Applied,,,,,400
+C02869,Operations,LinkedIn,2025-11-27,Interviewed,5.0,17.0,,,900
+C02870,R&D,Job portal,2025-10-04,Screened,2.0,,,,400
+C02871,R&D,Company website,2025-07-26,Applied,,,,,200
+C02872,IT,Job portal,2025-03-01,Applied,,,,,400
+C02873,IT,Job portal,2025-10-30,Applied,,,,,400
+C02874,IT,Campus,2025-08-02,Screened,10.0,,,,700
+C02875,IT,Job portal,2025-08-24,Applied,,,,,400
+C02876,HR,LinkedIn,2025-12-04,Applied,,,,,900
+C02877,IT,Employee referral,2025-12-21,Applied,,,,,1500
+C02878,Sales,LinkedIn,2025-02-01,Interviewed,6.0,19.0,,,900
+C02879,Sales,Employee referral,2025-02-09,Interviewed,8.0,17.0,,,1500
+C02880,Sales,Job portal,2025-08-31,Applied,,,,,400
+C02881,IT,Employee referral,2025-08-20,Interviewed,5.0,15.0,,,1500
+C02882,R&D,Recruitment agency,2025-04-06,Applied,,,,,6000
+C02883,R&D,LinkedIn,2025-09-24,Applied,,,,,900
+C02884,Sales,Job portal,2025-05-11,Applied,,,,,400
+C02885,Operations,LinkedIn,2025-07-08,Screened,3.0,,,,900
+C02886,Operations,Employee referral,2025-01-13,Interviewed,2.0,8.0,,,1500
+C02887,HR,LinkedIn,2025-02-22,Applied,,,,,900
+C02888,IT,LinkedIn,2025-02-11,Applied,,,,,900
+C02889,Sales,Job portal,2025-07-06,Interviewed,1.0,9.0,,,400
+C02890,Sales,LinkedIn,2025-07-20,Interviewed,5.0,12.0,,,900
+C02891,Finance,Job portal,2025-05-13,Interviewed,3.0,19.0,,,400
+C02892,Sales,Job portal,2025-10-22,Applied,,,,,400
+C02893,Finance,Job portal,2025-05-21,Applied,,,,,400
+C02894,Sales,Employee referral,2025-11-21,Interviewed,9.0,16.0,,,1500
+C02895,IT,Job portal,2025-05-27,Applied,,,,,400
+C02896,IT,Job portal,2025-12-01,Applied,,,,,400
+C02897,Operations,LinkedIn,2025-08-16,Applied,,,,,900
+C02898,R&D,Campus,2025-07-03,Applied,,,,,700
+C02899,Operations,Employee referral,2025-07-27,Hired,1.0,3.0,19.0,Yes,1500
+C02900,Operations,LinkedIn,2025-09-28,Hired,4.0,9.0,32.0,Yes,900
+C02901,Operations,Job portal,2025-02-28,Applied,,,,,400
+C02902,R&D,Employee referral,2025-12-30,Screened,3.0,,,,1500
+C02903,Operations,LinkedIn,2025-10-19,Applied,,,,,900
+C02904,Operations,Job portal,2025-02-12,Interviewed,2.0,9.0,,,400
+C02905,Sales,Job portal,2025-09-12,Interviewed,10.0,13.0,,,400
+C02906,IT,Company website,2025-04-26,Interviewed,5.0,14.0,,,200
+C02907,IT,Recruitment agency,2025-08-04,Screened,5.0,,,,6000
+C02908,IT,Campus,2025-09-01,Applied,,,,,700
+C02909,Sales,Job portal,2025-08-11,Screened,4.0,,,,400
+C02910,Finance,Campus,2025-06-22,Hired,8.0,14.0,33.0,Yes,700
+C02911,IT,Employee referral,2025-11-06,Screened,3.0,,,,1500
+C02912,Sales,LinkedIn,2025-04-08,Applied,,,,,900
+C02913,Sales,Employee referral,2025-04-20,Applied,,,,,1500
+C02914,Operations,LinkedIn,2025-02-25,Applied,,,,,900
+C02915,R&D,Company website,2025-08-05,Applied,,,,,200
+C02916,Sales,Employee referral,2025-10-22,Applied,,,,,1500
+C02917,Operations,LinkedIn,2025-11-17,Applied,,,,,900
+C02918,Sales,Employee referral,2025-03-29,Screened,7.0,,,,1500
+C02919,IT,Company website,2025-12-23,Applied,,,,,200
+C02920,IT,Recruitment agency,2025-12-02,Applied,,,,,6000
+C02921,Finance,Job portal,2025-07-28,Applied,,,,,400
+C02922,R&D,Employee referral,2025-12-02,Applied,,,,,1500
+C02923,HR,Company website,2025-12-26,Screened,5.0,,,,200
+C02924,Finance,Job portal,2025-02-20,Applied,,,,,400
+C02925,R&D,Job portal,2025-05-16,Applied,,,,,400
+C02926,R&D,Job portal,2025-09-16,Applied,,,,,400
+C02927,Sales,Campus,2025-01-25,Applied,,,,,700
+C02928,Operations,Recruitment agency,2025-06-17,Screened,7.0,,,,6000
+C02929,Sales,Campus,2025-09-16,Hired,12.0,16.0,30.0,Yes,700
+C02930,Operations,Job portal,2025-03-07,Applied,,,,,400
+C02931,R&D,Employee referral,2025-12-30,Offered,4.0,13.0,20.0,No,1500
+C02932,R&D,Campus,2025-11-30,Applied,,,,,700
+C02933,Operations,Company website,2025-01-05,Applied,,,,,200
+C02934,IT,Job portal,2025-02-11,Applied,,,,,400
+C02935,Operations,Employee referral,2025-06-08,Hired,8.0,11.0,27.0,Yes,1500
+C02936,Operations,LinkedIn,2025-10-31,Applied,,,,,900
+C02937,R&D,LinkedIn,2025-08-03,Applied,,,,,900
+C02938,Operations,Job portal,2025-03-07,Applied,,,,,400
+C02939,Finance,LinkedIn,2025-10-24,Applied,,,,,900
+C02940,HR,Job portal,2025-09-09,Applied,,,,,400
+C02941,Sales,Employee referral,2025-12-28,Hired,7.0,14.0,31.0,Yes,1500
+C02942,Sales,Campus,2025-08-10,Interviewed,11.0,16.0,,,700
+C02943,Sales,LinkedIn,2025-04-13,Interviewed,8.0,11.0,,,900
+C02944,Operations,LinkedIn,2025-09-14,Applied,,,,,900
+C02945,HR,LinkedIn,2025-09-06,Applied,,,,,900
+C02946,Operations,Campus,2025-03-19,Interviewed,6.0,15.0,,,700
+C02947,Sales,Job portal,2025-01-18,Applied,,,,,400
+C02948,IT,Recruitment agency,2025-03-30,Hired,3.0,7.0,26.0,Yes,66000
+C02949,HR,Job portal,2025-02-03,Applied,,,,,400
+C02950,R&D,Employee referral,2025-06-12,Interviewed,15.0,29.0,,,1500
+C02951,IT,Job portal,2025-10-22,Screened,5.0,,,,400
+C02952,IT,LinkedIn,2025-03-21,Applied,,,,,900
+C02953,Sales,Job portal,2025-07-24,Applied,,,,,400
+C02954,IT,Job portal,2025-10-07,Screened,3.0,,,,400
+C02955,Sales,Campus,2025-12-08,Applied,,,,,700
+C02956,Sales,Job portal,2025-09-10,Applied,,,,,400
+C02957,Sales,Employee referral,2025-08-03,Hired,3.0,10.0,20.0,Yes,1500
+C02958,R&D,Recruitment agency,2025-12-26,Interviewed,3.0,8.0,,,6000
+C02959,R&D,Employee referral,2025-06-19,Interviewed,3.0,12.0,,,1500
+C02960,R&D,Job portal,2025-09-05,Applied,,,,,400
+C02961,IT,Campus,2025-03-12,Interviewed,7.0,19.0,,,700
+C02962,Sales,LinkedIn,2025-09-11,Hired,3.0,5.0,32.0,Yes,900
+C02963,Sales,Campus,2025-10-07,Interviewed,2.0,7.0,,,700
+C02964,Sales,Recruitment agency,2025-10-30,Interviewed,4.0,12.0,,,6000
+C02965,Sales,Job portal,2025-09-11,Interviewed,10.0,19.0,,,400
+C02966,Operations,Job portal,2025-10-09,Screened,5.0,,,,400
+C02967,IT,Recruitment agency,2025-10-12,Applied,,,,,6000
+C02968,R&D,LinkedIn,2025-08-07,Applied,,,,,900
+C02969,Finance,LinkedIn,2025-04-06,Interviewed,9.0,22.0,,,900
+C02970,R&D,Job portal,2025-09-06,Applied,,,,,400
+C02971,Sales,Job portal,2025-12-25,Screened,4.0,,,,400
+C02972,Operations,LinkedIn,2025-06-20,Applied,,,,,900
+C02973,Operations,Employee referral,2025-07-13,Interviewed,6.0,16.0,,,1500
+C02974,Finance,Employee referral,2025-11-28,Interviewed,4.0,13.0,,,1500
+C02975,R&D,Campus,2025-12-29,Screened,3.0,,,,700
+C02976,R&D,LinkedIn,2025-09-10,Screened,2.0,,,,900
+C02977,Finance,LinkedIn,2025-02-27,Screened,3.0,,,,900
+C02978,Sales,LinkedIn,2025-07-21,Screened,6.0,,,,900
+C02979,IT,Employee referral,2025-05-03,Applied,,,,,1500
+C02980,R&D,Job portal,2025-08-21,Applied,,,,,400
+C02981,Sales,Job portal,2025-07-19,Screened,14.0,,,,400
+C02982,IT,LinkedIn,2025-07-21,Interviewed,10.0,17.0,,,900
+C02983,Sales,Campus,2025-06-06,Interviewed,9.0,19.0,,,700
+C02984,Operations,Campus,2025-07-08,Applied,,,,,700
+C02985,Operations,Job portal,2025-08-02,Applied,,,,,400
+C02986,Sales,Job portal,2025-08-16,Hired,8.0,21.0,38.0,Yes,400
+C02987,Operations,Employee referral,2025-02-28,Screened,3.0,,,,1500
+C02988,Sales,Company website,2025-07-28,Screened,3.0,,,,200
+C02989,Sales,LinkedIn,2025-12-31,Screened,8.0,,,,900
+C02990,Operations,Employee referral,2025-09-03,Screened,3.0,,,,1500
+C02991,IT,Job portal,2025-10-04,Applied,,,,,400
+C02992,Finance,Employee referral,2025-06-15,Interviewed,17.0,25.0,,,1500
+C02993,IT,Campus,2025-10-16,Applied,,,,,700
+C02994,Operations,Company website,2025-05-15,Applied,,,,,200
+C02995,Operations,Job portal,2025-07-17,Applied,,,,,400
+C02996,IT,LinkedIn,2025-03-11,Screened,5.0,,,,900
+C02997,Finance,Employee referral,2025-07-15,Interviewed,4.0,28.0,,,1500
+C02998,R&D,Employee referral,2025-03-08,Screened,4.0,,,,1500
+C02999,Operations,Job portal,2025-02-25,Applied,,,,,400
+C03000,IT,Job portal,2025-10-31,Applied,,,,,400

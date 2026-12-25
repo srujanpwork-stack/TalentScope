@@ -117,3 +117,4 @@ export function useFilters() {
   if (!ctx) throw new Error("useFilters must be used inside FiltersProvider")
   return ctx
 }
+

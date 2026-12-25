@@ -287,3 +287,4 @@ export default function QualityPage() {
     </DashboardShell>
   )
 }
+

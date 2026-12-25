@@ -41,3 +41,4 @@ export function DashboardShell({
     </SidebarProvider>
   )
 }
+

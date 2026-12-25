@@ -165,10 +165,10 @@ export default function IngestionPage() {
               <p className="mt-1 text-xs text-muted-foreground">
                 Includes duplicate C9001, lowercase source labels, invalid score 120, NULL source, and malformed email to demonstrate FR-02 cleaning.
               </p>
-              <Button variant="outline" size="sm" className="mt-3 w-full gap-1.5" render={<a href={api.getSampleUrl("messy")} download />}>
-                <DownloadIcon className="size-3.5" />
-                Download sample_messy_upload.csv
-              </Button>
+                <Button variant="outline" size="sm" className="mt-3 w-full gap-1.5 text-xs" render={<a href={api.getSampleUrl("messy")} download />}>
+                  <DownloadIcon className="size-3.5 shrink-0" />
+                  <span className="truncate">Download Messy Sample CSV</span>
+                </Button>
             </div>
 
             <div className="rounded-lg border p-3">
@@ -179,10 +179,10 @@ export default function IngestionPage() {
               <p className="mt-1 text-xs text-muted-foreground">
                 250 synthetic recruitment records formatted with all recommended columns.
               </p>
-              <Button variant="outline" size="sm" className="mt-3 w-full gap-1.5" render={<a href={api.getSampleUrl("clean")} download />}>
-                <DownloadIcon className="size-3.5" />
-                Download talentscope_sample_applications.csv
-              </Button>
+                <Button variant="outline" size="sm" className="mt-3 w-full gap-1.5 text-xs" render={<a href={api.getSampleUrl("clean")} download />}>
+                  <DownloadIcon className="size-3.5 shrink-0" />
+                  <span className="truncate">Download Clean Sample CSV</span>
+                </Button>
             </div>
           </CardContent>
         </Card>

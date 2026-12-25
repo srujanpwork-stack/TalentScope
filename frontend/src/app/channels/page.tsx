@@ -115,90 +115,92 @@ export default function ChannelsPage() {
                 </CardDescription>
               </CardHeader>
               <CardContent>
-                <ChartContainer config={barConfig} className="h-[300px] w-full">
-                  <BarChart data={data.channels} layout="vertical" margin={{ left: 10, right: 20 }}>
-                    <CartesianGrid horizontal={false} strokeDasharray="3 3" className="stroke-border/60" />
-                    <XAxis type="number" unit="%" tickLine={false} axisLine={false} className="text-xs" />
-                    <YAxis
-                      type="category"
-                      dataKey="source_name"
-                      width={150}
-                      tickLine={false}
-                      axisLine={false}
-                      className="text-xs"
-                    />
-                    <ChartTooltip content={<ChartTooltipContent />} />
-                    <Bar dataKey="hiring_conversion_pct" radius={[0, 4, 4, 0]}>
-                      {data.channels.map((ch) => (
-                        <Cell
-                          key={ch.source_name}
-                          fill={ch.high_volume_low_conversion ? "var(--chart-3)" : "var(--chart-1)"}
+                    <ChartContainer config={barConfig} className="h-[320px] w-full">
+                      <BarChart data={data.channels.filter((c) => c.total_applications > 1)} layout="vertical" margin={{ left: 10, right: 20 }}>
+                        <CartesianGrid horizontal={false} strokeDasharray="3 3" className="stroke-border/60" />
+                        <XAxis type="number" unit="%" tickLine={false} axisLine={false} className="text-xs" />
+                        <YAxis
+                          type="category"
+                          dataKey="source_name"
+                          width={168}
+                          tickLine={false}
+                          axisLine={false}
+                          className="text-[11px]"
                         />
-                      ))}
+                        <ChartTooltip content={<ChartTooltipContent />} />
+                        <Bar dataKey="hiring_conversion_pct" radius={[0, 4, 4, 0]}>
+                            {
+                              data.channels.filter((c) => c.total_applications > 1).map((ch) => (
+                                <Cell
+                                  key={ch.source_name}
+                                  fill={ch.high_volume_low_conversion ? "var(--chart-3)" : "var(--chart-1)"}
+                                />
+                              ))
+                            }
                     </Bar>
-                  </BarChart>
-                </ChartContainer>
-              </CardContent>
-            </Card>
-          </div>
+                      </BarChart>
+                    </ChartContainer>
+                  </CardContent>
+                </Card>
+              </div>
 
-          <div className="px-4 lg:px-6">
-            <Card className="border-border/80 shadow-none">
-              <CardHeader>
-                <CardTitle className="text-base font-semibold">Channel Effectiveness Matrix</CardTitle>
-                <CardDescription>Estimated cost per hire reflects allocated channel budgets where available</CardDescription>
-              </CardHeader>
-              <CardContent className="px-0">
-                <div className="overflow-x-auto border-t">
-                  <Table>
-                    <TableHeader>
-                      <TableRow className="bg-muted/35 hover:bg-muted/35">
-                        <TableHead className="pl-6 text-xs">Source</TableHead>
-                        <TableHead className="text-right text-xs">Apps</TableHead>
-                        <TableHead className="text-right text-xs">Qualified %</TableHead>
-                        <TableHead className="text-right text-xs">Interview %</TableHead>
-                        <TableHead className="text-right text-xs">Selection %</TableHead>
-                        <TableHead className="text-right text-xs">Hired</TableHead>
-                        <TableHead className="text-right text-xs">Hire Conv. %</TableHead>
-                        <TableHead className="text-right text-xs">Avg TTH</TableHead>
-                        <TableHead className="pr-6 text-right text-xs">Est. Cost/Hire</TableHead>
-                      </TableRow>
-                    </TableHeader>
-                    <TableBody>
-                      {data.channels.map((ch) => (
-                        <TableRow key={ch.source_name}>
-                          <TableCell className="pl-6 text-xs font-medium">
-                            <div className="flex items-center gap-2">
-                              {ch.source_name}
-                              {ch.high_volume_low_conversion && (
-                                <Badge variant="outline" className="border-amber-500/40 bg-amber-500/10 text-[10px] text-amber-700 dark:text-amber-400">
-                                  Watch
-                                </Badge>
-                              )}
-                            </div>
-                            <div className="text-[11px] font-normal text-muted-foreground">{ch.source_category}</div>
-                          </TableCell>
-                          <TableCell className="text-right text-xs tabular-nums">{ch.total_applications.toLocaleString()}</TableCell>
-                          <TableCell className="text-right text-xs tabular-nums">{ch.qualified_rate_pct}%</TableCell>
-                          <TableCell className="text-right text-xs tabular-nums">{ch.interview_conversion_pct}%</TableCell>
-                          <TableCell className="text-right text-xs tabular-nums">{ch.selection_rate_pct}%</TableCell>
-                          <TableCell className="text-right text-xs font-medium tabular-nums">{ch.hired_count}</TableCell>
-                          <TableCell className="text-right text-xs font-medium tabular-nums">{ch.hiring_conversion_pct}%</TableCell>
-                          <TableCell className="text-right text-xs tabular-nums">{ch.avg_time_to_hire_days} d</TableCell>
-                          <TableCell className="pr-6 text-right text-xs tabular-nums">
-                            {ch.cost_per_hire_usd !== null ? `$${ch.cost_per_hire_usd.toLocaleString()}` : "—"}
-                          </TableCell>
-                        </TableRow>
-                      ))}
-                    </TableBody>
-                  </Table>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-        </>
+              <div className="px-4 lg:px-6">
+                <Card className="border-border/80 shadow-none">
+                  <CardHeader>
+                    <CardTitle className="text-base font-semibold">Channel Effectiveness Matrix</CardTitle>
+                    <CardDescription>Estimated cost per hire reflects allocated channel budgets where available</CardDescription>
+                  </CardHeader>
+                  <CardContent className="px-0">
+                    <div className="overflow-x-auto border-t">
+                      <Table>
+                        <TableHeader>
+                          <TableRow className="bg-muted/35 hover:bg-muted/35">
+                            <TableHead className="pl-6 text-xs">Source</TableHead>
+                            <TableHead className="text-right text-xs">Apps</TableHead>
+                            <TableHead className="text-right text-xs">Qualified %</TableHead>
+                            <TableHead className="text-right text-xs">Interview %</TableHead>
+                            <TableHead className="text-right text-xs">Selection %</TableHead>
+                            <TableHead className="text-right text-xs">Hired</TableHead>
+                            <TableHead className="text-right text-xs">Hire Conv. %</TableHead>
+                            <TableHead className="text-right text-xs">Avg TTH</TableHead>
+                            <TableHead className="pr-6 text-right text-xs">Est. Cost/Hire</TableHead>
+                          </TableRow>
+                        </TableHeader>
+                        <TableBody>
+                          {data.channels.map((ch) => (
+                            <TableRow key={ch.source_name}>
+                              <TableCell className="pl-6 text-xs font-medium">
+                                <div className="flex items-center gap-2">
+                                  {ch.source_name}
+                                  {ch.high_volume_low_conversion && (
+                                    <Badge variant="outline" className="border-amber-500/40 bg-amber-500/10 text-[10px] text-amber-700 dark:text-amber-400">
+                                      Watch
+                                    </Badge>
+                                  )}
+                                </div>
+                                <div className="text-[11px] font-normal text-muted-foreground">{ch.source_category}</div>
+                              </TableCell>
+                              <TableCell className="text-right text-xs tabular-nums">{ch.total_applications.toLocaleString()}</TableCell>
+                              <TableCell className="text-right text-xs tabular-nums">{ch.qualified_rate_pct}%</TableCell>
+                              <TableCell className="text-right text-xs tabular-nums">{ch.interview_conversion_pct}%</TableCell>
+                              <TableCell className="text-right text-xs tabular-nums">{ch.selection_rate_pct}%</TableCell>
+                              <TableCell className="text-right text-xs font-medium tabular-nums">{ch.hired_count}</TableCell>
+                              <TableCell className="text-right text-xs font-medium tabular-nums">{ch.hiring_conversion_pct}%</TableCell>
+                              <TableCell className="text-right text-xs tabular-nums">{ch.avg_time_to_hire_days} d</TableCell>
+                              <TableCell className="pr-6 text-right text-xs tabular-nums">
+                                {ch.cost_per_hire_usd !== null ? `$${ch.cost_per_hire_usd.toLocaleString()}` : "—"}
+                              </TableCell>
+                            </TableRow>
+                          ))}
+                        </TableBody>
+                      </Table>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
+            </>
       )}
-    </DashboardShell>
-  )
+          </DashboardShell>
+          )
 }
 

@@ -45,7 +45,7 @@ export function FilterBar() {
           min={options?.min_date || undefined}
           max={filters.end_date || options?.max_date || undefined}
           onChange={(e) => setFilter("start_date", e.target.value)}
-          className="h-8 w-[132px] bg-background text-xs tabular-nums"
+          className="h-8 w-[120px] bg-background text-xs tabular-nums"
         />
         <span className="text-xs text-muted-foreground">to</span>
         <Input
@@ -55,7 +55,7 @@ export function FilterBar() {
           min={filters.start_date || options?.min_date || undefined}
           max={options?.max_date || undefined}
           onChange={(e) => setFilter("end_date", e.target.value)}
-          className="h-8 w-[132px] bg-background text-xs tabular-nums"
+          className="h-8 w-[120px] bg-background text-xs tabular-nums"
         />
       </div>
 
@@ -64,19 +64,19 @@ export function FilterBar() {
         value={filters.department || "all"}
         onValueChange={(v) => setFilter("department", v || "all")}
       >
-        <SelectTrigger size="sm" className="h-8 w-[155px] bg-background text-xs">
-          <SelectValue placeholder="Department">
-            {filters.department === "all" ? "All departments" : filters.department}
-          </SelectValue>
-        </SelectTrigger>
-        <SelectContent>
-          <SelectItem value="all">All departments</SelectItem>
-          {options?.departments.map((d) => (
-            <SelectItem key={d} value={d}>
-              {d}
-            </SelectItem>
-          ))}
-        </SelectContent>
+          <SelectTrigger size="sm" className="h-8 w-[136px] bg-background text-xs">
+            <SelectValue placeholder="Department">
+              {filters.department === "all" ? "All departments" : filters.department}
+            </SelectValue>
+          </SelectTrigger>
+          <SelectContent>
+            <SelectItem value="all">All departments</SelectItem>
+            {options?.departments.map((d) => (
+              <SelectItem key={d} value={d}>
+                {d}
+              </SelectItem>
+            ))}
+          </SelectContent>
       </Select>
 
       {/* Job Opening */}
@@ -84,21 +84,21 @@ export function FilterBar() {
         value={filters.job_id || "all"}
         onValueChange={(v) => setFilter("job_id", v || "all")}
       >
-        <SelectTrigger size="sm" className="h-8 w-[180px] bg-background text-xs">
-          <SelectValue placeholder="Job opening">
-            {filters.job_id === "all"
-              ? "All job openings"
-              : options?.jobs.find((j) => j.job_code === filters.job_id)?.title || filters.job_id}
-          </SelectValue>
-        </SelectTrigger>
-        <SelectContent className="max-h-72">
-          <SelectItem value="all">All job openings</SelectItem>
-          {filteredJobs.map((j) => (
-            <SelectItem key={j.job_code} value={j.job_code}>
-              {j.title}
-            </SelectItem>
-          ))}
-        </SelectContent>
+          <SelectTrigger size="sm" className="h-8 w-[152px] bg-background text-xs">
+            <SelectValue placeholder="Job opening">
+              {filters.job_id === "all"
+                ? "All job openings"
+                : options?.jobs.find((j) => j.job_code === filters.job_id)?.title || filters.job_id}
+            </SelectValue>
+          </SelectTrigger>
+          <SelectContent className="max-h-72">
+            <SelectItem value="all">All job openings</SelectItem>
+            {filteredJobs.map((j) => (
+              <SelectItem key={j.job_code} value={j.job_code}>
+                {j.title}
+              </SelectItem>
+            ))}
+          </SelectContent>
       </Select>
 
       {/* Recruitment Source */}
@@ -106,19 +106,19 @@ export function FilterBar() {
         value={filters.source || "all"}
         onValueChange={(v) => setFilter("source", v || "all")}
       >
-        <SelectTrigger size="sm" className="h-8 w-[160px] bg-background text-xs">
-          <SelectValue placeholder="Source">
-            {filters.source === "all" ? "All sources" : filters.source}
-          </SelectValue>
-        </SelectTrigger>
-        <SelectContent>
-          <SelectItem value="all">All sources</SelectItem>
-          {options?.sources.map((s) => (
-            <SelectItem key={s} value={s}>
-              {s}
-            </SelectItem>
-          ))}
-        </SelectContent>
+          <SelectTrigger size="sm" className="h-8 w-[136px] bg-background text-xs">
+            <SelectValue placeholder="Source">
+              {filters.source === "all" ? "All sources" : filters.source}
+            </SelectValue>
+          </SelectTrigger>
+          <SelectContent>
+            <SelectItem value="all">All sources</SelectItem>
+            {options?.sources.map((s) => (
+              <SelectItem key={s} value={s}>
+                {s}
+              </SelectItem>
+            ))}
+          </SelectContent>
       </Select>
 
       {/* Stage */}
@@ -126,19 +126,19 @@ export function FilterBar() {
         value={filters.stage || "all"}
         onValueChange={(v) => setFilter("stage", v || "all")}
       >
-        <SelectTrigger size="sm" className="h-8 w-[150px] bg-background text-xs">
-          <SelectValue placeholder="Stage">
-            {filters.stage === "all" ? "All stages" : filters.stage}
-          </SelectValue>
-        </SelectTrigger>
-        <SelectContent>
-          <SelectItem value="all">All stages</SelectItem>
-          {options?.stages.map((st) => (
-            <SelectItem key={st} value={st}>
-              {st}
-            </SelectItem>
-          ))}
-        </SelectContent>
+          <SelectTrigger size="sm" className="h-8 w-[126px] bg-background text-xs">
+            <SelectValue placeholder="Stage">
+              {filters.stage === "all" ? "All stages" : filters.stage}
+            </SelectValue>
+          </SelectTrigger>
+          <SelectContent>
+            <SelectItem value="all">All stages</SelectItem>
+            {options?.stages.map((st) => (
+              <SelectItem key={st} value={st}>
+                {st}
+              </SelectItem>
+            ))}
+          </SelectContent>
       </Select>
 
       {/* Outcome */}
@@ -146,19 +146,19 @@ export function FilterBar() {
         value={filters.outcome || "all"}
         onValueChange={(v) => setFilter("outcome", v || "all")}
       >
-        <SelectTrigger size="sm" className="h-8 w-[135px] bg-background text-xs">
-          <SelectValue placeholder="Outcome">
-            {filters.outcome === "all" ? "All outcomes" : filters.outcome}
-          </SelectValue>
-        </SelectTrigger>
-        <SelectContent>
-          <SelectItem value="all">All outcomes</SelectItem>
-          {options?.outcomes.map((o) => (
-            <SelectItem key={o} value={o}>
-              {o}
-            </SelectItem>
-          ))}
-        </SelectContent>
+          <SelectTrigger size="sm" className="h-8 w-[122px] bg-background text-xs">
+            <SelectValue placeholder="Outcome">
+              {filters.outcome === "all" ? "All outcomes" : filters.outcome}
+            </SelectValue>
+          </SelectTrigger>
+          <SelectContent>
+            <SelectItem value="all">All outcomes</SelectItem>
+            {options?.outcomes.map((o) => (
+              <SelectItem key={o} value={o}>
+                {o}
+              </SelectItem>
+            ))}
+          </SelectContent>
       </Select>
 
       {activeCount > 0 && (

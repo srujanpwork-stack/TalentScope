@@ -93,14 +93,14 @@ export default function EfficiencyPage() {
               </CardHeader>
               <CardContent>
                 <ChartContainer config={tthConfig} className="h-[280px] w-full">
-                  <BarChart data={data.stage_delays} margin={{ left: 4, right: 12 }}>
-                    <CartesianGrid vertical={false} strokeDasharray="3 3" className="stroke-border/60" />
-                    <XAxis dataKey="stage_name" tickLine={false} axisLine={false} className="text-[10px]" interval={0} angle={-18} textAnchor="end" height={54} />
-                    <YAxis unit="d" tickLine={false} axisLine={false} width={36} className="text-xs" />
-                    <ChartTooltip content={<ChartTooltipContent />} />
-                    <Bar dataKey="median_days" fill="var(--chart-2)" radius={[3, 3, 0, 0]} />
-                    <Bar dataKey="p90_days" fill="var(--chart-5)" radius={[3, 3, 0, 0]} />
-                  </BarChart>
+                    <BarChart data={data.stage_delays} margin={{ left: 4, right: 12, bottom: 16 }}>
+                      <CartesianGrid vertical={false} strokeDasharray="3 3" className="stroke-border/60" />
+                      <XAxis dataKey="stage_name" tickLine={false} axisLine={false} className="text-[10px]" interval={0} angle={-18} textAnchor="end" height={60} />
+                      <YAxis unit="d" tickLine={false} axisLine={false} width={36} className="text-xs" />
+                      <ChartTooltip content={<ChartTooltipContent />} />
+                      <Bar dataKey="median_days" fill="var(--chart-2)" radius={[3, 3, 0, 0]} />
+                      <Bar dataKey="p90_days" fill="var(--chart-5)" radius={[3, 3, 0, 0]} />
+                    </BarChart>
                 </ChartContainer>
               </CardContent>
             </Card>

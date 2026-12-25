@@ -263,10 +263,10 @@ export function OverviewChannelsSnapshot({ channels }: { channels: ChannelItem[]
             <YAxis
               type="category"
               dataKey="source_name"
-              width={142}
+              width={162}
               tickLine={false}
               axisLine={false}
-              className="text-xs"
+              className="text-[11px]"
             />
             <ChartTooltip
               content={

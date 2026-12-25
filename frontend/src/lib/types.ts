@@ -334,3 +334,43 @@ export interface ReportCatalogResponse {
   }[]
 }
 
+export interface DatasetOption {
+  key: string
+  name: string
+  short_label: string
+  batch_file_name: string
+  source_label: string
+  source_url: string | null
+  license: string
+  records_label: string
+  date_range: string
+  is_public: boolean
+  description: string
+  highlights: string[]
+  available: boolean
+  active: boolean
+}
+
+export interface DatasetsResponse {
+  active_key: string | null
+  active_applications: number
+  active_batch: {
+    batch_id: string
+    file_name: string
+    valid_rows: number
+    total_rows: number
+    quality_score: number | null
+    completed_at: string | null
+  } | null
+  datasets: DatasetOption[]
+}
+
+export interface DatasetSwitchResult {
+  status: string
+  dataset: string
+  source: string
+  applications?: number
+  anomalies_detected?: number
+  [key: string]: unknown
+}
+

@@ -2,11 +2,20 @@
 
 import * as React from "react"
 import Link from "next/link"
-import { CheckCircle2Icon, DownloadIcon, FileSpreadsheetIcon, UploadCloudIcon, AlertCircleIcon } from "lucide-react"
+import {
+  AlertCircleIcon,
+  CheckCircle2Icon,
+  DatabaseIcon,
+  DownloadIcon,
+  ExternalLinkIcon,
+  FileSpreadsheetIcon,
+  Loader2Icon,
+  UploadCloudIcon,
+} from "lucide-react"
 import { toast } from "sonner"
 
 import { api } from "@/lib/api"
-import type { UploadResult } from "@/lib/types"
+import type { DatasetsResponse, UploadResult } from "@/lib/types"
 import { useFilters } from "@/components/filters-context"
 import { DashboardShell } from "@/components/dashboard-shell"
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert"
@@ -17,12 +26,41 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 
 export default function IngestionPage() {
-  const { triggerRefresh } = useFilters()
+  const { refreshNonce, triggerRefresh, resetFilters } = useFilters()
+  const [datasetsInfo, setDatasetsInfo] = React.useState<DatasetsResponse | null>(null)
+  const [switchingKey, setSwitchingKey] = React.useState<string | null>(null)
   const [file, setFile] = React.useState<File | null>(null)
   const [importedBy, setImportedBy] = React.useState("hr_analyst")
   const [uploading, setUploading] = React.useState(false)
   const [result, setResult] = React.useState<UploadResult | null>(null)
   const [error, setError] = React.useState<string | null>(null)
+
+  React.useEffect(() => {
+    api
+      .getDatasets()
+      .then(setDatasetsInfo)
+      .catch((err) => console.error("Failed to load datasets:", err))
+  }, [refreshNonce])
+
+  const handleSwitchDataset = async (key: string, name: string) => {
+    setSwitchingKey(key)
+    const toastId = toast.loading(`Loading ${name} into PostgreSQL…`)
+    try {
+      const res = await api.switchDataset(key)
+      resetFilters()
+      triggerRefresh()
+      toast.success(
+        `Switched to ${name} (${Number(res.applications ?? 0).toLocaleString()} applications, ${res.anomalies_detected ?? 0} anomalies detected)`,
+        { id: toastId }
+      )
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Failed to switch dataset", {
+        id: toastId,
+      })
+    } finally {
+      setSwitchingKey(null)
+    }
+  }
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -51,9 +89,121 @@ export default function IngestionPage() {
   return (
     <DashboardShell
       title="Data Ingestion & Pipeline"
-      subtitle="Upload CSV or XLSX recruitment datasets with automatic validation, cleaning, and duplicate protection"
+      subtitle="Switch between built-in public datasets without restarting Docker, or upload CSV/XLSX files"
       showFilters={false}
     >
+      <div className="px-4 lg:px-6">
+        <Card className="border-border/80 shadow-none">
+          <CardHeader className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <CardTitle className="flex items-center gap-2 text-base font-semibold">
+                <DatabaseIcon className="size-4 text-muted-foreground" />
+                Dataset Library (Live Switcher)
+              </CardTitle>
+              <CardDescription>
+                Swaps PostgreSQL records and re-runs anomaly detection instantly — no Docker restart needed.
+              </CardDescription>
+            </div>
+            {datasetsInfo && (
+              <Badge variant="secondary" className="w-fit font-mono text-[11px] tabular-nums">
+                {datasetsInfo.active_applications.toLocaleString()} active applications
+              </Badge>
+            )}
+          </CardHeader>
+          <CardContent>
+            <div className="grid grid-cols-1 gap-3 md:grid-cols-2 @5xl/main:grid-cols-4">
+              {(datasetsInfo?.datasets ?? []).map((ds) => {
+                const isActive = ds.active
+                const isLoading = switchingKey === ds.key
+                return (
+                  <div
+                    key={ds.key}
+                    className={`flex flex-col justify-between rounded-lg border p-3.5 transition-colors ${
+                      isActive
+                        ? "border-primary/50 bg-primary/5"
+                        : "border-border/80 bg-background"
+                    }`}
+                  >
+                    <div className="space-y-2">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="min-w-0">
+                          <div className="truncate text-sm font-semibold">{ds.name}</div>
+                          <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px] text-muted-foreground">
+                            <span>{ds.source_label}</span>
+                            <span>·</span>
+                            <span>{ds.license}</span>
+                            <span>·</span>
+                            <span className="tabular-nums">{ds.date_range}</span>
+                          </div>
+                        </div>
+                        {isActive && (
+                          <Badge className="shrink-0 gap-1 bg-emerald-600 text-[10px] text-white hover:bg-emerald-600">
+                            <CheckCircle2Icon className="size-3" />
+                            Active
+                          </Badge>
+                        )}
+                      </div>
+                      <p className="text-xs leading-relaxed text-muted-foreground">
+                        {ds.description}
+                      </p>
+                      <div className="flex flex-wrap gap-1">
+                        {ds.highlights.map((h) => (
+                          <Badge key={h} variant="outline" className="h-5 px-1.5 text-[10px] font-normal">
+                            {h}
+                          </Badge>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div className="mt-3.5 space-y-2 border-t pt-3">
+                      <div className="text-[11px] font-medium text-foreground/80 tabular-nums">
+                        {ds.records_label}
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <Button
+                          size="sm"
+                          variant={isActive ? "secondary" : "default"}
+                          disabled={isActive || !ds.available || Boolean(switchingKey)}
+                          onClick={() => handleSwitchDataset(ds.key, ds.name)}
+                          className="h-8 flex-1 gap-1.5 text-xs"
+                        >
+                          {isLoading ? (
+                            <>
+                              <Loader2Icon className="size-3.5 animate-spin" />
+                              Loading…
+                            </>
+                          ) : isActive ? (
+                            "Currently Active"
+                          ) : (
+                            "Switch Dataset"
+                          )}
+                        </Button>
+                        {ds.source_url && (
+                          <Button
+                            size="icon-sm"
+                            variant="outline"
+                            render={
+                              <a
+                                href={ds.source_url}
+                                target="_blank"
+                                rel="noreferrer"
+                                aria-label={`Open ${ds.name} source`}
+                              />
+                            }
+                          >
+                            <ExternalLinkIcon className="size-3.5" />
+                          </Button>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                )
+              })}
+            </div>
+          </CardContent>
+        </Card>
+      </div>
+
       <div className="grid grid-cols-1 gap-4 px-4 lg:px-6 @4xl/main:grid-cols-3">
         <Card className="border-border/80 shadow-none @4xl/main:col-span-2">
           <CardHeader>

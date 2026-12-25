@@ -26,6 +26,7 @@ import json
 import logging
 import os
 import re
+import threading
 from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -36,6 +37,68 @@ from sqlalchemy.engine import Connection
 
 from analytics.anomaly_detection import run_anomaly_detection
 from database.connection import get_connection, init_schema
+from ingestion.seed_data import seed_database_if_empty
+
+_SWITCH_LOCK = threading.Lock()
+
+DATASET_CATALOG: list[dict[str, Any]] = [
+    {
+        "key": "hf_ats",
+        "name": "Hugging Face Multi-Table ATS",
+        "short_label": "HF ATS · 15k",
+        "batch_file_name": "huggingface:Arivalagan2025/job-postings-applications",
+        "source_label": "Hugging Face",
+        "source_url": "https://huggingface.co/datasets/Arivalagan2025/job-postings-applications",
+        "license": "CC-BY-NC-4.0",
+        "records_label": "14,997 apps · 2,000 jobs · 7,194 interviews",
+        "date_range": "2024 – 2026",
+        "is_public": True,
+        "description": "Full relational ATS dataset with candidates, job openings, interview rounds, offers, and 217 flagged date quirks.",
+        "highlights": ["Multi-table ATS", "7-stage funnel", "Screening scores"],
+    },
+    {
+        "key": "gh_vijayphd",
+        "name": "People Analytics Recruitment Funnel",
+        "short_label": "VijayPhD · 3k",
+        "batch_file_name": "github:vijayphd/people-analytics-projects/hr_recruitment.csv",
+        "source_label": "GitHub",
+        "source_url": "https://github.com/vijayphd/people-analytics-projects/blob/main/data/hr_recruitment.csv",
+        "license": "MIT",
+        "records_label": "3,000 apps · 6 depts · 6 channels",
+        "date_range": "2025",
+        "is_public": True,
+        "description": "Funnel dataset with exact days_to_screen/interview/offer and INR sourcing costs. Triggers Job Portal high-volume/low-conversion alert.",
+        "highlights": ["Real stage durations", "Cost per hire (INR)", "Channel contrast"],
+    },
+    {
+        "key": "gh_joanajdi",
+        "name": "HR Recruitment Applicants (Kaggle Mirror)",
+        "short_label": "Kaggle HR · 3k",
+        "batch_file_name": "github:joanajdi/employee-lifecycle-analytics-sql/recruitment_data.csv",
+        "source_label": "GitHub / Kaggle",
+        "source_url": "https://github.com/joanajdi/employee-lifecycle-analytics-sql/blob/main/data/recruitment_data.csv",
+        "license": "Public Repo",
+        "records_label": "3,000 applicants · 636 roles",
+        "date_range": "2023",
+        "is_public": True,
+        "description": "Classic 3,000-applicant recruitment dataset with education levels, experience years, job titles, and application statuses.",
+        "highlights": ["Candidate profiles", "Education & exp", "Status pipeline"],
+    },
+    {
+        "key": "synthetic_seed",
+        "name": "TalentScope Baseline Seed",
+        "short_label": "Baseline · 6k",
+        "batch_file_name": "talentscope_synthetic_v1.csv",
+        "source_label": "Built-in Seed",
+        "source_url": None,
+        "license": "Synthetic",
+        "records_label": "6,000 apps · 30 jobs · 8 sources",
+        "date_range": "Rolling 12 mo",
+        "is_public": False,
+        "description": "Original built-in synthetic dataset with 1–5 interview ratings, correlation metrics, and injected data quality samples.",
+        "highlights": ["Full KPI coverage", "Interview ratings", "Correlation chart"],
+    },
+]
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 logger = logging.getLogger("talentscope.public_loader")
@@ -1079,6 +1142,402 @@ def load_gh_vijayphd(conn: Connection, replace: bool = True) -> dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
+# Dataset 3: GitHub / Kaggle Mirror — joanajdi/employee-lifecycle-analytics-sql
+# ---------------------------------------------------------------------------
+
+def load_gh_joanajdi(conn: Connection, replace: bool = True) -> dict[str, Any]:
+    csv_path = _public_dir() / "gh_joanajdi" / "recruitment_data.csv"
+    if not csv_path.exists():
+        raise FileNotFoundError(f"Missing {csv_path}")
+
+    file_hash = _sha256_files([csv_path])
+    if replace:
+        _truncate_all(conn)
+
+    df = pd.read_csv(csv_path)
+    df["applied_dt"] = pd.to_datetime(df["Application Date"], format="%d-%b-%y", errors="coerce")
+    valid_df = df[df["applied_dt"].notna()].reset_index(drop=True)
+    bad_dates = len(df) - len(valid_df)
+
+    batch_id = conn.execute(
+        text(
+            """
+            INSERT INTO import_batches (
+                file_name, file_type, file_hash, dataset_type, status,
+                total_rows, valid_rows, corrected_rows, flagged_rows, rejected_rows,
+                duplicate_rows, quality_score, columns_detected, summary_notes,
+                is_synthetic, imported_by, completed_at
+            )
+            VALUES (
+                'github:joanajdi/employee-lifecycle-analytics-sql/recruitment_data.csv', 'csv', :fh,
+                'public_applicants_dataset', :status,
+                :total_n, :valid_n, 0, 0, :rej_n, 0, :qscore, CAST(:cols AS jsonb), :notes,
+                TRUE, 'public_dataset_loader', NOW()
+            )
+            RETURNING batch_id
+            """
+        ),
+        {
+            "fh": file_hash,
+            "status": "completed_with_warnings" if bad_dates else "completed",
+            "total_n": len(df),
+            "valid_n": len(valid_df),
+            "rej_n": bad_dates,
+            "qscore": round(max(0.0, (1.0 - bad_dates / max(1, len(df))) * 100.0), 2),
+            "cols": json.dumps(list(df.columns)),
+            "notes": (
+                "Public dataset: joanajdi/employee-lifecycle-analytics-sql/data/recruitment_data.csv "
+                "(GitHub mirror of classic Kaggle 3,000 HR Recruitment dataset, 2023). Contains applicant "
+                "profiles, education level, years of experience, desired salary, job title, and status. "
+                "Note: source dataset does not include recruitment channel, assessment scores, or hire dates."
+            ),
+        },
+    ).scalar_one()
+
+    # Single source placeholder reflecting unattributed public applicant pool
+    src_id = conn.execute(
+        text(
+            """
+            INSERT INTO recruitment_sources (
+                source_code, source_name, source_category, annual_budget, cost_per_hire_estimate
+            )
+            VALUES ('SRC-UNATTRIBUTED', 'Job Portals (Source Unspecified)', 'Job Board', 0, NULL)
+            ON CONFLICT (source_name) DO UPDATE SET source_name = EXCLUDED.source_name
+            RETURNING source_id
+            """
+        )
+    ).scalar_one()
+
+    # Group distinct job titles (up to 636) cleanly under a deterministic job code
+    unique_titles = sorted(valid_df["Job Title"].dropna().astype(str).unique())
+    job_params = []
+    title_to_code: dict[str, str] = {}
+    for idx, title in enumerate(unique_titles, start=1):
+        code = f"JJ-ROLE-{idx:04d}"
+        title_to_code[title] = code
+        t_low = title.lower()
+        if any(k in t_low for k in ("engineer", "developer", "programmer", "architect", "cto", "it ", "systems", "network")):
+            dept = "Engineering & IT"
+        elif any(k in t_low for k in ("data", "analyst", "scientist", "statistic")):
+            dept = "Data & Analytics"
+        elif any(k in t_low for k in ("manager", "director", "officer", "executive", "consultant")):
+            dept = "Management & Operations"
+        elif any(k in t_low for k in ("design", "artist", "writer", "editor", "media", "film", "music")):
+            dept = "Design & Media"
+        elif any(k in t_low for k in ("sales", "marketing", "account", "advertis", "pr ")):
+            dept = "Sales & Marketing"
+        else:
+            dept = "General & Other"
+        opened = valid_df.loc[valid_df["Job Title"] == title, "applied_dt"].min().date()
+        job_params.append(
+            {
+                "code": code,
+                "title": title[:180],
+                "dept": dept,
+                "loc": "Global",
+                "status": "open",
+                "opened": opened,
+            }
+        )
+    conn.execute(
+        text(
+            """
+            INSERT INTO job_openings (job_code, title, department, location, status, opened_date)
+            VALUES (:code, :title, :dept, :loc, :status, :opened)
+            ON CONFLICT (job_code) DO NOTHING
+            """
+        ),
+        job_params,
+    )
+    job_id_map = {r[0]: r[1] for r in conn.execute(text("SELECT job_code, job_id FROM job_openings")).all()}
+
+    cand_params = []
+    for r in valid_df.to_dict("records"):
+        exp = float(r["Years of Experience"]) if pd.notna(r["Years of Experience"]) else None
+        if exp is not None and not (0 <= exp <= 50):
+            exp = None
+        loc_parts = [str(r[c]).strip() for c in ("City", "Country") if pd.notna(r.get(c))]
+        cand_params.append(
+            {
+                "code": f"JJ-{int(r['Applicant ID'])}",
+                "name": f"{r['First Name']} {r['Last Name']}".strip()[:180],
+                "email": str(r["Email"]).strip()[:255] if pd.notna(r["Email"]) else None,
+                "exp": round(exp, 1) if exp is not None else None,
+                "loc": ", ".join(loc_parts)[:120] if loc_parts else None,
+                "edu": str(r["Education Level"])[:64] if pd.notna(r["Education Level"]) else None,
+                "batch_id": batch_id,
+            }
+        )
+    conn.execute(
+        text(
+            """
+            INSERT INTO candidates (
+                candidate_code, full_name, email, experience_years, location,
+                education_level, is_synthetic, batch_id
+            )
+            VALUES (
+                :code, :name, :email, :exp, :loc,
+                :edu, TRUE, :batch_id
+            )
+            ON CONFLICT (candidate_code) DO NOTHING
+            """
+        ),
+        cand_params,
+    )
+    cand_id_map = {r[0]: r[1] for r in conn.execute(text("SELECT candidate_code, candidate_id FROM candidates")).all()}
+
+    status_stage_map = {
+        "Applied": ("Applied", "Active", "In Pipeline", [("Applied", 1)]),
+        "In Review": ("Resume Screening", "Active", "In Pipeline", [("Applied", 1), ("Resume Screening", 2)]),
+        "Interviewing": ("Technical Interview", "Active", "In Pipeline", [("Applied", 1), ("Resume Screening", 2), ("Technical Interview", 4)]),
+        "Offered": ("Offer Extended", "Active", "In Pipeline", [("Applied", 1), ("Resume Screening", 2), ("Technical Interview", 4), ("Offer Extended", 6)]),
+        "Rejected": ("Applied", "Rejected", "Rejected", [("Applied", 1)]),
+    }
+
+    apps_params = []
+    events_params = []
+    interviews_params = []
+    outcomes_params = []
+
+    for i, r in enumerate(valid_df.to_dict("records"), start=1):
+        app_code = f"JJ-APP-{i:05d}"
+        cand_code = f"JJ-{int(r['Applicant ID'])}"
+        job_code = title_to_code[str(r["Job Title"])]
+        app_date = r["applied_dt"].date()
+        raw_status = str(r["Status"]).strip()
+        cur_stage, app_status, final_outcome, stage_seq = status_stage_map.get(
+            raw_status, ("Applied", "Active", "In Pipeline", [("Applied", 1)])
+        )
+        apps_params.append(
+            {
+                "app_code": app_code,
+                "cand_id": cand_id_map[cand_code],
+                "job_id": job_id_map[job_code],
+                "source_id": src_id,
+                "app_date": app_date,
+                "stage": cur_stage,
+                "status": app_status,
+                "qualified": raw_status in ("In Review", "Interviewing", "Offered"),
+                "batch_id": batch_id,
+            }
+        )
+        ent_ts = datetime.combine(app_date, time(9, 0), tzinfo=timezone.utc)
+        for idx, (st_name, st_order) in enumerate(stage_seq):
+            is_last = idx == len(stage_seq) - 1
+            st_out = "passed" if not is_last else ("rejected" if final_outcome == "Rejected" else "in_progress")
+            events_params.append(
+                {
+                    "app_code": app_code,
+                    "stage_name": st_name,
+                    "stage_order": st_order,
+                    "entered_at": ent_ts,
+                    "exited_at": None,
+                    "stage_outcome": st_out,
+                    "duration_days": None,
+                }
+            )
+        if raw_status in ("Interviewing", "Offered"):
+            interviews_params.append(
+                {
+                    "code": f"JJ-INT-{i:05d}",
+                    "app_code": app_code,
+                    "istage": "Technical Interview",
+                    "sched": app_date,
+                    "completed": None,
+                    "istatus": "Scheduled" if raw_status == "Interviewing" else "Completed",
+                    "outcome": "Pending" if raw_status == "Interviewing" else "Pass",
+                    "batch_id": batch_id,
+                }
+            )
+        outcomes_params.append(
+            {
+                "app_code": app_code,
+                "final_outcome": final_outcome,
+                "offer_ext": app_date if raw_status == "Offered" else None,
+                "offer_acc": None,
+                "rej_stage": "Applied" if raw_status == "Rejected" else None,
+                "rej_reason": "Rejected in application review" if raw_status == "Rejected" else None,
+            }
+        )
+
+    conn.execute(
+        text(
+            """
+            INSERT INTO applications (
+                application_code, candidate_id, job_id, source_id, application_date,
+                current_stage, application_status, is_qualified, has_data_warning, batch_id
+            )
+            VALUES (
+                :app_code, :cand_id, :job_id, :source_id, :app_date,
+                :stage, :status, :qualified, FALSE, :batch_id
+            )
+            """
+        ),
+        apps_params,
+    )
+    app_id_map = {r[0]: r[1] for r in conn.execute(text("SELECT application_code, application_id FROM applications")).all()}
+
+    for ev in events_params:
+        ev["app_id"] = app_id_map[ev.pop("app_code")]
+    conn.execute(
+        text(
+            """
+            INSERT INTO application_stage_events (
+                application_id, stage_name, stage_order, entered_at, exited_at, stage_outcome, duration_days
+            )
+            VALUES (
+                :app_id, :stage_name, :stage_order, :entered_at, :exited_at, :stage_outcome, :duration_days
+            )
+            ON CONFLICT (application_id, stage_name) DO NOTHING
+            """
+        ),
+        events_params,
+    )
+
+    for iv in interviews_params:
+        iv["app_id"] = app_id_map[iv.pop("app_code")]
+    if interviews_params:
+        conn.execute(
+            text(
+                """
+                INSERT INTO interviews (
+                    interview_code, application_id, interview_stage, scheduled_date,
+                    completed_date, interview_status, outcome, batch_id
+                )
+                VALUES (
+                    :code, :app_id, :istage, :sched,
+                    :completed, :istatus, :outcome, :batch_id
+                )
+                """
+            ),
+            interviews_params,
+        )
+
+    for out in outcomes_params:
+        out["app_id"] = app_id_map[out.pop("app_code")]
+    conn.execute(
+        text(
+            """
+            INSERT INTO hiring_outcomes (
+                application_id, final_outcome, offer_extended_date, offer_accepted,
+                rejection_stage, rejection_reason
+            )
+            VALUES (
+                :app_id, :final_outcome, :offer_ext, :offer_acc,
+                :rej_stage, :rej_reason
+            )
+            """
+        ),
+        outcomes_params,
+    )
+
+    return {
+        "dataset": "gh_joanajdi",
+        "source": "https://github.com/joanajdi/employee-lifecycle-analytics-sql",
+        "batch_id": str(batch_id),
+        "jobs": len(job_params),
+        "candidates": len(cand_params),
+        "applications": len(apps_params),
+        "stage_events": len(events_params),
+        "interviews": len(interviews_params),
+    }
+
+
+def _dataset_available(key: str) -> bool:
+    if key == "synthetic_seed":
+        return True
+    if key == "hf_ats":
+        base = _public_dir() / "hf_ats"
+        return all((base / f).exists() for f in ("applications.csv", "candidates.csv", "jobs.csv", "interviews.csv", "offers.csv"))
+    if key == "gh_vijayphd":
+        return (_public_dir() / "gh_vijayphd" / "hr_recruitment.csv").exists()
+    if key == "gh_joanajdi":
+        return (_public_dir() / "gh_joanajdi" / "recruitment_data.csv").exists()
+    return False
+
+
+def get_datasets_status() -> dict[str, Any]:
+    with get_connection() as conn:
+        batch = conn.execute(
+            text(
+                """
+                SELECT batch_id, file_name, valid_rows, total_rows, quality_score, completed_at
+                FROM import_batches
+                ORDER BY created_at DESC
+                LIMIT 1
+                """
+            )
+        ).mappings().first()
+        app_count = conn.execute(text("SELECT COUNT(*)::int FROM applications")).scalar_one()
+
+    active_file = batch["file_name"] if batch else None
+    active_key = None
+    for entry in DATASET_CATALOG:
+        if active_file and entry["batch_file_name"] == active_file:
+            active_key = entry["key"]
+            break
+
+    datasets = [
+        {
+            **entry,
+            "available": _dataset_available(entry["key"]),
+            "active": entry["key"] == active_key,
+        }
+        for entry in DATASET_CATALOG
+    ]
+    return {
+        "active_key": active_key,
+        "active_applications": app_count,
+        "active_batch": (
+            {
+                "batch_id": str(batch["batch_id"]),
+                "file_name": batch["file_name"],
+                "valid_rows": batch["valid_rows"],
+                "total_rows": batch["total_rows"],
+                "quality_score": float(batch["quality_score"]) if batch["quality_score"] is not None else None,
+                "completed_at": batch["completed_at"].isoformat() if batch["completed_at"] else None,
+            }
+            if batch
+            else None
+        ),
+        "datasets": datasets,
+    }
+
+
+def switch_dataset(dataset_key: str) -> dict[str, Any]:
+    valid_keys = {d["key"] for d in DATASET_CATALOG}
+    if dataset_key not in valid_keys:
+        raise ValueError(f"Unknown dataset_key '{dataset_key}'. Expected one of {sorted(valid_keys)}.")
+    if not _dataset_available(dataset_key):
+        raise FileNotFoundError(f"Dataset files for '{dataset_key}' are not present under {_public_dir()}.")
+
+    with _SWITCH_LOCK:
+        init_schema()
+        if dataset_key == "synthetic_seed":
+            seeded = seed_database_if_empty(force=True)
+            summary: dict[str, Any] = {
+                "dataset": "synthetic_seed",
+                "source": "built-in generator",
+                **(seeded or {}),
+            }
+        else:
+            with get_connection() as conn:
+                if dataset_key == "hf_ats":
+                    summary = load_hf_ats(conn, replace=True)
+                elif dataset_key == "gh_vijayphd":
+                    summary = load_gh_vijayphd(conn, replace=True)
+                elif dataset_key == "gh_joanajdi":
+                    summary = load_gh_joanajdi(conn, replace=True)
+                else:
+                    raise ValueError(f"Unsupported dataset: {dataset_key}")
+
+        anomaly_res = run_anomaly_detection()
+        summary["anomalies_detected"] = anomaly_res["detected_count"]
+        summary["status"] = "switched"
+        return summary
+
+
+# ---------------------------------------------------------------------------
 # Export TalentScope-compatible flat CSVs for testing /ingestion UI upload
 # ---------------------------------------------------------------------------
 
@@ -1180,9 +1639,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Load public recruitment datasets into TalentScope.")
     parser.add_argument(
         "--dataset",
-        choices=["hf_ats", "gh_vijayphd"],
+        choices=["hf_ats", "gh_vijayphd", "gh_joanajdi", "synthetic_seed"],
         default="hf_ats",
-        help="Public dataset to load into PostgreSQL.",
+        help="Dataset to load into PostgreSQL.",
     )
     parser.add_argument(
         "--replace",
@@ -1201,18 +1660,21 @@ def main() -> None:
     if args.export_samples_only:
         return
 
-    init_schema()
-    with get_connection() as conn:
-        if args.dataset == "hf_ats":
-            summary = load_hf_ats(conn, replace=args.replace)
-        elif args.dataset == "gh_vijayphd":
-            summary = load_gh_vijayphd(conn, replace=args.replace)
-        else:
-            raise ValueError(f"Unsupported dataset: {args.dataset}")
-
-    anomaly_res = run_anomaly_detection()
-    summary["anomalies_detected"] = anomaly_res["detected_count"]
-    logger.info("Public dataset load complete: %s", json.dumps(summary, indent=2))
+    summary = switch_dataset(args.dataset) if args.replace else None
+    if summary is None:
+        init_schema()
+        with get_connection() as conn:
+            if args.dataset == "hf_ats":
+                summary = load_hf_ats(conn, replace=False)
+            elif args.dataset == "gh_vijayphd":
+                summary = load_gh_vijayphd(conn, replace=False)
+            elif args.dataset == "gh_joanajdi":
+                summary = load_gh_joanajdi(conn, replace=False)
+            else:
+                summary = switch_dataset("synthetic_seed")
+        anomaly_res = run_anomaly_detection()
+        summary["anomalies_detected"] = anomaly_res["detected_count"]
+    logger.info("Dataset load complete: %s", json.dumps(summary, indent=2))
 
 
 if __name__ == "__main__":

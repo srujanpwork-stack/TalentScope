@@ -5,6 +5,7 @@ import { MoonIcon, RefreshCwIcon, SunIcon } from "lucide-react"
 import { toast } from "sonner"
 
 import { api } from "@/lib/api"
+import { DatasetSwitcher } from "@/components/dataset-switcher"
 import { useFilters } from "@/components/filters-context"
 import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
@@ -55,6 +56,7 @@ export function SiteHeader({
 
         <div className="flex items-center gap-2">
           {actions}
+          <DatasetSwitcher />
           <Button
             variant="outline"
             size="sm"

@@ -35,6 +35,7 @@ from analytics.time_to_hire import get_time_to_hire_analysis
 from database.connection import check_connection, get_connection, init_schema
 from ingestion.file_validator import FileValidationError
 from ingestion.import_data import ingest_file_bytes
+from ingestion.load_public_dataset import get_datasets_status, switch_dataset
 from ingestion.seed_data import seed_database_if_empty
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -283,6 +284,28 @@ def api_download_sample(sample_name: str):
     if not path.exists():
         raise HTTPException(status_code=404, detail="Sample file not yet generated.")
     return FileResponse(path, media_type="text/csv", filename=allowed_files[sample_name])
+
+
+@app.get("/api/datasets")
+def api_list_datasets() -> dict[str, Any]:
+    return get_datasets_status()
+
+
+class DatasetSwitchRequest(BaseModel):
+    dataset_key: str
+
+
+@app.post("/api/datasets/switch")
+def api_switch_dataset(payload: DatasetSwitchRequest) -> dict[str, Any]:
+    try:
+        return switch_dataset(payload.dataset_key)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    except Exception as exc:
+        logger.exception("Dataset switch failed for %s", payload.dataset_key)
+        raise HTTPException(status_code=500, detail=f"Dataset switch failed: {exc}") from exc
 
 
 @app.post("/api/pipeline/refresh")

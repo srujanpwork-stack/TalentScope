@@ -3,6 +3,8 @@ import type {
   AssessmentResponse,
   ChannelsResponse,
   DashboardFilters,
+  DatasetsResponse,
+  DatasetSwitchResult,
   FilterOptions,
   FunnelResponse,
   OverviewResponse,
@@ -99,6 +101,15 @@ export const api = {
       body: form,
     })
   },
+
+  getDatasets: () => fetchJson<DatasetsResponse>("/api/datasets"),
+
+  switchDataset: (datasetKey: string) =>
+    fetchJson<DatasetSwitchResult>("/api/datasets/switch", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ dataset_key: datasetKey }),
+    }),
 
   refreshPipeline: () =>
     fetchJson<{ status: string; anomalies_detected: number; message: string }>("/api/pipeline/refresh", {
